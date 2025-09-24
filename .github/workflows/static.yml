@@ -1,0 +1,121 @@
+
+<!doctype html>
+<html lang="zh">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Global AgriHealth Platform Sdn Bhd — 公司简介</title>
+  <meta name="description" content="Global AgriHealth Platform：连接农业、健康与可持续的综合平台。服务：智慧农业、营养健康解决方案、清真合规、碳资产与ESG咨询。" />
+  <meta name="keywords" content="Global AgriHealth, 农业健康, 智慧农业, 清真, ESG, 碳资产, Malaysia" />
+  <style>
+    :root{--accent:#16a34a;--muted:#596173;--bg:#f6f9fc;--card:#fff}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Helvetica Neue",Arial;line-height:1.6;color:#0b1726;background:var(--bg)}
+    .wrap{max-width:1080px;margin:36px auto;padding:20px}
+    header{display:flex;align-items:center;gap:18px}
+    .logo{width:72px;height:72px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#06b6d4);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:18px}
+    h1{margin:0 0 4px;font-size:1.7rem}
+    p.lead{color:var(--muted);margin:0}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:20px}
+    .card{background:var(--card);padding:18px;border-radius:14px;box-shadow:0 8px 28px rgba(12,18,30,0.06)}
+    .full{grid-column:1/-1}
+    ul{margin:8px 0 0;padding-left:18px}
+    .kpis{display:flex;gap:14px;flex-wrap:wrap}
+    .kpi{flex:1 1 160px;background:#eef7f0;border:1px solid #d9f1df;border-radius:12px;padding:12px;text-align:center}
+    .lang{font-size:.9rem;color:#4b5563;margin-top:6px}
+    .contact{display:flex;flex-direction:column;gap:8px}
+    a.btn{display:inline-block;padding:10px 14px;border-radius:10px;background:var(--accent);color:#fff;text-decoration:none;font-weight:700}
+    .pill{display:inline-block;padding:4px 10px;border-radius:999px;background:#eaf6ff;color:#0369a1;font-size:.8rem;font-weight:600;margin-right:6px}
+    footer{margin-top:28px;text-align:center;color:var(--muted);font-size:.9rem}
+    @media(max-width:760px){.grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div class="logo">GA</div>
+      <div>
+        <h1>Global AgriHealth Platform Sdn Bhd</h1>
+        <p class="lead">连接 <strong>农业（Agri）</strong>、<strong>健康（Health）</strong> 与 <strong>可持续（Sustainability）</strong> 的一体化平台 —— 以智慧农业、营养与清真标准，驱动 SDG2/SDG3/SDG13 的实际落地。</p>
+        <div class="lang">EN ↓</div>
+        <p class="lead">An integrated platform bridging <strong>Agriculture</strong>, <strong>Health</strong>, and <strong>Sustainability</strong> — enabling SDG2/3/13 with Smart Agri, Nutrition, Halal compliance, and Carbon-ESG services.</p>
+      </div>
+    </header>
+
+    <section class="grid">
+      <div class="card">
+        <h3>关于我们 · About Us</h3>
+        <p>Global AgriHealth Platform（简称 GAH）总部位于马来西亚吉隆坡，聚焦“从农田到餐桌”的全链路价值创造：从种植端数字化与低碳化，到加工流通的清真与营养标准，再到消费者健康与产品创新。</p>
+        <p>Headquartered in Kuala Lumpur, Malaysia, GAH delivers end-to-end value across the food chain: digital & low-carbon farms, Halal & nutrition standards in processing/logistics, and consumer health innovation powered by data.</p>
+        <div>
+          <span class="pill">SDG2 Zero Hunger</span>
+          <span class="pill">SDG3 Good Health</span>
+          <span class="pill">SDG13 Climate Action</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>使命与定位 · Mission & Positioning</h3>
+        <ul>
+          <li>以科技提升农业产量与可追溯性。</li>
+          <li>把营养学与清真标准嵌入供应链，服务亚洲与OIC市场。</li>
+          <li>以碳核算与ESG治理，帮助企业迈向净零与国际准入。</li>
+        </ul>
+        <ul>
+          <li>Boost yield & traceability with digital tech.</li>
+          <li>Embed nutrition & Halal standards for ASEAN & OIC markets.</li>
+          <li>Enable Net Zero & global access via carbon accounting and ESG.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>核心服务 · Core Services</h3>
+        <ul>
+          <li>智慧农业（IoT、温控种植、精准灌溉）。</li>
+          <li>营养与清真（配方、JAKIM认证、追溯包装）。</li>
+          <li>碳与ESG（农林碳汇、沼气、MRV方法）。</li>
+          <li>投融资与市场准入（GTFS/MIDA、渠道对接）。</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>样板场景 · Flagship Scenarios</h3>
+        <ul>
+          <li>零碳生态农业园。</li>
+          <li>功能饮品/营养产品孵化。</li>
+          <li>农废资源化（菌包→肥料）。</li>
+        </ul>
+      </div>
+
+      <div class="card full">
+        <h3>关键指标 · Key Indicators</h3>
+        <div class="kpis">
+          <div class="kpi"><strong>30–50%</strong><div>作物增产</div></div>
+          <div class="kpi"><strong>20–35%</strong><div>节水</div></div>
+          <div class="kpi"><strong>100%</strong><div>清真追溯覆盖</div></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>团队 · Team</h3>
+        <p>跨学科团队，覆盖农业工程、营养学、清真标准与碳方法学，擅长组建国际联合体并推动落地。</p>
+      </div>
+
+      <div class="card">
+        <h3>联系我们 · Contact</h3>
+        <div class="contact">
+          <div>Email: <a href="mailto:info@globalagrihealth.com">info@globalagrihealth.com</a></div>
+          <div>Phone/WhatsApp: 016-6667513</div>
+          <div>Address: A1-41-01, Menara The Stride, Bukit Bintang City Centre, Kuala Lumpur</div>
+          <a class="btn" href="mailto:info@globalagrihealth.com?subject=咨询：Global AgriHealth Platform">预约会议 / Book a Meeting</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="y"></span> Global AgriHealth Platform Sdn Bhd · All rights reserved.
+    </footer>
+  </main>
+  <script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>
