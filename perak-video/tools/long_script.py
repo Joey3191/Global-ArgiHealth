@@ -55,8 +55,8 @@ LINES = [
     # ---- Kampar, Tapah
     dict(ch='kampar', zh='往南一点是金宝，一个因锡矿而生的小镇。',
          ms='Sedikit ke selatan, Kampar — pekan yang lahir daripada timah.'),
-    dict(ch='kampar', zh='老街的店屋快一百年了，鸡仔饼和咖喱鸡包，还是老味道。',
-         ms='Rumah kedai lamanya hampir seratus tahun, dan biskut ayam serta pau kari ayamnya masih rasa yang sama.'),
+    dict(ch='kampar', zh='老街的店屋快一百年了，一煲瓦煲鸡饭，还是老味道。',
+         ms='Rumah kedai lamanya hampir seratus tahun, dan nasi ayam claypotnya masih rasa yang sama.'),
     dict(ch='kampar', zh='如今，拉曼大学把年轻人带到这里，小镇又热闹起来。',
          ms='Kini, Universiti Tunku Abdul Rahman membawa orang muda ke sini, dan pekan ini hidup semula.'),
     dict(ch='tapah', zh='再往南到打巴，山里的瀑布从高处一路落下来，清凉，又天然。',
@@ -104,8 +104,8 @@ LINES = [
          ms='Ke selatan lagi, Sitiawan. Orang Cina di pesisir ini kebanyakannya berketurunan Hokkien, Foochow, Teochew dan Hakka — nenek moyang mereka belayar merantau ke sini, lalu berakar di tanah ini.'),
     dict(ch='sitiawan', zh='一九〇三年，三百多位福州先辈坐船来到实兆远，开荒落脚。',
          ms='Pada tahun 1903, lebih tiga ratus perintis Foochow tiba di Sitiawan untuk membuka tanah.'),
-    dict(ch='sitiawan', zh='一百多年过去，红酒面线和光饼，还是实兆远人家乡的味道。',
-         ms='Lebih seratus tahun kemudian, mi suah wain merah dan roti kompia masih rasa kampung halaman orang Sitiawan.'),
+    dict(ch='sitiawan', zh='一百多年过去，实兆远的街头巷尾，还听得到福州乡音。',
+         ms='Lebih seratus tahun kemudian, loghat Foochow masih kedengaran di setiap sudut pekan Sitiawan.'),
     dict(ch='sitiawan', zh='海边的大伯公庙，面朝着大海。',
          ms='Di tepi pantai, Kuil Tua Pek Kong menghadap ke laut.'),
     dict(ch='lumut', zh='从实兆远往海边走，就是红土坎——皇家马来西亚海军的主要基地，军舰就停在港湾里。',
@@ -125,8 +125,8 @@ LINES = [
     dict(ch='telok', zh='再往南，安顺的斜塔建成一百多年，斜着身子，依然稳稳站着。',
          ms='Lebih ke selatan, Menara Condong Teluk Intan — lebih seratus tahun, senget tapi masih teguh.'),
     # ---- what Perak is known for
-    dict(ch='produce', zh='说起霹雳的特产，先来一杯怡保白咖啡，再带一盒香饼、一只盐焗鸡、几粒淡汶柚子。',
-         ms='Bila sebut hasil Perak — secawan kopi putih Ipoh, sekotak biskut heong peng, ayam garam, dan limau bali Tambun.'),
+    dict(ch='produce', zh='说起霹雳的特产，先来一杯怡保白咖啡，再带一只盐焗鸡、几粒淡汶柚子。',
+         ms='Bila sebut hasil Perak — secawan kopi putih Ipoh, seekor ayam garam, dan limau bali Tambun.'),
     dict(ch='produce', zh='榴梿季节一到，霹雳的果园里，猫山王一颗颗熟透落下，金黄软糯，香到整条村。',
          ms='Bila musim durian tiba, Musang King di dusun-dusun Perak gugur masak — kuning, lembut, harumnya satu kampung.'),
     # ---- people
