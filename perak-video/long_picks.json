@@ -821,6 +821,70 @@
    "title": "(supplied by UWIN TRAVEL)",
    "note_zh": "红酒面线",
    "note_ms": "Mi suah wain merah"
+  },
+  {
+   "key": "kurau_seafood",
+   "by": "UWIN TRAVEL",
+   "lic": "own photo",
+   "title": "(supplied by UWIN TRAVEL)",
+   "note_zh": "瓜拉古楼 · 海鲜",
+   "note_ms": "Kuala Kurau · makanan laut"
+  },
+  {
+   "key": "kurau_boattrip",
+   "by": "UWIN TRAVEL",
+   "lic": "own photo",
+   "title": "(supplied by UWIN TRAVEL)",
+   "note_zh": "瓜拉古楼 · 出海",
+   "note_ms": "Kuala Kurau · ke laut"
+  },
+  {
+   "key": "bananaleaf",
+   "by": "UWIN TRAVEL",
+   "lic": "own photo",
+   "title": "(supplied by UWIN TRAVEL)",
+   "note_zh": "香蕉叶饭",
+   "note_ms": "nasi daun pisang"
+  },
+  {
+   "key": "nest_raw",
+   "by": "UWIN TRAVEL",
+   "lic": "own photo",
+   "title": "(supplied by UWIN TRAVEL)",
+   "note_zh": "燕屋里的燕窝",
+   "note_ms": "sarang di rumah burung walit"
+  },
+  {
+   "key": "nest_cleaning",
+   "by": "UWIN TRAVEL",
+   "lic": "own photo",
+   "title": "(supplied by UWIN TRAVEL)",
+   "note_zh": "手工挑燕窝",
+   "note_ms": "membersihkan sarang burung"
+  },
+  {
+   "key": "nest_clean",
+   "by": "UWIN TRAVEL",
+   "lic": "own photo",
+   "title": "(supplied by UWIN TRAVEL)",
+   "note_zh": "挑净的燕窝",
+   "note_ms": "sarang burung yang bersih"
+  },
+  {
+   "key": "marina",
+   "by": "UWIN TRAVEL",
+   "lic": "own photo",
+   "title": "(supplied by UWIN TRAVEL)",
+   "note_zh": "游艇码头",
+   "note_ms": "marina"
+  },
+  {
+   "key": "stream_own",
+   "by": "UWIN TRAVEL",
+   "lic": "own photo",
+   "title": "(supplied by UWIN TRAVEL)",
+   "note_zh": "山里的溪流",
+   "note_ms": "anak sungai di hutan"
   }
  ],
  "lines": {
@@ -874,7 +938,7 @@
   ],
   "14": [
    "tapah_station",
-   "tapah_brook"
+   "stream_own"
   ],
   "15": [
    "kk_bridge",
@@ -920,24 +984,68 @@
    "charcoal_smoke"
   ],
   "26": [
-   "sepetang_sunset"
+   "sepetang_sunset",
+   "kurau_boattrip"
   ],
   "27": [
    "remis_road",
    "crab_beehoon"
   ],
+  "28": [
+   "remis_road2"
+  ],
   "29": [
    "kurau_dawn",
    "kurau_boat"
+  ],
+  "30": [
+   "remis_oldtown"
+  ],
+  "31": [
+   "remis_street"
+  ],
+  "32": [
+   "remis_school",
+   "remis_hawker"
+  ],
+  "33": [
+   "segari_beach",
+   "turtle_big"
+  ],
+  "34": [
+   "pkpp_sign",
+   "turtle_tank",
+   "turtle_kids"
+  ],
+  "35": [
+   "sitiawan_sign"
+  ],
+  "36": [
+   "sitiawan_1938"
+  ],
+  "37": [
+   "sitiawan_street",
+   "redwine_own"
   ],
   "38": [
    "tpk_temple",
    "tpk_statues"
   ],
+  "39": [
+   "navy_base",
+   "navy_kasturi",
+   "navy_openday"
+  ],
+  "40": [
+   "lumut_harbour"
+  ],
   "41": [
    "lumut_ferry",
    "lumut_jetty",
-   "lumut_anchor"
+   "marina"
+  ],
+  "42": [
+   "pangkor_aerial"
   ],
   "43": [
    "pk_drying2",
@@ -954,69 +1062,6 @@
   "46": [
    "telok_tower"
   ],
-  "49": [
-   "xkids_1976"
-  ],
-  "50": [
-   "pk_shop"
-  ],
-  "51": [
-   "remis_hawker"
-  ],
-  "52": [
-   "xparade",
-   "sjkc_chungcheng"
-  ],
-  "53": [
-   "xnight_market"
-  ],
-  "54": [
-   "kurau_stall"
-  ],
-  "55": [
-   "pangkor_aerial",
-   "telukbatik"
-  ],
-  "56": [
-   "xipoh_dawn"
-  ],
-  "57": [
-   "xstation_night"
-  ],
-  "28": [
-   "remis_road2"
-  ],
-  "30": [
-   "remis_oldtown"
-  ],
-  "31": [
-   "remis_street"
-  ],
-  "32": [
-   "remis_school",
-   "remis_hawker"
-  ],
-  "35": [
-   "sitiawan_sign"
-  ],
-  "36": [
-   "sitiawan_1938"
-  ],
-  "39": [
-   "navy_base",
-   "navy_kasturi",
-   "navy_openday"
-  ],
-  "42": [
-   "pangkor_aerial"
-  ],
-  "37": [
-   "sitiawan_street",
-   "redwine_own"
-  ],
-  "40": [
-   "lumut_harbour"
-  ],
   "47": [
    "coffee_cup",
    "pomelo"
@@ -1025,14 +1070,41 @@
    "durian_mk_own",
    "durian_pile"
   ],
-  "33": [
-   "segari_beach",
-   "turtle_big"
+  "49": [
+   "nest_raw",
+   "nest_cleaning",
+   "nest_clean"
   ],
-  "34": [
-   "pkpp_sign",
-   "turtle_tank",
-   "turtle_kids"
+  "50": [
+   "xkids_1976"
+  ],
+  "51": [
+   "pk_shop"
+  ],
+  "52": [
+   "remis_hawker"
+  ],
+  "53": [
+   "xparade",
+   "bananaleaf",
+   "sjkc_chungcheng"
+  ],
+  "54": [
+   "xnight_market",
+   "kurau_seafood"
+  ],
+  "55": [
+   "kurau_stall"
+  ],
+  "56": [
+   "pangkor_aerial",
+   "telukbatik"
+  ],
+  "57": [
+   "xipoh_dawn"
+  ],
+  "58": [
+   "xstation_night"
   ]
  },
  "hook": [
@@ -1100,6 +1172,6 @@
  "skip_lines": [],
  "extra_after": {
   "2": 0.6,
-  "55": 0.3
+  "56": 0.3
  }
 }

@@ -134,6 +134,8 @@ LINES = [
          ms='Bila sebut hasil Perak — secawan kopi putih Ipoh, seekor ayam garam, dan limau bali Tambun.'),
     dict(ch='produce', zh='榴梿季节一到，霹雳的果园里，猫山王一颗颗熟透落下，金黄软糯，香到整条村。',
          ms='Bila musim durian tiba, Musang King di dusun-dusun Perak gugur masak — kuning, lembut, harumnya satu kampung.'),
+    dict(ch='produce', zh='还有燕窝：金丝燕在燕屋里一口一口筑巢，再由一双双巧手，把燕窝一根一根挑干净。',
+         ms='Ada juga sarang burung walit — dibina sedikit demi sedikit di rumah burung, kemudian dibersihkan dengan teliti, helai demi helai, oleh tangan-tangan yang cekap.'),
     # ---- people
     dict(ch='people', zh='可是霹雳最珍贵的，从来不是风景，也不是美食。',
          ms='Tapi yang paling berharga di Perak, bukan pemandangan, bukan juga makanannya.'),
@@ -193,7 +195,8 @@ CALLOUTS = {
     42: ('1874', '《邦咯条约》', '1874', 'Perjanjian Pangkor'),
     46: ('100+', '年 · 斜而不倒', '100+', 'tahun · senget tapi teguh'),
     48: ('猫山王', '榴梿之王', 'Musang King', 'raja durian'),
-    56: ('杨紫琼的家乡', '霹雳 · 怡保', 'Michelle Yeoh', 'kampung halamannya · Ipoh, Perak'),
+    49: ('燕窝', '一根一根，手工挑净', 'Sarang burung walit', 'dibersihkan dengan tangan'),
+    57: ('杨紫琼的家乡', '霹雳 · 怡保', 'Michelle Yeoh', 'kampung halamannya · Ipoh, Perak'),
 }
 
 # The big map under line 2: what the line names, in the order it names them.
