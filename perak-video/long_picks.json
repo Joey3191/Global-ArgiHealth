@@ -805,6 +805,22 @@
    "title": "(supplied by UWIN TRAVEL)",
    "note_zh": "实加里 · 海龟保育中心",
    "note_ms": "Segari · Pusat Penyu"
+  },
+  {
+   "key": "crab_beehoon",
+   "by": "UWIN TRAVEL",
+   "lic": "own photo",
+   "title": "(supplied by UWIN TRAVEL)",
+   "note_zh": "螃蟹炒米粉",
+   "note_ms": "Bihun goreng ketam"
+  },
+  {
+   "key": "redwine_own",
+   "by": "UWIN TRAVEL",
+   "lic": "own photo",
+   "title": "(supplied by UWIN TRAVEL)",
+   "note_zh": "红酒面线",
+   "note_ms": "Mi suah wain merah"
   }
  ],
  "lines": {
@@ -907,7 +923,8 @@
    "sepetang_sunset"
   ],
   "27": [
-   "remis_road"
+   "remis_road",
+   "crab_beehoon"
   ],
   "29": [
    "kurau_dawn",
@@ -995,7 +1012,7 @@
   ],
   "37": [
    "sitiawan_street",
-   "redwine_chicken"
+   "redwine_own"
   ],
   "40": [
    "lumut_harbour"
