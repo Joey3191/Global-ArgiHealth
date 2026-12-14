@@ -739,24 +739,6 @@
    "src": "https://upload.wikimedia.org/wikipedia/commons/9/96/Pomelos_for_sale%2C_Tapah.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   {
-   "key": "durian_mk",
-   "by": "irrational_cat",
-   "lic": "CC BY-SA 2.0",
-   "title": "Musang King durian (1298527252).jpg",
-   "note_zh": "猫山王榴梿",
-   "note_ms": "Durian Musang King",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Musang_King_durian_%281298527252%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-  },
-  {
-   "key": "redwine_meesua",
-   "by": "AasonTing",
-   "lic": "CC BY-SA 4.0",
-   "title": "Red wine Chicken Mee Sua.jpg",
-   "note_zh": "红酒鸡面线",
-   "note_ms": "Mi suah ayam wain merah",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Red_wine_Chicken_Mee_Sua.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-  },
-  {
    "key": "redwine_chicken",
    "by": "Ralphscheider42",
    "lic": "CC BY-SA 4.0",
@@ -773,6 +755,24 @@
    "note_zh": "猫山王榴梿",
    "note_ms": "Durian Musang King",
    "src": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Durians_Chinatown_Singapore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+   "key": "segari_beach",
+   "by": "Wiki Farazi",
+   "lic": "CC0",
+   "title": "Pantai Pasir Panjang, Segari 20231222 131452.jpg",
+   "note_zh": "实加里 · 巴西班让海滩",
+   "note_ms": "Segari · Pantai Pasir Panjang",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Pantai_Pasir_Panjang%2C_Segari_20231222_131452.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+   "key": "pkpp_sign",
+   "by": "Wiki Farazi",
+   "lic": "CC0",
+   "title": "Pusat Konservasi dan Penerangan Penyu (PKPP) Segari, Pasir Panjang 20231222 130839.jpg",
+   "note_zh": "实加里 · 海龟保育及资讯中心",
+   "note_ms": "Segari · Pusat Konservasi dan Penerangan Penyu",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/7/74/Pusat_Konservasi_dan_Penerangan_Penyu_%28PKPP%29_Segari%2C_Pasir_Panjang_20231222_130839.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   }
  ],
  "lines": {
@@ -963,7 +963,7 @@
   ],
   "37": [
    "sitiawan_street",
-   "redwine_meesua"
+   "redwine_chicken"
   ],
   "40": [
    "lumut_harbour"
@@ -973,7 +973,13 @@
    "pomelo"
   ],
   "48": [
-   "durian_mk"
+   "durian_pile"
+  ],
+  "33": [
+   "segari_beach"
+  ],
+  "34": [
+   "pkpp_sign"
   ]
  },
  "hook": [
