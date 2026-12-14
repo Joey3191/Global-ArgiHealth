@@ -725,61 +725,61 @@
    "remis_road",
    "remis_school"
   ],
-  "28": [
+  "29": [
    "kurau_dawn",
    "kurau_boat"
   ],
-  "29": [
-   "lumut_ferry",
-   "lumut_jetty"
-  ],
-  "30": [
-   "pk_drying2",
-   "pk_drying"
-  ],
-  "31": [
-   "flk1",
-   "flk4"
-  ],
-  "32": [
+  "35": [
    "tpk_temple",
    "tpk_statues"
   ],
-  "33": [
+  "36": [
+   "lumut_ferry",
+   "lumut_jetty"
+  ],
+  "37": [
+   "pk_drying2",
+   "pk_drying"
+  ],
+  "38": [
+   "flk1",
+   "flk4"
+  ],
+  "39": [
    "pangkor_boats",
    "xpangkor_sunset"
   ],
-  "34": [
+  "40": [
    "telok_tower"
   ],
-  "35": [
+  "41": [
    "xkids_1976"
   ],
-  "36": [
+  "42": [
    "xhawker_1976",
    "pk_shop"
   ],
-  "37": [
+  "43": [
    "remis_hawker"
   ],
-  "38": [
+  "44": [
    "xparade",
    "sjkc_chungcheng"
   ],
-  "39": [
+  "45": [
    "xnight_market"
   ],
-  "40": [
+  "46": [
    "kurau_stall"
   ],
-  "41": [
+  "47": [
    "pangkor_aerial",
    "telukbatik"
   ],
-  "42": [
+  "48": [
    "xipoh_dawn"
   ],
-  "43": [
+  "49": [
    "xstation_night"
   ]
  },
@@ -838,6 +838,6 @@
  "skip_lines": [],
  "extra_after": {
   "2": 0.6,
-  "41": 0.3
+  "47": 0.3
  }
 }
