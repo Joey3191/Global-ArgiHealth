@@ -1,5 +1,30 @@
 # 《银色的地方》— 霹雳州宣传短片
 
+## 实拍版（推荐）：`perak-silver-land-real.mp4`
+
+1920×1080，30fps，99 秒。**画面全部是真实照片**，没有 AI 生成或手绘的画面。
+
+- 20 张照片都是摄影师在霹雳州实地拍摄的，来自 Wikimedia Commons，按各自的 CC 许可证或公有领域使用。每个镜头右上角标出地点、摄影师和许可证，片尾有完整名单，详见 `CREDITS.md`。
+- 其中有三张是 1976 年邦咯岛的老照片（Wilford Peloquin 摄），还有一张是 1916 年近打谷锡矿的老照片。片中都标明了年份。
+- 照片只做了裁切、缓慢推拉（Ken Burns）和交叉淡化，没有改动画面内容。选图时核对了拍摄地点：一张标题写着"怡保白咖啡"、实际拍于澳大利亚的照片已经剔除。
+- **没有 AI 配音。**旁白的文字以字幕形式出现。想要有声音的版本，最好由真人按 `timeline.js` 里的节奏录一遍（手机录音就行），再把录音混进去。
+- 配乐和第一版一样，是用程序合成的（`music.py`，`NOVOICE=1` 模式），不是 AI 生成的歌曲。也可以换成自己有版权的音乐。
+
+渲染：`real.html` + `real.js`（合成器）+ `shots.js`（每个镜头的照片、时间、推拉、署名）。照片在 `photos/`。
+
+```bash
+./fetch-fonts.sh
+NOVOICE=1 python3 music.py                                   # -> audio/score_real.wav (99 s)
+PAGE=real.html node capture.js frames /tmp/rframes 0 2970
+ffmpeg -framerate 30 -i /tmp/rframes/f%05d.jpg -i audio/score_real.wav -map 0:v -map 1:a \
+  -c:v libx264 -preset slow -crf 19 -pix_fmt yuv420p \
+  -c:a aac -b:a 192k -af "loudnorm=I=-16:TP=-1.5:LRA=11" -shortest -movflags +faststart perak-silver-land-real.mp4
+```
+
+---
+
+## 第一版（插画版）：`perak-silver-land.mp4`
+
 成片：`perak-silver-land.mp4`（1920×1080，30fps，93 秒，带中文字幕与旁白）
 
 ## 创意

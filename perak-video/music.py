@@ -1,13 +1,16 @@
 """Original score + sound design for 《银色的地方》, synthesised from scratch with numpy.
 
 Writes audio/score.wav (music + ambience) and audio/mix.wav (score ducked under the narration).
+With NOVOICE=1 (the photo version, no narration) it writes audio/score_real.wav instead:
+the score levelled on its own and run on to DUR (99 s, under the closing credits).
 """
 import numpy as np
 from scipy.signal import butter, sosfilt, fftconvolve, lfilter
 import wave, os
 
 SR = 44100
-DUR = 93.0
+NOVOICE = os.environ.get('NOVOICE') == '1'
+DUR = 99.0 if NOVOICE else 93.0
 N = int(SR * DUR)
 OFF = 3.0                     # narration starts here
 BEAT = 60 / 72                # 72 bpm
@@ -318,7 +321,7 @@ score = music + amb
 # global fade in/out (applied after levelling)
 fade = np.ones(N)
 fade[:ix(1.2)] = np.linspace(0, 1, ix(1.2)) ** 2
-fo0 = ix(DUR - 4.0)
+fo0 = ix(DUR - (7.0 if NOVOICE else 4.0))
 fade[fo0:] = np.linspace(1, 0, N - fo0) ** 1.5
 
 
@@ -353,6 +356,18 @@ def smooth(x, sec):
     m = (c[w:] - c[:-w]) / w
     return np.concatenate([np.full(w // 2, m[0]), m, np.full(len(x) - len(m) - w // 2, m[-1])])
 
+
+if NOVOICE:
+    # no narration: the music carries the film, held to an even level with room to breathe
+    mus = score.mean(0)
+    mr = movrms(mus, 3.0)
+    ref = np.median(mr[ix(4):ix(90)])
+    gain_db = 20 * np.log10(np.clip(ref / mr, 10 ** (-9 / 20), 10 ** (9 / 20)))
+    gain = 10 ** (smooth(gain_db, 3.0) / 20)
+    score = score * gain * fade
+    write_wav(os.path.join(HERE, 'audio', 'score_real.wav'), score / (np.max(np.abs(score)) + 1e-9) * 0.9)
+    print('score_real written', N / SR, 's')
+    raise SystemExit
 
 voice, sr = read_wav(os.path.join(HERE, 'audio', 'narration.wav'))
 assert sr == SR

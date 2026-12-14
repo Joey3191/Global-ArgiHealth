@@ -1,13 +1,15 @@
 // Usage:
 //   node capture.js stills <outDir> t1 t2 ...        -> PNG stills at the given times
 //   node capture.js frames <outDir> <from> <to>       -> JPEG frames [from, to) at FPS
+//   PAGE=real.html node capture.js ...                -> the same, for the photo version
 const { chromium } = require('playwright');
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
 
 const ROOT = __dirname;
-const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.ttf': 'font/ttf', '.woff2': 'font/woff2' };
+const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.ttf': 'font/ttf', '.woff2': 'font/woff2', '.jpg': 'image/jpeg', '.png': 'image/png' };
+const PAGE = process.env.PAGE || 'index.html'; // real.html for the photo version
 
 function serve() {
   return new Promise(res => {
@@ -29,7 +31,7 @@ function serve() {
   const browser = await chromium.launch({ args: ['--no-proxy-server', '--force-color-profile=srgb'] });
   const page = await browser.newPage({ viewport: { width: 1920, height: 1080 }, deviceScaleFactor: 1 });
   page.on('pageerror', e => console.error('PAGE ERROR', e.message));
-  await page.goto(`http://127.0.0.1:${port}/index.html`);
+  await page.goto(`http://127.0.0.1:${port}/${PAGE}`);
   await page.waitForFunction(() => window.READY === true || window.BOOT_ERROR, null, { timeout: 180000 });
   const err = await page.evaluate(() => window.BOOT_ERROR);
   if (err) { console.error(err); process.exit(1); }
