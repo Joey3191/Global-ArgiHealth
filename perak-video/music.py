@@ -1,6 +1,7 @@
 """Original score + sound design for 《银色的地方》, synthesised from scratch with numpy.
 
 Writes audio/score.wav (music + ambience) and audio/mix.wav (score ducked under the narration).
+With REAL=1 it writes audio/mix_real.wav: the same mix run on to 99 s for the photo version.
 With NOVOICE=1 (the photo version, no narration) it writes audio/score_real.wav instead:
 the score levelled on its own and run on to DUR (99 s, under the closing credits).
 """
@@ -10,7 +11,8 @@ import wave, os
 
 SR = 44100
 NOVOICE = os.environ.get('NOVOICE') == '1'
-DUR = 99.0 if NOVOICE else 93.0
+REAL = os.environ.get('REAL') == '1'      # photo version with narration: runs on under the credits
+DUR = 99.0 if (NOVOICE or REAL) else 93.0
 N = int(SR * DUR)
 OFF = 3.0                     # narration starts here
 BEAT = 60 / 72                # 72 bpm
@@ -321,7 +323,7 @@ score = music + amb
 # global fade in/out (applied after levelling)
 fade = np.ones(N)
 fade[:ix(1.2)] = np.linspace(0, 1, ix(1.2)) ** 2
-fo0 = ix(DUR - (7.0 if NOVOICE else 4.0))
+fo0 = ix(DUR - (7.0 if (NOVOICE or REAL) else 4.0))
 fade[fo0:] = np.linspace(1, 0, N - fo0) ** 1.5
 
 
@@ -390,8 +392,9 @@ gain_db = 20 * np.log10(np.clip(target / mr, 10 ** (-12 / 20), 10 ** (14 / 20)))
 gain = 10 ** (smooth(gain_db, 1.6) / 20)
 score = score * gain * fade
 
-write_wav(os.path.join(HERE, 'audio', 'score.wav'), score / (np.max(np.abs(score)) + 1e-9) * 0.7)
+sfx = '_real' if REAL else ''
+write_wav(os.path.join(HERE, 'audio', f'score{sfx}.wav'), score / (np.max(np.abs(score)) + 1e-9) * 0.7)
 mix = score + np.vstack([vb, vb])
 mix = mix / (np.max(np.abs(mix)) + 1e-9) * 0.95
-write_wav(os.path.join(HERE, 'audio', 'mix.wav'), mix)
+write_wav(os.path.join(HERE, 'audio', f'mix{sfx}.wav'), mix)
 print('score + mix written', N / SR, 's')

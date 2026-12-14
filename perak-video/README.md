@@ -1,6 +1,10 @@
 # 《银色的地方》— 霹雳州宣传短片
 
-## 实拍版（推荐）：`perak-silver-land-real.mp4`
+## 完整版（推荐）：`perak-silver-land-full.mp4`
+
+实拍照片 + 中文旁白 + 配乐 + 字幕，99 秒，1080p。画面与下面的实拍版相同，加上了第一版的旁白（ElevenLabs 生成；免费版不能商用，正式投放请换真人或付费重录）。重新混音：`REAL=1 python3 music.py` 生成 `audio/mix_real.wav`，再用 `-c:v copy` 把它和实拍版的画面合在一起。
+
+## 实拍版（无旁白）：`perak-silver-land-real.mp4`
 
 1920×1080，30fps，99 秒。**画面全部是真实照片**，没有 AI 生成或手绘的画面。
 
