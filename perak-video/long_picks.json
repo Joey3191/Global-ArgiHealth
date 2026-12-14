@@ -773,6 +773,38 @@
    "note_zh": "实加里 · 海龟保育及资讯中心",
    "note_ms": "Segari · Pusat Konservasi dan Penerangan Penyu",
    "src": "https://upload.wikimedia.org/wikipedia/commons/7/74/Pusat_Konservasi_dan_Penerangan_Penyu_%28PKPP%29_Segari%2C_Pasir_Panjang_20231222_130839.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+   "key": "durian_mk_own",
+   "by": "UWIN TRAVEL",
+   "lic": "own photo",
+   "title": "(supplied by UWIN TRAVEL)",
+   "note_zh": "猫山王榴梿",
+   "note_ms": "Durian Musang King"
+  },
+  {
+   "key": "turtle_big",
+   "by": "UWIN TRAVEL",
+   "lic": "own photo",
+   "title": "(supplied by UWIN TRAVEL)",
+   "note_zh": "实加里 · 海龟保育中心",
+   "note_ms": "Segari · Pusat Penyu"
+  },
+  {
+   "key": "turtle_tank",
+   "by": "UWIN TRAVEL",
+   "lic": "own photo",
+   "title": "(supplied by UWIN TRAVEL)",
+   "note_zh": "实加里 · 保育池里的小海龟",
+   "note_ms": "Segari · anak penyu di kolam"
+  },
+  {
+   "key": "turtle_kids",
+   "by": "UWIN TRAVEL",
+   "lic": "own photo",
+   "title": "(supplied by UWIN TRAVEL)",
+   "note_zh": "实加里 · 海龟保育中心",
+   "note_ms": "Segari · Pusat Penyu"
   }
  ],
  "lines": {
@@ -973,13 +1005,17 @@
    "pomelo"
   ],
   "48": [
+   "durian_mk_own",
    "durian_pile"
   ],
   "33": [
-   "segari_beach"
+   "segari_beach",
+   "turtle_big"
   ],
   "34": [
-   "pkpp_sign"
+   "pkpp_sign",
+   "turtle_tank",
+   "turtle_kids"
   ]
  },
  "hook": [
