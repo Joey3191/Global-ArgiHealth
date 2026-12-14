@@ -1,11 +1,41 @@
-# 《银色的地方》— 霹雳州宣传短片
+# 《银色的地方》— 霹雳州宣传片
 
-## UWIN TRAVEL 品牌版：`uwin-perak-narrated.mp4` / `uwin-perak-no-voice.mp4`
+## 4 分钟长片（华语 / 马来语）：`uwin-perak-long-zh.mp4` / `uwin-perak-long-ms.mp4`
+
+介绍整个霹雳州，华语版约 3 分 57 秒，马来语版约 4 分 13 秒，1920×1080，30fps。两个版本的画面、地图和配乐一样，旁白和字幕各用一种语言，**每一句字幕都有人读出来**。
+
+- 路线：近打谷锡矿 → 凯利古堡 → 怡保（白咖啡、旧街场壁画、石灰岩洞庙）→ 金宝（老街、拉曼大学）→ 打巴 → 江沙（乌布迪亚清真寺、Labu Sayong）→ 玲珑谷（UNESCO 世界遗产、“霹雳人”）→ 皇家贝伦雨林 → 太平（雨树、马来亚第一条铁路和第一座博物馆）→ 十八丁（水上渔村、炭窑、海豚）→ 班台 → 红土坎 → 邦咯岛（咸鱼、福临宫）→ 实兆远一带的大伯公庙 → 安顺斜塔 → 霹雳人的“吃饱了吗？”
+- 开头 6 秒快剪：10 个地方，每 0.6 秒一个画面、一个大字地名，鼓点卡在每一刀上，最后一声重低音落在 UWIN TRAVEL 的 logo 上。
+- 霹雳地图：旁白讲到“北边是雨林、西边是大海、中间是石灰岩山和霹雳河”时，地图上逐个点亮。之后右上角一直有小地图，金色路线跟着旁白走到哪里画到哪里。
+- 大字数字：100+ 年锡矿、10,000+ 年前的“霹雳人”、比亚马逊更古老的雨林、马来亚第一条铁路、一窑木炭烧 1 个月、斜塔 100+ 年……
+- 配乐（`music_long.py`）是程序合成的原创音乐：100 bpm 的节奏，城堡和山洞时收住，沿海一段最满，片尾放大；底下有每个地方的声音（咖啡店、庙钟、太平的雨、雨林、海浪和海鸥、渡轮汽笛、夜市）。旁白一说话，音乐自动压低。
+- 右下角 UWIN TRAVEL 角标从第一帧到最后一帧都在。
+- 照片全部是真实照片（Wikimedia Commons），每个镜头上方标出地点和摄影师，片尾列出全部摄影师，详见 `CREDITS_LONG.md`。
+
+旁白是 ElevenLabs 免费账号生成的 AI 声音（华语：Heidi；马来语：Ijam）。免费账号生成的声音不能用于商业用途，正式投放广告前，请用付费账号重新生成，或者找真人照着字幕录一遍。
+
+重新制作：
+
+```bash
+ffmpeg -i audio/long_zh_take1.mp3 -ac 1 -ar 44100 audio/long_zh_take1.wav
+python3 tools/build_long.py zh audio/long_zh_take1.wav   # 切句、排时间轴 -> long_zh.js / long_zh.json / audio/long_narr_zh.wav
+python3 music_long.py zh                                  # -> audio/long_mix_zh.wav
+PAGE=long_zh.html node capture.js frames /tmp/lz 0 7102
+ffmpeg -framerate 30 -i /tmp/lz/f%05d.jpg -vf hqdn3d=0:0:3:3 -c:v libx264 -preset slow -b:v 2700k -pass 1 -an -f mp4 /dev/null
+ffmpeg -framerate 30 -i /tmp/lz/f%05d.jpg -i audio/long_mix_zh.wav -map 0:v -map 1:a -vf hqdn3d=0:0:3:3 \
+  -c:v libx264 -preset slow -b:v 2700k -pass 2 -pix_fmt yuv420p -c:a aac -b:a 192k \
+  -af "loudnorm=I=-15:TP=-1.5:LRA=11" -shortest -movflags +faststart uwin-perak-long-zh.mp4
+# 马来语：把 zh 换成 ms，旁白用 audio/long_ms_take2.mp3，共 7586 帧
+```
+
+旁白文字、地名、数字在 `tools/long_script.py`；每一句配哪张照片、开头快剪用哪些照片在 `long_picks.json`；地图数据 `map_perak.js` 由 `tools/make_map.py` 从 Natural Earth 生成。
+
+## 99 秒 UWIN TRAVEL 品牌版：`uwin-perak-narrated.mp4` / `uwin-perak-no-voice.mp4`
 
 画面、字幕、配乐都和完整版一样，加上了出品方：
 
 - 开场 0.5–3 秒：UWIN TRAVEL 的 logo，下面写"出品"。
-- 全片右下角：地球标 + UWIN TRAVEL + 电话 016-6667513。视频被转发、截屏以后，仍然看得到是谁出品的。
+- 全片右下角：地球标 + UWIN TRAVEL + 电话 016-6667513，从第一帧到最后一帧都在。视频被转发、截屏以后，仍然看得到是谁出品的。
 - 片尾"Jom ke Perak!"下方：logo、"UWIN TRAVEL SDN. BHD. 出品"和联络方式（JOEY M CHONG 016-6667513）。
 - 最后的摄影师名单：出品方和联络方式。
 

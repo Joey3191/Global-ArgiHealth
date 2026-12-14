@@ -1,0 +1,378 @@
+{
+ "total": 252.83999999999986,
+ "end_card_out": 244.33999999999986,
+ "end_t0": 234.33999999999986,
+ "hook": {
+  "t0": 0.45,
+  "beat": 0.6,
+  "n": 10,
+  "end": 6.45
+ },
+ "brand": [
+  6.5,
+  9.2
+ ],
+ "start": 9.6,
+ "chapters": [
+  {
+   "id": "open",
+   "s": 6.45,
+   "e": 26.05
+  },
+  {
+   "id": "kinta",
+   "s": 26.05,
+   "e": 36.77
+  },
+  {
+   "id": "kellie",
+   "s": 36.77,
+   "e": 49.59
+  },
+  {
+   "id": "ipoh",
+   "s": 49.59,
+   "e": 65.01
+  },
+  {
+   "id": "cave",
+   "s": 65.01,
+   "e": 71.11
+  },
+  {
+   "id": "kampar",
+   "s": 71.11,
+   "e": 88.86
+  },
+  {
+   "id": "tapah",
+   "s": 88.86,
+   "e": 96.37
+  },
+  {
+   "id": "kk",
+   "s": 96.37,
+   "e": 109.36
+  },
+  {
+   "id": "lenggong",
+   "s": 109.36,
+   "e": 118.36
+  },
+  {
+   "id": "belum",
+   "s": 118.36,
+   "e": 122.83
+  },
+  {
+   "id": "taiping",
+   "s": 122.83,
+   "e": 137.52
+  },
+  {
+   "id": "sepetang",
+   "s": 137.52,
+   "e": 157.22
+  },
+  {
+   "id": "remis",
+   "s": 157.22,
+   "e": 169.03
+  },
+  {
+   "id": "lumut",
+   "s": 169.03,
+   "e": 173.91
+  },
+  {
+   "id": "pangkor",
+   "s": 173.91,
+   "e": 185.17
+  },
+  {
+   "id": "sitiawan",
+   "s": 185.17,
+   "e": 190.09
+  },
+  {
+   "id": "pangkor",
+   "s": 190.09,
+   "e": 196.12
+  },
+  {
+   "id": "telok",
+   "s": 196.12,
+   "e": 203.8
+  },
+  {
+   "id": "people",
+   "s": 203.8,
+   "e": 225.99
+  },
+  {
+   "id": "end",
+   "s": 225.99,
+   "e": 244.34
+  }
+ ],
+ "lines": [
+  {
+   "s": 9.6,
+   "e": 13.53,
+   "text": "Kalau awak tanya apa warna Perak, saya akan jawab… perak."
+  },
+  {
+   "s": 13.98,
+   "e": 16.02,
+   "text": "Namanya sendiri pun sudah berkilau."
+  },
+  {
+   "s": 17.42,
+   "e": 24.8,
+   "text": "Di utara ada hutan hujan, di barat ada laut, dan di tengahnya bukit batu kapur serta Sungai Perak yang panjang."
+  },
+  {
+   "s": 26.4,
+   "e": 30.82,
+   "text": "Lebih seabad lalu, bijih timah di Lembah Kinta membuat tanah ini bersinar."
+  },
+  {
+   "s": 31.27,
+   "e": 36.12,
+   "text": "Kapal korek bekerja siang dan malam — Ipoh dan Kampar berkembang kerana timah."
+  },
+  {
+   "s": 37.12,
+   "e": 43.45,
+   "text": "Seorang peladang Scotland membina istana di atas bukit, kononnya untuk isterinya — tapi ia tak pernah siap."
+  },
+  {
+   "s": 43.9,
+   "e": 48.94,
+   "text": "Kemudian, lombong-lombong menjadi sunyi. Tapi cahaya itu… tak pernah pergi."
+  },
+  {
+   "s": 49.94,
+   "e": 54.66,
+   "text": "Ia tinggal dalam secawan kopi putih pagi di Ipoh, dalam sepinggan ayam tauge."
+  },
+  {
+   "s": 55.11,
+   "e": 58.74,
+   "text": "Tauke tak tanya awak nak minum apa — dia masih ingat pesanan awak."
+  },
+  {
+   "s": 59.19,
+   "e": 64.36,
+   "text": "Di dinding bandar lama, seorang pak cik menghirup kopi — seperti kenangan seluruh kota."
+  },
+  {
+   "s": 65.36,
+   "e": 70.46,
+   "text": "Ia bersembunyi dalam gua batu kapur — sebatang colok, harapan beberapa generasi."
+  },
+  {
+   "s": 71.46,
+   "e": 75.44,
+   "text": "Sedikit ke selatan, Kampar — pekan yang lahir daripada timah."
+  },
+  {
+   "s": 75.89,
+   "e": 82.17,
+   "text": "Rumah kedai lamanya hampir seratus tahun, dan biskut ayam serta pau kari ayamnya masih rasa yang sama."
+  },
+  {
+   "s": 82.62,
+   "e": 88.21,
+   "text": "Kini, Universiti Tunku Abdul Rahman membawa orang muda ke sini, dan pekan ini hidup semula."
+  },
+  {
+   "s": 89.21,
+   "e": 95.72,
+   "text": "Ke selatan lagi, di Tapah, air terjun dalam hutan jatuh dari tempat tinggi — sejuk dan semula jadi."
+  },
+  {
+   "s": 96.72,
+   "e": 100.73,
+   "text": "Ikut Sungai Perak ke utara, sampailah ke bandar diraja Kuala Kangsar."
+  },
+  {
+   "s": 101.18,
+   "e": 103.85,
+   "text": "Kubah emas Masjid Ubudiah menyambut senja."
+  },
+  {
+   "s": 104.3,
+   "e": 108.71,
+   "text": "Di tepi sungai, tukang tembikar masih membakar labu sayong yang hitam berkilat."
+  },
+  {
+   "s": 109.71,
+   "e": 117.71,
+   "text": "Lebih ke utara, Lembah Lenggong — tapak warisan dunia UNESCO. Di sinilah ditemui Orang Perak, berusia lebih sepuluh ribu tahun."
+  },
+  {
+   "s": 118.71,
+   "e": 122.18,
+   "text": "Hutan Diraja Belum pula dikatakan lebih tua daripada Amazon."
+  },
+  {
+   "s": 123.18,
+   "e": 127.17,
+   "text": "Ke barat daya, Taiping — bandar paling banyak hujan di Semenanjung."
+  },
+  {
+   "s": 127.62,
+   "e": 131.61,
+   "text": "Pokok hujan-hujan tunduk ke tasik, seperti berbisik pada kawan lama."
+  },
+  {
+   "s": 132.06,
+   "e": 136.87,
+   "text": "Landasan kereta api pertama dan muzium pertama di Tanah Melayu, semuanya di sini."
+  },
+  {
+   "s": 137.87,
+   "e": 141.19,
+   "text": "Hujung landasan itu sampai ke tepi laut — Kuala Sepetang."
+  },
+  {
+   "s": 141.64,
+   "e": 147.52,
+   "text": "Rumah kayu nelayan berdiri di atas air, dan hutan bakau menjaga pantai ini lebih seratus tahun."
+  },
+  {
+   "s": 147.97,
+   "e": 152.54,
+   "text": "Di dapur arang, kayu bakau dibakar perlahan — sebulan untuk satu dapur."
+  },
+  {
+   "s": 152.99,
+   "e": 156.57,
+   "text": "Kalau bernasib baik, awak boleh nampak ikan lumba-lumba di muara sungai."
+  },
+  {
+   "s": 157.57,
+   "e": 163.05,
+   "text": "Menyusur pantai ke selatan, tak jauh, ada Pantai Remis — pekan nelayan yang hidup dari laut."
+  },
+  {
+   "s": 163.5,
+   "e": 168.38,
+   "text": "Hari nelayan bermula sebelum subuh; ikan yang baru naik masih berbau air laut."
+  },
+  {
+   "s": 169.38,
+   "e": 173.26,
+   "text": "Kemudian Lumut — feri berulang-alik membawa orang ke Pulau Pangkor."
+  },
+  {
+   "s": 174.26,
+   "e": 179.75,
+   "text": "Di pulau, ikan bilis dan ikan masin dijemur di merata tempat — udaranya berbau laut."
+  },
+  {
+   "s": 180.2,
+   "e": 184.52,
+   "text": "Asap colok di Kuil Foo Lin Kong mendoakan mereka yang turun ke laut."
+  },
+  {
+   "s": 185.52,
+   "e": 189.44,
+   "text": "Di seberang, di Sitiawan, Kuil Tua Pek Kong menghadap laut."
+  },
+  {
+   "s": 190.44,
+   "e": 195.47,
+   "text": "Petang, bot nelayan pulang, dan matahari tenggelam perlahan ke Selat Melaka."
+  },
+  {
+   "s": 196.47,
+   "e": 203.15,
+   "text": "Lebih ke selatan, Menara Condong Teluk Intan — lebih seratus tahun, senget tapi masih teguh."
+  },
+  {
+   "s": 204.15,
+   "e": 207.76,
+   "text": "Tapi yang paling berharga di Perak, bukan pemandangannya."
+  },
+  {
+   "s": 208.21,
+   "e": 212.0,
+   "text": "Masuklah kedai mana pun, pasti ada orang angkat muka dan bertanya —"
+  },
+  {
+   "s": 212.45,
+   "e": 213.11,
+   "text": "Dah makan?",
+   "big": true
+  },
+  {
+   "s": 213.81,
+   "e": 218.49,
+   "text": "Dalam bahasa Melayu, Cina atau Tamil — ia tetap tanda kasih yang sama."
+  },
+  {
+   "s": 218.94,
+   "e": 223.05,
+   "text": "Bila lampu pasar malam menyala, setiap meja penuh dengan cerita."
+  },
+  {
+   "s": 223.5,
+   "e": 225.34,
+   "text": "Di sini, tiada orang asing."
+  },
+  {
+   "s": 226.34,
+   "e": 229.82,
+   "text": "Bukitnya perak, lautnya biru, orangnya mesra."
+  },
+  {
+   "s": 230.27,
+   "e": 233.44,
+   "text": "Datanglah ke Perak. Tempat awak, kami dah simpan."
+  }
+ ],
+ "cues": {
+  "title": [
+   13.83,
+   17.82
+  ],
+  "dm": {
+   "q": 212.45,
+   "rows": 213.81,
+   "end": 218.39
+  },
+  "end": 234.34,
+  "brand": [
+   6.5,
+   9.2
+  ],
+  "map": {
+   "s": 17.57,
+   "e": 25.5,
+   "words": [
+    {
+     "key": "north",
+     "label": "Hutan hujan",
+     "t": 18.184
+    },
+    {
+     "key": "west",
+     "label": "Laut",
+     "t": 19.913
+    },
+    {
+     "key": "centre",
+     "label": "Bukit batu kapur",
+     "t": 21.442
+    },
+    {
+     "key": "river",
+     "label": "Sungai Perak",
+     "t": 22.971
+    }
+   ]
+  }
+ }
+}

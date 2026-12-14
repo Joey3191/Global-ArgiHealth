@@ -160,10 +160,9 @@ function overlayCredits(g, t) {
     txt(g, s, x, 330 + r * lh, { font: `500 ${Math.round(lh * .62)}px "LXGW WenKai"`, color: '#dcd4c4', align: cols === 1 ? 'center' : (c === 0 ? 'right' : 'left'), alpha: a });
   });
   if (BRAND) {
-    txt(g, `出品：${BRAND.name}`, W / 2, H - BAR - (BRAND.line ? 112 : 82), { font: '500 30px "LXGW WenKai"', color: '#e6dccb', alpha: a, ls: 4 });
-    if (BRAND.line) txt(g, BRAND.line, W / 2, H - BAR - 74, { font: '500 26px "LXGW WenKai"', color: '#ecc964', alpha: a * .95, ls: 2 });
+    txt(g, `出品：${BRAND.name}`, W / 2, H - BAR - (BRAND.line ? 92 : 62), { font: '500 30px "LXGW WenKai"', color: '#e6dccb', alpha: a, ls: 4 });
+    if (BRAND.line) txt(g, BRAND.line, W / 2, H - BAR - 52, { font: '500 26px "LXGW WenKai"', color: '#ecc964', alpha: a * .95, ls: 2 });
   }
-  txt(g, '文字与剪辑：Claude · 配乐：程序合成', W / 2, H - BAR - 40, { font: '500 24px "LXGW WenKai"', color: '#8f887c', alpha: a, ls: 3 });
 }
 
 // ---------------------------------------------------------------- brand (brand.js)
@@ -199,18 +198,18 @@ function brandLayer(g, t) {
       txt(g, '出品', W / 2, LOGO ? 668 : 600, { font: '500 30px "LXGW WenKai"', color: '#d9d2c4', alpha: o * .9, ls: 16, shadow: 14 });
     }
   }
-  // the whole film: a mark in the bottom-right of the frame, so a shared copy still says who made it
-  const m = sstep(3.0, 4.0, t) * (1 - sstep(END_CARD_OUT - .8, END_CARD_OUT, t)) * (1 - fadeWin(t, 82.8, END_CARD_OUT, .6, .1));
-  if (m > 0) {
-    const x = W - 56, nm = BRAND.short || BRAND.name;
-    const f1 = '600 28px "LXGW WenKai"', f2 = '500 22px "LXGW WenKai"';
-    const tw = Math.max(textW(g, nm, f1, 3), BRAND.tel ? textW(g, BRAND.tel, f2, 2) : 0);
-    const two = !!BRAND.tel, y1 = two ? H - BAR / 2 - 6 : H - BAR / 2 + 10;
-    txt(g, nm, x, y1, { font: f1, color: '#ecc964', align: 'right', alpha: m * .92, ls: 3, shadow: 8 });
-    if (two) txt(g, BRAND.tel, x, y1 + 30, { font: f2, color: '#ddd6c8', align: 'right', alpha: m * .85, ls: 2 });
-    const mk_ = ICON || LOGO;
-    if (mk_) drawImgMark(g, mk_, mk_ === LOGO && LOGO_OPAQUE, x - tw - 16 - (mk_.width / mk_.height * 66) / 2, H - BAR / 2, 66, m * .95);
-  }
+}
+// the corner mark: the same place and size from the first frame to the last, so a shared copy always says who made it
+function brandMark(g) {
+  if (!BRAND) return;
+  const x = W - 56, nm = BRAND.short || BRAND.name;
+  const f1 = '600 28px "LXGW WenKai"', f2 = '500 22px "LXGW WenKai"';
+  const tw = Math.max(textW(g, nm, f1, 3), BRAND.tel ? textW(g, BRAND.tel, f2, 2) : 0);
+  const two = !!BRAND.tel, y1 = two ? H - BAR / 2 - 6 : H - BAR / 2 + 10;
+  txt(g, nm, x, y1, { font: f1, color: '#ecc964', align: 'right', alpha: .92, ls: 3, shadow: 8 });
+  if (two) txt(g, BRAND.tel, x, y1 + 30, { font: f2, color: '#ddd6c8', align: 'right', alpha: .85, ls: 2 });
+  const mk_ = ICON || LOGO;
+  if (mk_) drawImgMark(g, mk_, mk_ === LOGO && LOGO_OPAQUE, x - tw - 16 - (mk_.width / mk_.height * 66) / 2, H - BAR / 2, 66, .95);
 }
 function brandEnd(g, t, a) { // under the end card
   if (!BRAND || a <= 0) return;
@@ -254,6 +253,7 @@ function renderFrame(t) {
   brandLayer(M, t);
   const fade = Math.max(1 - sstep(0, 1.6, t), sstep(TOTAL - 1.2, TOTAL - .05, t));
   if (fade > 0) { M.fillStyle = `rgba(0,0,0,${fade})`; M.fillRect(0, 0, W, H); }
+  brandMark(M); // over everything, so every frame carries it
 }
 
 function loadImg(src) { return new Promise((res, rej) => { const im = new Image(); im.onload = () => res(im); im.onerror = () => rej(new Error('image ' + src)); im.src = src; }); }

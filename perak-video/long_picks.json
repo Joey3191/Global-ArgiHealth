@@ -1,0 +1,839 @@
+{
+ "photos": [
+  {
+   "key": "xipoh_dawn",
+   "by": "Su Siock Ching",
+   "lic": "CC BY-SA 4.0",
+   "title": "Ipoh, The Capital City of the Malaysian State of Perak.jpg",
+   "note_zh": "怡保",
+   "note_ms": "Ipoh"
+  },
+  {
+   "key": "xlimestone",
+   "by": "Aczoom20",
+   "lic": "CC BY-SA 4.0",
+   "title": "Limestone Hill.jpg",
+   "note_zh": "怡保 · 石灰岩山",
+   "note_ms": "Ipoh · bukit batu kapur"
+  },
+  {
+   "key": "xtinmine_1916",
+   "by": "Internet Archive Book Images",
+   "lic": "Public domain",
+   "title": "The Quarterly journal of the Geological Society of London (1916) (14784623302).jpg",
+   "note_zh": "1916 · 近打谷 Kramat Pulai 锡矿",
+   "note_ms": "1916 · lombong timah Kramat Pulai, Lembah Kinta"
+  },
+  {
+   "key": "xdredge",
+   "by": "LokHK99",
+   "lic": "CC BY-SA 4.0",
+   "title": "Tin mining Museum Kinta, Malaysia.jpg",
+   "note_zh": "近打锡矿博物馆的铁船",
+   "note_ms": "Kapal korek di Muzium Perlombongan Kinta"
+  },
+  {
+   "key": "xwhite_coffee_shop",
+   "by": "CK Tan",
+   "lic": "CC BY 3.0",
+   "title": "Ipoh Famous White Coffee - panoramio.jpg",
+   "note_zh": "怡保旧街场 · 白咖啡老店",
+   "note_ms": "Pekan Lama Ipoh · kedai kopi putih"
+  },
+  {
+   "key": "xuncle_mural",
+   "by": "Natsudragon",
+   "lic": "CC BY-SA 4.0",
+   "title": "Old Uncle with White Coffee.jpg",
+   "note_zh": "怡保旧街场 · Ernest Zacharevic 壁画",
+   "note_ms": "Pekan Lama Ipoh · mural Ernest Zacharevic"
+  },
+  {
+   "key": "xcave",
+   "by": "Cerevisae",
+   "lic": "CC BY-SA 4.0",
+   "title": "Kek Look Tong cave chamber formations with lightning.jpg",
+   "note_zh": "怡保 · 极乐洞",
+   "note_ms": "Ipoh · Gua Kek Look Tong"
+  },
+  {
+   "key": "xincense",
+   "by": "shankar s.",
+   "lic": "CC BY 2.0",
+   "title": "Taoist prayer doodads and offerings inside Ipoh's Ling Sen Tong cave temple (53472204814).jpg",
+   "note_zh": "怡保 · 灵仙岩",
+   "note_ms": "Ipoh · Gua Ling Sen Tong"
+  },
+  {
+   "key": "xtaiping_mist",
+   "by": "Photo Dharma",
+   "lic": "CC BY 2.0",
+   "title": "08 Scenic View (9064994760).jpg",
+   "note_zh": "太平湖",
+   "note_ms": "Taman Tasik Taiping"
+  },
+  {
+   "key": "xubudiah",
+   "by": "Ranjith Mehenderkar",
+   "lic": "CC BY-SA 4.0",
+   "title": "Ubudiah Mosque, Kuala Kangsar, Perak.jpg",
+   "note_zh": "江沙 · 乌布迪亚清真寺",
+   "note_ms": "Kuala Kangsar · Masjid Ubudiah"
+  },
+  {
+   "key": "xkk_evening",
+   "by": "Muqree",
+   "lic": "CC BY-SA 4.0",
+   "title": "Evening's Cloud at Chandan Putri Park,Kuala Kangsar,Perak.jpg",
+   "note_zh": "江沙 · 黄昏",
+   "note_ms": "Kuala Kangsar · senja"
+  },
+  {
+   "key": "xpangkor_sunset",
+   "by": "ogwen",
+   "lic": "CC BY-SA 3.0",
+   "title": "Sunset on Pangkor Island - panoramio.jpg",
+   "note_zh": "邦咯岛 · 日落",
+   "note_ms": "Pulau Pangkor · matahari terbenam"
+  },
+  {
+   "key": "xbelum",
+   "by": "Ckpixel",
+   "lic": "CC BY-SA 4.0",
+   "title": "The Royal Belum Rainforest.jpg",
+   "note_zh": "皇家贝伦雨林",
+   "note_ms": "Hutan Diraja Belum"
+  },
+  {
+   "key": "xhawker_1976",
+   "by": "Wilford Peloquin",
+   "lic": "CC BY 2.0",
+   "title": "058 Pangkor, July 1976 (51746732765).jpg",
+   "note_zh": "1976 · 邦咯岛的小贩摊",
+   "note_ms": "1976 · gerai penjaja, Pulau Pangkor"
+  },
+  {
+   "key": "xnight_market",
+   "by": "Insankerdilmahubersuara1993",
+   "lic": "CC BY-SA 4.0",
+   "title": "Landmark of Ipoh (5).jpg",
+   "note_zh": "怡保 · 夜市",
+   "note_ms": "Ipoh · pasar malam"
+  },
+  {
+   "key": "xparade",
+   "by": "hams Nocete",
+   "lic": "CC BY-SA 2.0",
+   "title": "Dance at the 2017 Ipoh Cultural Parade.jpg",
+   "note_zh": "怡保 · 2017 文化游行",
+   "note_ms": "Ipoh · Perarakan Budaya 2017"
+  },
+  {
+   "key": "xkids_1976",
+   "by": "Wilford Peloquin",
+   "lic": "CC BY 2.0",
+   "title": "052 Pangkor, July 1976 (51745846366).jpg",
+   "note_zh": "1976 · 邦咯岛",
+   "note_ms": "1976 · Pulau Pangkor"
+  },
+  {
+   "key": "xstation_night",
+   "by": "Leonardo0511",
+   "lic": "CC BY-SA 4.0",
+   "title": "Ipoh Train Station At Night.jpg",
+   "note_zh": "怡保火车站",
+   "note_ms": "Stesen Kereta Api Ipoh"
+  },
+  {
+   "key": "pangkor_dawn",
+   "by": "MithunAhamed",
+   "lic": "CC BY-SA 4.0",
+   "title": "Dawn on the Ocean at Pangkor Island.jpg",
+   "note_zh": "邦咯岛 · 清晨的海",
+   "note_ms": "Pulau Pangkor · laut waktu subuh",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Dawn_on_the_Ocean_at_Pangkor_Island.jpg"
+  },
+  {
+   "key": "pangkor_aerial",
+   "by": "Cmglee",
+   "lic": "CC BY-SA 4.0",
+   "title": "Cmglee Malaysia Pangkor Island and Lumut.jpg",
+   "note_zh": "邦咯岛与红土坎 · 航拍",
+   "note_ms": "Pulau Pangkor dan Lumut · dari udara",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/8/85/Cmglee_Malaysia_Pangkor_Island_and_Lumut.jpg"
+  },
+  {
+   "key": "pangkor_boats",
+   "by": "Michael",
+   "lic": "Public domain",
+   "title": "Boats at Pangkor Island.jpg",
+   "note_zh": "邦咯岛 · 渔船",
+   "note_ms": "Pulau Pangkor · bot nelayan",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/0/05/Boats_at_Pangkor_Island.jpg"
+  },
+  {
+   "key": "pk_drying",
+   "by": "Arne Müseler",
+   "lic": "CC BY-SA 3.0 de",
+   "title": "Trockenfisch pulau pangkor malaysia 3.jpg",
+   "note_zh": "邦咯岛 · 处理鱼货",
+   "note_ms": "Pulau Pangkor · memproses ikan",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Trockenfisch_pulau_pangkor_malaysia_3.jpg"
+  },
+  {
+   "key": "pk_drying2",
+   "by": "Arne Müseler",
+   "lic": "CC BY-SA 3.0 de",
+   "title": "Trockenfisch pulau pangkor malaysia 6.jpg",
+   "note_zh": "邦咯岛 · 晒鱼干",
+   "note_ms": "Pulau Pangkor · menjemur ikan",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Trockenfisch_pulau_pangkor_malaysia_6.jpg"
+  },
+  {
+   "key": "pk_shop",
+   "by": "Arne Müseler",
+   "lic": "CC BY-SA 3.0 de",
+   "title": "Trockenfisch pulau pangkor malaysia 7.jpg",
+   "note_zh": "邦咯岛 · 海产干货店",
+   "note_ms": "Pulau Pangkor · kedai ikan kering",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Trockenfisch_pulau_pangkor_malaysia_7.jpg"
+  },
+  {
+   "key": "flk1",
+   "by": "Arne Müseler",
+   "lic": "CC BY-SA 3.0 de",
+   "title": "Foo Lin Kong Temple 1.jpg",
+   "note_zh": "邦咯岛 · 福临宫",
+   "note_ms": "Pulau Pangkor · Kuil Foo Lin Kong",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Foo_Lin_Kong_Temple_1.jpg"
+  },
+  {
+   "key": "flk4",
+   "by": "Arne Müseler",
+   "lic": "CC BY-SA 3.0 de",
+   "title": "Foo Lin Kong Temple 4.jpg",
+   "note_zh": "邦咯岛 · 福临宫",
+   "note_ms": "Pulau Pangkor · Kuil Foo Lin Kong",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Foo_Lin_Kong_Temple_4.jpg"
+  },
+  {
+   "key": "lumut_jetty",
+   "by": "---=XEON=---",
+   "lic": "CC BY 3.0",
+   "title": "Boat Station - panoramio.jpg",
+   "note_zh": "红土坎 · 渡轮码头",
+   "note_ms": "Lumut · jeti feri",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Boat_Station_-_panoramio.jpg"
+  },
+  {
+   "key": "lumut_ferry",
+   "by": "Ahmad Saiful Bahri",
+   "lic": "CC BY 3.0",
+   "title": "Lumut, Perak, Malaysia - panoramio (1).jpg",
+   "note_zh": "红土坎 · 开往邦咯岛的渡轮",
+   "note_ms": "Lumut · feri ke Pulau Pangkor",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Lumut%2C_Perak%2C_Malaysia_-_panoramio_%281%29.jpg"
+  },
+  {
+   "key": "telukbatik",
+   "by": "Firdaus Latif",
+   "lic": "CC BY-SA 2.0",
+   "title": "Teluk batik (5714103642).jpg",
+   "note_zh": "红土坎 · 直落峇迪的黄昏",
+   "note_ms": "Teluk Batik, Lumut · senja",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/0/07/Teluk_batik_%285714103642%29.jpg"
+  },
+  {
+   "key": "sjkc_chungcheng",
+   "by": "Wiki Farazi",
+   "lic": "CC0",
+   "title": "SJKC Chung Cheng, Sitiawan 20231220 144610.jpg",
+   "note_zh": "实兆远 · 中正华小",
+   "note_ms": "Sitiawan · SJKC Chung Cheng",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/a/af/SJKC_Chung_Cheng%2C_Sitiawan_20231220_144610.jpg"
+  },
+  {
+   "key": "charcoal_smoke",
+   "by": "udeyismail",
+   "lic": "CC BY-SA 2.0",
+   "title": "Charcoal factory, Kuala Sepetang (6134069135).jpg",
+   "note_zh": "十八丁 · 炭窑",
+   "note_ms": "Kuala Sepetang · kilang arang",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/3/31/Charcoal_factory%2C_Kuala_Sepetang_%286134069135%29.jpg"
+  },
+  {
+   "key": "charcoal_kiln",
+   "by": "udeyismail",
+   "lic": "CC BY-SA 2.0",
+   "title": "Kuala Sepetang Charcoal Factory (6116751110).jpg",
+   "note_zh": "十八丁 · 炭窑里",
+   "note_ms": "Kuala Sepetang · dalam dapur arang",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Kuala_Sepetang_Charcoal_Factory_%286116751110%29.jpg"
+  },
+  {
+   "key": "sepetang_sunset",
+   "by": "WIL",
+   "lic": "CC BY 2.0",
+   "title": "Kuala Sepetang Sunset.jpg",
+   "note_zh": "十八丁 · 河口黄昏",
+   "note_ms": "Kuala Sepetang · senja di muara",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Kuala_Sepetang_Sunset.jpg"
+  },
+  {
+   "key": "sepetang_village",
+   "by": "hams Nocete",
+   "lic": "CC BY-SA 2.0",
+   "title": "Fishing village in Kuala Sepetang, Perak, Malaysia.jpg",
+   "note_zh": "十八丁 · 水上渔村",
+   "note_ms": "Kuala Sepetang · kampung nelayan",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Fishing_village_in_Kuala_Sepetang%2C_Perak%2C_Malaysia.jpg"
+  },
+  {
+   "key": "sepetang_boats",
+   "by": "Slleong",
+   "lic": "CC0",
+   "title": "Kuala Sepetang 3.jpg",
+   "note_zh": "十八丁 · 渔船",
+   "note_ms": "Kuala Sepetang · bot nelayan",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Kuala_Sepetang_3.jpg"
+  },
+  {
+   "key": "portweld_sign",
+   "by": "Slleong",
+   "lic": "CC0",
+   "title": "Port Weld 3.jpg",
+   "note_zh": "十八丁 · 旧 Port Weld 火车站牌",
+   "note_ms": "Kuala Sepetang · papan stesen lama Port Weld",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Port_Weld_3.jpg"
+  },
+  {
+   "key": "telok_tower",
+   "by": "Williamtklee",
+   "lic": "CC BY-SA 4.0",
+   "title": "The Leaning Clock Tower of Teluk Intan.jpg",
+   "note_zh": "安顺斜塔",
+   "note_ms": "Menara Condong Teluk Intan",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/3/3b/The_Leaning_Clock_Tower_of_Teluk_Intan.jpg"
+  },
+  {
+   "key": "telok_night",
+   "by": "Williamtklee",
+   "lic": "CC BY-SA 4.0",
+   "title": "The Leaning Tower of Teluk Intan After Dark (pic.1).jpg",
+   "note_zh": "安顺斜塔 · 夜",
+   "note_ms": "Menara Condong Teluk Intan · malam",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/2/2a/The_Leaning_Tower_of_Teluk_Intan_After_Dark_%28pic.1%29.jpg"
+  },
+  {
+   "key": "kellie2",
+   "by": "Artboyz",
+   "lic": "CC BY-SA 4.0",
+   "title": "Kellie's Castle 02.jpg",
+   "note_zh": "凯利古堡",
+   "note_ms": "Istana Kellie",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/14/Kellie%27s_Castle_02.jpg"
+  },
+  {
+   "key": "kellie_in",
+   "by": "Graystravels",
+   "lic": "CC BY-SA 4.0",
+   "title": "Kellie's Castle interior - Ipoh.jpg",
+   "note_zh": "凯利古堡 · 里面",
+   "note_ms": "Istana Kellie · bahagian dalam",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Kellie%27s_Castle_interior_-_Ipoh.jpg"
+  },
+  {
+   "key": "taiping_lake",
+   "by": "hams Nocete",
+   "lic": "CC BY-SA 2.0",
+   "title": "Taiping Lake Gardens (39276016264).jpg",
+   "note_zh": "太平湖",
+   "note_ms": "Taman Tasik Taiping",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/5/54/Taiping_Lake_Gardens_%2839276016264%29.jpg"
+  },
+  {
+   "key": "taiping_raintree",
+   "by": "Slleong",
+   "lic": "CC0",
+   "title": "Taiping Lake Gardens 5.jpg",
+   "note_zh": "太平湖 · 雨树",
+   "note_ms": "Taman Tasik Taiping · pokok hujan",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Taiping_Lake_Gardens_5.jpg"
+  },
+  {
+   "key": "taiping_town",
+   "by": "Slleong",
+   "lic": "CC0",
+   "title": "Taiping 6.jpg",
+   "note_zh": "太平 · 市区",
+   "note_ms": "Bandar Taiping",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Taiping_6.jpg"
+  },
+  {
+   "key": "istana",
+   "by": "Gerd Fahrenhorst",
+   "lic": "CC BY 4.0",
+   "title": "Istana Iskandariah, Kuala Kangsar.jpg",
+   "note_zh": "江沙 · 依斯干达里亚王宫",
+   "note_ms": "Kuala Kangsar · Istana Iskandariah",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Istana_Iskandariah%2C_Kuala_Kangsar.jpg"
+  },
+  {
+   "key": "kk_bridge",
+   "by": "Oldmattsally",
+   "lic": "CC BY-SA 4.0",
+   "title": "Sultan Abdul Jalil Shah Bridge, Kuala Kangsar.jpg",
+   "note_zh": "江沙 · 霹雳河上的桥",
+   "note_ms": "Kuala Kangsar · jambatan Sungai Perak",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Sultan_Abdul_Jalil_Shah_Bridge%2C_Kuala_Kangsar.jpg"
+  },
+  {
+   "key": "labu_potter",
+   "by": "Mszf 92",
+   "lic": "CC BY-SA 4.0",
+   "title": "Labu sayong.JPG",
+   "note_zh": "江沙 · 制作 Labu Sayong",
+   "note_ms": "Kuala Kangsar · membuat labu sayong",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/5/52/Labu_sayong.JPG"
+  },
+  {
+   "key": "labu_black",
+   "by": "Wikismktm",
+   "lic": "CC BY-SA 4.0",
+   "title": "Labu sayong warisan.jpg",
+   "note_zh": "江沙 · Labu Sayong",
+   "note_ms": "Kuala Kangsar · labu sayong",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/12/Labu_sayong_warisan.jpg"
+  },
+  {
+   "key": "remis_hawker",
+   "by": "*angys*",
+   "lic": "CC BY-SA 4.0",
+   "title": "Tapak Penjaja Pantai Remis (230318).jpg",
+   "note_zh": "班台 · 小贩中心",
+   "note_ms": "Pantai Remis · tapak penjaja",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Tapak_Penjaja_Pantai_Remis_%28230318%29.jpg"
+  },
+  {
+   "key": "remis_road",
+   "by": "Wiki Farazi",
+   "lic": "CC0",
+   "title": "Jalan Changkat Jering-Seri Manjung-Kampung Koh (Malaysia Federal Highway 60), Pantai Remis 20231222 141340.jpg",
+   "note_zh": "班台",
+   "note_ms": "Pantai Remis",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/a/af/Jalan_Changkat_Jering-Seri_Manjung-Kampung_Koh_%28Malaysia_Federal_Highway_60%29%2C_Pantai_Remis_20231222_141340.jpg"
+  },
+  {
+   "key": "remis_school",
+   "by": "Wiki Farazi",
+   "lic": "CC0",
+   "title": "SJKC Tit Bin, Pantai Remis 20231222 144654.jpg",
+   "note_zh": "班台 · 铁民华小",
+   "note_ms": "Pantai Remis · SJKC Tit Bin",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/15/SJKC_Tit_Bin%2C_Pantai_Remis_20231222_144654.jpg"
+  },
+  {
+   "key": "kampar_1910",
+   "by": "Kleingrothe, C.J.",
+   "lic": "Public domain",
+   "title": "KITLV - 79976 - Kleingrothe, C.J. - Medan - Tin mines at Kampar in Ipoh, Malaysia - circa 1910.tif",
+   "note_zh": "约 1910 年 · 金宝的锡矿",
+   "note_ms": "Kira-kira 1910 · lombong timah Kampar",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/c/cf/KITLV_-_79976_-_Kleingrothe%2C_C.J._-_Medan_-_Tin_mines_at_Kampar_in_Ipoh%2C_Malaysia_-_circa_1910.tif"
+  },
+  {
+   "key": "kampar_sky",
+   "by": "Jason Thien",
+   "lic": "CC BY 2.0",
+   "title": "The Skyline of Kampar, Perak, Malaysia.jpg",
+   "note_zh": "金宝",
+   "note_ms": "Kampar",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/b/b1/The_Skyline_of_Kampar%2C_Perak%2C_Malaysia.jpg"
+  },
+  {
+   "key": "kampar_old",
+   "by": "Marufish",
+   "lic": "CC BY-SA 2.0",
+   "title": "Kampar, Perak (6066584403).jpg",
+   "note_zh": "金宝 · 老街店屋",
+   "note_ms": "Kampar · rumah kedai lama",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Kampar%2C_Perak_%286066584403%29.jpg"
+  },
+  {
+   "key": "kampar_old2",
+   "by": "Marufish",
+   "lic": "CC BY-SA 2.0",
+   "title": "Kampar, Perak (6066589851).jpg",
+   "note_zh": "金宝 · 老街",
+   "note_ms": "Kampar · jalan lama",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/9/93/Kampar%2C_Perak_%286066589851%29.jpg"
+  },
+  {
+   "key": "kampar_station",
+   "by": "Slleong",
+   "lic": "CC0",
+   "title": "Old Kampar 3.jpg",
+   "note_zh": "金宝 · 旧火车站",
+   "note_ms": "Kampar · stesen kereta api lama",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Old_Kampar_3.jpg"
+  },
+  {
+   "key": "utar",
+   "by": "Jason Thien",
+   "lic": "CC BY 2.0",
+   "title": "UTAR's Grand Hall Lighted Up.jpg",
+   "note_zh": "金宝 · 拉曼大学 UTAR",
+   "note_ms": "Kampar · UTAR",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/2/2a/UTAR%27s_Grand_Hall_Lighted_Up.jpg"
+  },
+  {
+   "key": "tapah_brook",
+   "by": "Bernard DUPONT",
+   "lic": "CC BY-SA 2.0",
+   "title": "Forest Brook in Tapah Hills, Perak, Malaysia.jpg",
+   "note_zh": "打巴山区 · 森林溪流",
+   "note_ms": "Bukit Tapah · anak sungai di hutan",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Forest_Brook_in_Tapah_Hills%2C_Perak%2C_Malaysia.jpg"
+  },
+  {
+   "key": "tapah_station",
+   "by": "Slleong",
+   "lic": "CC0",
+   "title": "Old Tapah Road 1.jpg",
+   "note_zh": "打巴路 · 旧火车站",
+   "note_ms": "Tapah Road · stesen lama",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/19/Old_Tapah_Road_1.jpg"
+  },
+  {
+   "key": "tpk_statues",
+   "by": "Photo Dharma",
+   "lic": "CC BY 2.0",
+   "title": "Ping Sien Si - 003 Kuan Yin , Tua Pek Kong (15638336189).jpg",
+   "note_zh": "曼绒 · 巴丝班让 平仙寺的大伯公",
+   "note_ms": "Manjung · Ping Sien Si, Pasir Panjang",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Ping_Sien_Si_-_003_Kuan_Yin_%2C_Tua_Pek_Kong_%2815638336189%29.jpg"
+  },
+  {
+   "key": "tpk_temple",
+   "by": "Photo Dharma",
+   "lic": "CC BY 2.0",
+   "title": "Ping Sien Si - 055 Main Tua Pek Kong Temple (15823721725).jpg",
+   "note_zh": "曼绒 · 巴丝班让 平仙寺大伯公庙",
+   "note_ms": "Manjung · tokong Tua Pek Kong, Pasir Panjang",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Ping_Sien_Si_-_055_Main_Tua_Pek_Kong_Temple_%2815823721725%29.jpg"
+  },
+  {
+   "key": "ipoh_coffee",
+   "by": "Hhaithait",
+   "lic": "CC BY-SA 3.0",
+   "title": "IpohWhiteCoffee..jpg",
+   "note_zh": "怡保白咖啡",
+   "note_ms": "Kopi putih Ipoh",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/b/bc/IpohWhiteCoffee..jpg"
+  },
+  {
+   "key": "ipoh_townhall",
+   "by": "Michael",
+   "lic": "Public domain",
+   "title": "Old Ipoh Town Hall.jpg",
+   "note_zh": "怡保 · 旧市政厅",
+   "note_ms": "Ipoh · Dewan Bandaran Lama",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/4/40/Old_Ipoh_Town_Hall.jpg"
+  },
+  {
+   "key": "kurau_boat",
+   "by": "Namanegara",
+   "lic": "CC BY-SA 3.0",
+   "title": "Suasana aktiviti di Kuala Kurau..jpg",
+   "note_zh": "瓜拉古楼 · 渔船",
+   "note_ms": "Kuala Kurau · bot nelayan",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/17/Suasana_aktiviti_di_Kuala_Kurau..jpg"
+  },
+  {
+   "key": "kurau_dawn",
+   "by": "Serpicozaure",
+   "lic": "CC BY-SA 4.0",
+   "title": "Sungai Kurau in Kuala Kurau at dawn.jpg",
+   "note_zh": "瓜拉古楼 · 清晨",
+   "note_ms": "Kuala Kurau · waktu subuh",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Sungai_Kurau_in_Kuala_Kurau_at_dawn.jpg"
+  },
+  {
+   "key": "kurau_stall",
+   "by": "Nur Amin Jamaludin",
+   "lic": "CC BY-SA 4.0",
+   "title": "Gerai Ayam Goreng AGR.jpg",
+   "note_zh": "瓜拉古楼 · 炸鸡摊",
+   "note_ms": "Kuala Kurau · gerai ayam goreng",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/Gerai_Ayam_Goreng_AGR.jpg"
+  },
+  {
+   "key": "lenggong_valley",
+   "by": "Wiki Farazi",
+   "lic": "CC0",
+   "title": "Lenggong 6.jpg",
+   "note_zh": "玲珑谷",
+   "note_ms": "Lembah Lenggong",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Lenggong_6.jpg"
+  },
+  {
+   "key": "lenggong_town",
+   "by": "*angys*",
+   "lic": "CC BY-SA 4.0",
+   "title": "Lenggong (220630) 02.jpg",
+   "note_zh": "玲珑 · 小镇",
+   "note_ms": "Pekan Lenggong",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/2/29/Lenggong_%28220630%29_02.jpg"
+  },
+  {
+   "key": "belum_wonder",
+   "by": "Ckpixel",
+   "lic": "CC BY-SA 4.0",
+   "title": "The Wonder of Royal Belum.jpg",
+   "note_zh": "皇家贝伦雨林",
+   "note_ms": "Hutan Diraja Belum",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/d/dc/The_Wonder_of_Royal_Belum.jpg"
+  },
+  {
+   "key": "belum_river",
+   "by": "Adznee Abas",
+   "lic": "CC BY 2.0",
+   "title": "Royal Belum - The State Park.jpg",
+   "note_zh": "皇家贝伦雨林 · 河",
+   "note_ms": "Hutan Diraja Belum · sungai",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Royal_Belum_-_The_State_Park.jpg"
+  },
+  {
+   "key": "taiping_oldstation",
+   "by": "*angys*",
+   "lic": "CC BY-SA 4.0",
+   "title": "Old Taiping Railway Station (221003) 02.jpg",
+   "note_zh": "太平 · 旧火车站（1885）",
+   "note_ms": "Taiping · stesen kereta api lama (1885)",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Old_Taiping_Railway_Station_%28221003%29_02.jpg"
+  },
+  {
+   "key": "perak_museum",
+   "by": "Marufish",
+   "lic": "CC BY-SA 2.0",
+   "title": "20060415DSC 0216 (2644223568).jpg",
+   "note_zh": "太平 · 霹雳博物馆",
+   "note_ms": "Taiping · Muzium Perak",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/4/4b/20060415DSC_0216_%282644223568%29.jpg"
+  }
+ ],
+ "lines": {
+  "0": [
+   "xipoh_dawn",
+   "pangkor_dawn"
+  ],
+  "1": [
+   "xlimestone"
+  ],
+  "2": [
+   "belum_wonder"
+  ],
+  "3": [
+   "xtinmine_1916",
+   "kampar_1910"
+  ],
+  "4": [
+   "xdredge"
+  ],
+  "5": [
+   "kellie2",
+   "kellie_in"
+  ],
+  "6": [
+   "ipoh_townhall"
+  ],
+  "7": [
+   "xwhite_coffee_shop"
+  ],
+  "8": [
+   "ipoh_coffee"
+  ],
+  "9": [
+   "xuncle_mural"
+  ],
+  "10": [
+   "xcave",
+   "xincense"
+  ],
+  "11": [
+   "kampar_station",
+   "kampar_sky"
+  ],
+  "12": [
+   "kampar_old",
+   "kampar_old2"
+  ],
+  "13": [
+   "utar"
+  ],
+  "14": [
+   "tapah_station",
+   "tapah_brook"
+  ],
+  "15": [
+   "kk_bridge",
+   "istana"
+  ],
+  "16": [
+   "xubudiah",
+   "xkk_evening"
+  ],
+  "17": [
+   "labu_potter",
+   "labu_black"
+  ],
+  "18": [
+   "lenggong_valley",
+   "lenggong_town"
+  ],
+  "19": [
+   "xbelum",
+   "belum_river"
+  ],
+  "20": [
+   "xtaiping_mist",
+   "taiping_town"
+  ],
+  "21": [
+   "taiping_lake",
+   "taiping_raintree"
+  ],
+  "22": [
+   "taiping_oldstation",
+   "perak_museum"
+  ],
+  "23": [
+   "portweld_sign"
+  ],
+  "24": [
+   "sepetang_village",
+   "sepetang_boats"
+  ],
+  "25": [
+   "charcoal_kiln",
+   "charcoal_smoke"
+  ],
+  "26": [
+   "sepetang_sunset"
+  ],
+  "27": [
+   "remis_road",
+   "remis_school"
+  ],
+  "28": [
+   "kurau_dawn",
+   "kurau_boat"
+  ],
+  "29": [
+   "lumut_ferry",
+   "lumut_jetty"
+  ],
+  "30": [
+   "pk_drying2",
+   "pk_drying"
+  ],
+  "31": [
+   "flk1",
+   "flk4"
+  ],
+  "32": [
+   "tpk_temple",
+   "tpk_statues"
+  ],
+  "33": [
+   "pangkor_boats",
+   "xpangkor_sunset"
+  ],
+  "34": [
+   "telok_tower"
+  ],
+  "35": [
+   "xkids_1976"
+  ],
+  "36": [
+   "xhawker_1976",
+   "pk_shop"
+  ],
+  "37": [
+   "remis_hawker"
+  ],
+  "38": [
+   "xparade",
+   "sjkc_chungcheng"
+  ],
+  "39": [
+   "xnight_market"
+  ],
+  "40": [
+   "kurau_stall"
+  ],
+  "41": [
+   "pangkor_aerial",
+   "telukbatik"
+  ],
+  "42": [
+   "xstation_night"
+  ]
+ },
+ "hook": [
+  {
+   "key": "telok_night",
+   "zh": "安顺",
+   "ms": "Teluk Intan"
+  },
+  {
+   "key": "xbelum",
+   "zh": "皇家贝伦",
+   "ms": "Royal Belum"
+  },
+  {
+   "key": "kellie2",
+   "zh": "凯利古堡",
+   "ms": "Istana Kellie"
+  },
+  {
+   "key": "pangkor_dawn",
+   "zh": "邦咯岛",
+   "ms": "Pangkor"
+  },
+  {
+   "key": "xcave",
+   "zh": "怡保",
+   "ms": "Ipoh"
+  },
+  {
+   "key": "charcoal_kiln",
+   "zh": "十八丁",
+   "ms": "Kuala Sepetang"
+  },
+  {
+   "key": "xubudiah",
+   "zh": "江沙",
+   "ms": "Kuala Kangsar"
+  },
+  {
+   "key": "taiping_lake",
+   "zh": "太平",
+   "ms": "Taiping"
+  },
+  {
+   "key": "lumut_ferry",
+   "zh": "红土坎",
+   "ms": "Lumut"
+  },
+  {
+   "key": "utar",
+   "zh": "金宝",
+   "ms": "Kampar"
+  }
+ ],
+ "skip_lines": [],
+ "extra_after": {
+  "2": 0.6
+ }
+}
