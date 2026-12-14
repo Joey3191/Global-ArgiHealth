@@ -17,6 +17,7 @@ CHAPTERS = {
     'taiping':  ('太平', 'Taiping', 'TAIPING'),
     'sepetang': ('十八丁', 'Kuala Sepetang', 'KUALA SEPETANG'),
     'remis':    ('班台', 'Pantai Remis', 'PANTAI REMIS'),
+    'segari':   ('实加里 · 海龟保育', 'Segari · Pusat Penyu', 'SEGARI'),
     'lumut':    ('曼绒 · 红土坎', 'Manjung · Lumut', 'MANJUNG · LUMUT'),
     'pangkor':  ('邦咯岛', 'Pulau Pangkor', 'PULAU PANGKOR'),
     'sitiawan': ('实兆远', 'Sitiawan', 'SITIAWAN'),
@@ -100,6 +101,10 @@ LINES = [
          ms='Yang paling terkenal di pekan ini ialah Tokong Hian Thian Siang Tee, yang menjaga pekan kecil ini.'),
     dict(ch='remis', zh='班台不大：一条大路，一间铁民华小，一个小贩中心，走到哪里都是熟面孔。',
          ms='Pantai Remis tak besar: sebatang jalan utama, SJKC Tit Bin, sebuah pusat penjaja — ke mana pun, semuanya muka yang dikenali.'),
+    dict(ch='segari', zh='再往南一点是实加里。这里的海滩，是霹雳绿海龟上岸产卵最主要的地方。',
+         ms='Sedikit ke selatan, Segari. Pantainya ialah tempat utama penyu agar naik bertelur di Perak.'),
+    dict(ch='segari', zh='海龟保育中心把龟蛋守好，等小海龟孵出来，再一只一只送回大海。',
+         ms='Pusat penyu menjaga telurnya, dan bila anak penyu menetas, satu demi satu dilepaskan ke laut.'),
     dict(ch='sitiawan', zh='再往南是实兆远。这一带的华人，祖先多是福建、福州、潮州和客家人——当年漂洋过海下南洋，在这里落地生根。',
          ms='Ke selatan lagi, Sitiawan. Orang Cina di pesisir ini kebanyakannya berketurunan Hokkien, Foochow, Teochew dan Hakka — nenek moyang mereka belayar merantau ke sini, lalu berakar di tanah ini.'),
     dict(ch='sitiawan', zh='一九〇三年，三百多位福州先辈坐船来到实兆远，开荒落脚。',
@@ -164,7 +169,7 @@ STR = {
 TOWNS = {
     'kinta': (101.10, 4.50), 'kellie': (101.087, 4.474), 'ipoh': (101.09, 4.597), 'cave': (101.137, 4.565),
     'kampar': (101.15, 4.30), 'tapah': (101.24, 4.25), 'kk': (100.94, 4.77), 'lenggong': (100.97, 5.10),
-    'belum': (101.40, 5.55), 'taiping': (100.74, 4.85), 'sepetang': (100.63, 4.835), 'remis': (100.63, 4.45),
+    'belum': (101.40, 5.55), 'taiping': (100.74, 4.85), 'sepetang': (100.63, 4.835), 'remis': (100.63, 4.45), 'segari': (100.59, 4.35),
     'lumut': (100.63, 4.23), 'pangkor': (100.56, 4.21), 'sitiawan': (100.70, 4.22), 'telok': (101.02, 4.02),
 }
 
@@ -180,14 +185,15 @@ CALLOUTS = {
     25: ('1 个月', '一窑木炭', '1 bulan', 'satu dapur arang'),
     28: ('Remis', '海边一种灰色的小贝壳', 'Remis', 'sejenis kerang kecil'),
     31: ('玄天上帝庙', '班台最出名', 'Hian Thian Siang Tee', 'paling terkenal di Pantai Remis'),
-    33: ('下南洋', '福建 · 福州 · 潮州 · 客家', 'Merantau', 'Hokkien · Foochow · Teochew · Hakka'),
-    34: ('1903', '三百多位福州先辈来到实兆远', '1903', 'lebih 300 perintis Foochow tiba'),
-    37: ('海军主要基地', '皇家马来西亚海军 · 红土坎', 'Pangkalan utama', 'Tentera Laut Diraja Malaysia · Lumut'),
-    38: ('4,000+ MW', '曼绒燃煤发电站', '4,000+ MW', 'Stesen Janakuasa Manjung'),
-    40: ('1874', '《邦咯条约》', '1874', 'Perjanjian Pangkor'),
-    44: ('100+', '年 · 斜而不倒', '100+', 'tahun · senget tapi teguh'),
-    46: ('猫山王', '榴梿之王', 'Musang King', 'raja durian'),
-    54: ('杨紫琼的家乡', '霹雳 · 怡保', 'Michelle Yeoh', 'kampung halamannya · Ipoh, Perak'),
+    33: ('绿海龟', '霹雳最主要的海龟产卵地', 'Penyu agar', 'tempat bertelur utama di Perak'),
+    35: ('下南洋', '福建 · 福州 · 潮州 · 客家', 'Merantau', 'Hokkien · Foochow · Teochew · Hakka'),
+    36: ('1903', '三百多位福州先辈来到实兆远', '1903', 'lebih 300 perintis Foochow tiba'),
+    39: ('海军主要基地', '皇家马来西亚海军 · 红土坎', 'Pangkalan utama', 'Tentera Laut Diraja Malaysia · Lumut'),
+    40: ('4,000+ MW', '曼绒燃煤发电站', '4,000+ MW', 'Stesen Janakuasa Manjung'),
+    42: ('1874', '《邦咯条约》', '1874', 'Perjanjian Pangkor'),
+    46: ('100+', '年 · 斜而不倒', '100+', 'tahun · senget tapi teguh'),
+    48: ('猫山王', '榴梿之王', 'Musang King', 'raja durian'),
+    56: ('杨紫琼的家乡', '霹雳 · 怡保', 'Michelle Yeoh', 'kampung halamannya · Ipoh, Perak'),
 }
 
 # The big map under line 2: what the line names, in the order it names them.

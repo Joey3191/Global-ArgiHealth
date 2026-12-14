@@ -196,7 +196,7 @@ PROG = {'bright': ['D', 'A', 'Bm', 'G'], 'dark': ['Bm', 'G', 'Em', 'F#m'], 'warm
 PLAN = {
     'open': ('warm', .35), 'kinta': ('bright', .75), 'kellie': ('dark', .3), 'ipoh': ('warm', .6), 'cave': ('dark', .15),
     'kampar': ('bright', .7), 'tapah': ('bright', .65), 'kk': ('warm', .55), 'lenggong': ('dark', .45), 'belum': ('dark', .5),
-    'taiping': ('warm', .5), 'sepetang': ('bright', .75), 'remis': ('bright', .8), 'lumut': ('bright', .85),
+    'taiping': ('warm', .5), 'sepetang': ('bright', .75), 'remis': ('bright', .8), 'segari': ('bright', .75), 'lumut': ('bright', .85),
     'pangkor': ('bright', .92), 'sitiawan': ('warm', .6), 'telok': ('bright', .85), 'produce': ('warm', .7), 'people': ('warm', .55), 'end': ('bright', 1.0),
 }
 chapters = CLK['chapters']

@@ -863,57 +863,57 @@
    "kurau_dawn",
    "kurau_boat"
   ],
-  "36": [
+  "38": [
    "tpk_temple",
    "tpk_statues"
   ],
-  "39": [
+  "41": [
    "lumut_ferry",
    "lumut_jetty",
    "lumut_anchor"
   ],
-  "41": [
+  "43": [
    "pk_drying2",
    "pk_drying"
   ],
-  "42": [
+  "44": [
    "flk1",
    "flk4"
   ],
-  "43": [
+  "45": [
    "pangkor_boats",
    "xpangkor_sunset"
   ],
-  "44": [
+  "46": [
    "telok_tower"
   ],
-  "47": [
+  "49": [
    "xkids_1976"
   ],
-  "48": [
+  "50": [
    "pk_shop"
   ],
-  "49": [
+  "51": [
    "remis_hawker"
   ],
-  "50": [
+  "52": [
    "xparade",
    "sjkc_chungcheng"
   ],
-  "51": [
+  "53": [
    "xnight_market"
   ],
-  "52": [
+  "54": [
    "kurau_stall"
   ],
-  "53": [
+  "55": [
    "pangkor_aerial",
    "telukbatik"
   ],
-  "54": [
+  "56": [
    "xipoh_dawn"
   ],
-  "55": [
+  "57": [
    "xstation_night"
   ],
   "28": [
@@ -929,32 +929,32 @@
    "remis_school",
    "remis_hawker"
   ],
-  "33": [
+  "35": [
    "sitiawan_sign"
   ],
-  "34": [
+  "36": [
    "sitiawan_1938"
   ],
-  "37": [
+  "39": [
    "navy_base",
    "navy_kasturi",
    "navy_openday"
   ],
-  "40": [
+  "42": [
    "pangkor_aerial"
   ],
-  "35": [
+  "37": [
    "sitiawan_street",
    "redwine_meesua"
   ],
-  "38": [
+  "40": [
    "lumut_harbour"
   ],
-  "45": [
+  "47": [
    "coffee_cup",
    "pomelo"
   ],
-  "46": [
+  "48": [
    "durian_mk"
   ]
  },
@@ -1023,6 +1023,6 @@
  "skip_lines": [],
  "extra_after": {
   "2": 0.6,
-  "53": 0.3
+  "55": 0.3
  }
 }
