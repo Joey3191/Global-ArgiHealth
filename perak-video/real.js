@@ -159,51 +159,72 @@ function overlayCredits(g, t) {
     const x = cols === 1 ? W / 2 : (c === 0 ? W / 2 - 40 : W / 2 + 40);
     txt(g, s, x, 330 + r * lh, { font: `500 ${Math.round(lh * .62)}px "LXGW WenKai"`, color: '#dcd4c4', align: cols === 1 ? 'center' : (c === 0 ? 'right' : 'left'), alpha: a });
   });
-  if (BRAND) txt(g, `出品：${BRAND.name}`, W / 2, H - BAR - 82, { font: '500 30px "LXGW WenKai"', color: '#e6dccb', alpha: a, ls: 4 });
+  if (BRAND) {
+    txt(g, `出品：${BRAND.name}`, W / 2, H - BAR - (BRAND.line ? 112 : 82), { font: '500 30px "LXGW WenKai"', color: '#e6dccb', alpha: a, ls: 4 });
+    if (BRAND.line) txt(g, BRAND.line, W / 2, H - BAR - 74, { font: '500 26px "LXGW WenKai"', color: '#ecc964', alpha: a * .95, ls: 2 });
+  }
   txt(g, '文字与剪辑：Claude · 配乐：程序合成', W / 2, H - BAR - 40, { font: '500 24px "LXGW WenKai"', color: '#8f887c', alpha: a, ls: 3 });
 }
 
 // ---------------------------------------------------------------- brand (brand.js)
-let LOGO = null, LOGO_OPAQUE = false;
-function drawLogo(g, cx, cy, h, a) {
-  if (!LOGO || a <= 0) return 0;
-  const w = LOGO.width / LOGO.height * h;
+let LOGO = null, LOGO_OPAQUE = false, ICON = null;
+function drawImgMark(g, im, opaque, cx, cy, h, a, shadow) {
+  if (!im || a <= 0) return 0;
+  const w = im.width / im.height * h;
   g.save(); g.globalAlpha = clamp(a);
-  if (LOGO_OPAQUE) { // a logo on its own background: give it rounded corners
-    const r = Math.min(12, h * .18); g.beginPath(); g.roundRect(cx - w / 2, cy - h / 2, w, h, r); g.clip();
+  if (opaque) { // a logo on its own background: a card with rounded corners and a soft shadow
+    const r = Math.min(16, h * .08);
+    g.save(); g.shadowColor = 'rgba(0,0,0,.55)'; g.shadowBlur = h * .18; g.shadowOffsetY = h * .03;
+    g.fillStyle = '#fff'; g.beginPath(); g.roundRect(cx - w / 2, cy - h / 2, w, h, r); g.fill(); g.restore();
+    g.beginPath(); g.roundRect(cx - w / 2, cy - h / 2, w, h, r); g.clip();
   }
-  g.imageSmoothingQuality = 'high'; g.drawImage(LOGO, cx - w / 2, cy - h / 2, w, h); g.restore();
+  else if (shadow) { g.shadowColor = 'rgba(0,0,0,.65)'; g.shadowBlur = h * .07; g.shadowOffsetY = h * .012; }
+  g.imageSmoothingQuality = 'high'; g.drawImage(im, cx - w / 2, cy - h / 2, w, h); g.restore();
   return w;
 }
+const drawLogo = (g, cx, cy, h, a) => drawImgMark(g, LOGO, LOGO_OPAQUE, cx, cy, h, a, true);
+const textW = (g, s, font, ls) => { g.save(); g.font = font; g.letterSpacing = ls + 'px'; const w = g.measureText(s).width; g.restore(); return w; };
 function brandLayer(g, t) {
   if (!BRAND) return;
   // opening: "xx 出品" before the first line is heard
   const o = fadeWin(t, .5, 3.0, .6, .5);
   if (o > 0) {
-    g.fillStyle = `rgba(0,0,0,${.45 * o})`; g.fillRect(0, 0, W, H);
-    const lw = drawLogo(g, W / 2, 470, LOGO ? 150 : 0, o);
-    txt(g, BRAND.name, W / 2, LOGO ? 610 : 540, { font: '500 52px "LXGW WenKai"', color: '#f4efe6', alpha: o, ls: 6, shadow: 20 });
-    txt(g, '出品', W / 2, LOGO ? 668 : 600, { font: '500 30px "LXGW WenKai"', color: '#d9d2c4', alpha: o * .9, ls: 16, shadow: 14 });
+    g.fillStyle = `rgba(0,0,0,${.5 * o})`; g.fillRect(0, 0, W, H);
+    if (LOGO && BRAND.logoHasName) { // the logo already carries the name
+      drawLogo(g, W / 2, 500 - (1 - easeOut(clamp((t - .5) / 1.2))) * 10, 330, o);
+      txt(g, '出品', W / 2, 738, { font: '500 34px "LXGW WenKai"', color: '#efe8da', alpha: o * .95, ls: 18, shadow: 14 });
+    } else {
+      drawLogo(g, W / 2, 470, LOGO ? 150 : 0, o);
+      txt(g, BRAND.name, W / 2, LOGO ? 610 : 540, { font: '500 52px "LXGW WenKai"', color: '#f4efe6', alpha: o, ls: 6, shadow: 20 });
+      txt(g, '出品', W / 2, LOGO ? 668 : 600, { font: '500 30px "LXGW WenKai"', color: '#d9d2c4', alpha: o * .9, ls: 16, shadow: 14 });
+    }
   }
-  // the whole film: a quiet mark in the bottom-right of the frame, so a shared copy still says who made it
+  // the whole film: a mark in the bottom-right of the frame, so a shared copy still says who made it
   const m = sstep(3.0, 4.0, t) * (1 - sstep(END_CARD_OUT - .8, END_CARD_OUT, t)) * (1 - fadeWin(t, 82.8, END_CARD_OUT, .6, .1));
   if (m > 0) {
-    const y = H - BAR / 2; let x = W - 60;
-    g.save(); g.font = '500 22px "LXGW WenKai"'; g.letterSpacing = '2px'; const tw = g.measureText(BRAND.name).width; g.restore();
-    txt(g, BRAND.name, x, y + 8, { font: '500 22px "LXGW WenKai"', color: '#d8d2c6', align: 'right', alpha: m * .85, ls: 2 });
-    if (LOGO) drawLogo(g, x - tw - 14 - (LOGO.width / LOGO.height * 44) / 2, y, 44, m * .9);
+    const x = W - 56, nm = BRAND.short || BRAND.name;
+    const f1 = '600 28px "LXGW WenKai"', f2 = '500 22px "LXGW WenKai"';
+    const tw = Math.max(textW(g, nm, f1, 3), BRAND.tel ? textW(g, BRAND.tel, f2, 2) : 0);
+    const two = !!BRAND.tel, y1 = two ? H - BAR / 2 - 6 : H - BAR / 2 + 10;
+    txt(g, nm, x, y1, { font: f1, color: '#ecc964', align: 'right', alpha: m * .92, ls: 3, shadow: 8 });
+    if (two) txt(g, BRAND.tel, x, y1 + 30, { font: f2, color: '#ddd6c8', align: 'right', alpha: m * .85, ls: 2 });
+    const mk_ = ICON || LOGO;
+    if (mk_) drawImgMark(g, mk_, mk_ === LOGO && LOGO_OPAQUE, x - tw - 16 - (mk_.width / mk_.height * 66) / 2, H - BAR / 2, 66, m * .95);
   }
 }
 function brandEnd(g, t, a) { // under the end card
   if (!BRAND || a <= 0) return;
   const t0 = 83.0, b = a * sstep(t0 + 4.2, t0 + 5.4, t);
   if (b <= 0) return;
-  const lw = LOGO ? LOGO.width / LOGO.height * 64 : 0;
-  g.save(); g.font = '500 34px "LXGW WenKai"'; g.letterSpacing = '4px'; const tw = g.measureText(BRAND.name + ' 出品').width; g.restore();
-  const total = lw + (lw ? 22 : 0) + tw, x0 = W / 2 - total / 2;
-  if (LOGO) drawLogo(g, x0 + lw / 2, 892, 64, b);
-  txt(g, BRAND.name + ' 出品', x0 + lw + (lw ? 22 : 0), 904, { font: '500 34px "LXGW WenKai"', color: '#efe6d6', align: 'left', alpha: b, ls: 4, shadow: 14 });
-  if (BRAND.line) txt(g, BRAND.line, W / 2, 952, { font: '500 24px "LXGW WenKai"', color: '#cfc6b6', alpha: b * .9, ls: 2 });
+  const named = LOGO && BRAND.logoHasName; // the logo already says who: just "出品" beside it
+  const lh = named ? 140 : 64, lw = LOGO ? LOGO.width / LOGO.height * lh : 0, gap = lw ? 34 : 0;
+  const f1 = named ? '500 40px "LXGW WenKai"' : '500 34px "LXGW WenKai"', f2 = '500 27px "LXGW WenKai"', l1 = named ? '出品' : BRAND.name + ' 出品';
+  const tw = Math.max(textW(g, l1, f1, 4), BRAND.line ? textW(g, BRAND.line, f2, 2) : 0);
+  const x0 = W / 2 - (lw + gap + tw) / 2, cy = named ? 908 : 905;
+  if (LOGO) drawLogo(g, x0 + lw / 2, cy, lh, b);
+  const tx = x0 + lw + gap;
+  txt(g, l1, tx, BRAND.line ? cy - 8 : cy + 12, { font: f1, color: '#efe6d6', align: 'left', alpha: b, ls: 4, shadow: 14 });
+  if (BRAND.line) txt(g, BRAND.line, tx, cy + 40, { font: f2, color: '#ecc964', align: 'left', alpha: b * .95, ls: 2, shadow: 12 });
 }
 
 // ---------------------------------------------------------------- compositor
@@ -238,7 +259,7 @@ function renderFrame(t) {
 function loadImg(src) { return new Promise((res, rej) => { const im = new Image(); im.onload = () => res(im); im.onerror = () => rej(new Error('image ' + src)); im.src = src; }); }
 
 async function boot() {
-  const all = LINES.map(l => l.zh).join('') + '银霹雳马来语近打谷锡矿旧地怡保旧街场石灰岩洞庙太平湖皇城江沙邦咯岛皇家贝伦雨林吃饱了吗华语山是银色的人情是暖片中照片均为实拍感谢以下摄影师文字与剪辑配乐程序合成摄影·—' + SHOTS.map(s => (s.by || '') + (s.note || '') + s.lic).join('') + (BRAND ? BRAND.name + (BRAND.line || '') + '出品：' : '');
+  const all = LINES.map(l => l.zh).join('') + '银霹雳马来语近打谷锡矿旧地怡保旧街场石灰岩洞庙太平湖皇城江沙邦咯岛皇家贝伦雨林吃饱了吗华语山是银色的人情是暖片中照片均为实拍感谢以下摄影师文字与剪辑配乐程序合成摄影·—' + SHOTS.map(s => (s.by || '') + (s.note || '') + s.lic).join('') + (BRAND ? BRAND.name + (BRAND.short || '') + (BRAND.tel || '') + (BRAND.line || '') + '出品：联络' : '');
   await Promise.all([
     document.fonts.load('500 40px "LXGW WenKai"', all),
     document.fonts.load('900 100px "Noto Serif SC"', '银霹雳'),
@@ -253,6 +274,7 @@ async function boot() {
     const c = mk(LOGO.width, LOGO.height), cg = c.getContext('2d'); cg.drawImage(LOGO, 0, 0);
     LOGO_OPAQUE = cg.getImageData(0, 0, 1, 1).data[3] > 250 && cg.getImageData(LOGO.width - 1, LOGO.height - 1, 1, 1).data[3] > 250;
   }
+  if (BRAND && BRAND.icon) { ICON = await loadImg(BRAND.icon); await ICON.decode().catch(() => {}); }
   const srcs = [...new Set(SHOTS.map(s => s.img))];
   const ims = await Promise.all(srcs.map(loadImg));
   for (let i = 0; i < srcs.length; i++) { await ims[i].decode().catch(() => {}); IMG[srcs[i]] = ims[i]; }

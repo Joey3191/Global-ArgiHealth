@@ -1,5 +1,29 @@
 # 《银色的地方》— 霹雳州宣传短片
 
+## UWIN TRAVEL 品牌版：`uwin-perak-narrated.mp4` / `uwin-perak-no-voice.mp4`
+
+画面、字幕、配乐都和完整版一样，加上了出品方：
+
+- 开场 0.5–3 秒：UWIN TRAVEL 的 logo，下面写"出品"。
+- 全片右下角：地球标 + UWIN TRAVEL + 电话 016-6667513。视频被转发、截屏以后，仍然看得到是谁出品的。
+- 片尾"Jom ke Perak!"下方：logo、"UWIN TRAVEL SDN. BHD. 出品"和联络方式（JOEY M CHONG 016-6667513）。
+- 最后的摄影师名单：出品方和联络方式。
+
+两个文件：
+
+- `uwin-perak-narrated.mp4`：带旁白。旁白是 ElevenLabs 免费账号生成的，免费账号的声音不能商用。公司正式投放前，请用付费账号重新生成旁白，或者找真人录。
+- `uwin-perak-no-voice.mp4`：没有旁白，只有字幕和配乐，可以直接拿去做宣传。
+
+品牌设置在 `brand.js`，素材在 `brand/`：`uwin_source.png` 是原图，`uwin_logo.png` 是去掉白底的透明 logo，深蓝色的字和飞机改成了米白色（反白版），这样在深色画面上也看得清，地球和金色保持原样。`uwin_icon.png` 是透明底的地球标，用于角标。要换公司或联系方式，改 `brand.js`，再按下面的命令重新渲染。把 `BRAND` 设为 `null` 就是不带品牌的版本。
+
+```bash
+PAGE=real.html node capture.js frames /tmp/bframes 0 2970
+ffmpeg -framerate 30 -i /tmp/bframes/f%05d.jpg -i audio/mix_real.wav -map 0:v -map 1:a \
+  -vf hqdn3d=0:0:3:3 -c:v libx264 -preset slow -crf 21 -x264-params aq-mode=3 -pix_fmt yuv420p \
+  -c:a aac -b:a 192k -af "loudnorm=I=-15:TP=-1.5:LRA=11" -shortest -movflags +faststart uwin-perak-narrated.mp4
+# 无旁白版：音轨换成 audio/score_real.wav，并用 -c:v copy 复用上面的画面
+```
+
 ## 完整版（推荐）：`perak-silver-land-full.mp4`
 
 实拍照片 + 中文旁白 + 配乐 + 字幕，99 秒，1080p。画面与下面的实拍版相同，加上了第一版的旁白（ElevenLabs 生成；免费版不能商用，正式投放请换真人或付费重录）。重新混音：`REAL=1 python3 music.py` 生成 `audio/mix_real.wav`，再用 `-c:v copy` 把它和实拍版的画面合在一起。
