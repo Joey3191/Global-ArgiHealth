@@ -21,6 +21,7 @@ CHAPTERS = {
     'pangkor':  ('邦咯岛', 'Pulau Pangkor', 'PULAU PANGKOR'),
     'sitiawan': ('实兆远', 'Sitiawan', 'SITIAWAN'),
     'telok':    ('安顺 · 斜塔', 'Teluk Intan · Menara Condong', 'TELUK INTAN'),
+    'produce':  ('霹雳特产', 'Hasil Perak', 'PERAK SPECIALTIES'),
     'people':   None,
     'end':      None,
 }
@@ -115,9 +116,14 @@ LINES = [
          ms='Petang, bot nelayan pulang, dan matahari tenggelam perlahan ke Selat Melaka.'),
     dict(ch='telok', zh='再往南，安顺的斜塔建成一百多年，斜着身子，依然稳稳站着。',
          ms='Lebih ke selatan, Menara Condong Teluk Intan — lebih seratus tahun, senget tapi masih teguh.'),
+    # ---- what Perak is known for
+    dict(ch='produce', zh='说起霹雳的特产，先来一杯怡保白咖啡，再带一盒香饼、一只盐焗鸡、几粒淡汶柚子。',
+         ms='Bila sebut hasil Perak — secawan kopi putih Ipoh, sekotak biskut heong peng, ayam garam, dan limau bali Tambun.'),
+    dict(ch='produce', zh='榴梿季节一到，霹雳的果园里，猫山王一颗颗熟透落下，金黄软糯，香到整条村。',
+         ms='Bila musim durian tiba, Musang King di dusun-dusun Perak gugur masak — kuning, lembut, harumnya satu kampung.'),
     # ---- people
-    dict(ch='people', zh='可是霹雳最珍贵的，从来不是风景。',
-         ms='Tapi yang paling berharga di Perak, bukan pemandangannya.'),
+    dict(ch='people', zh='可是霹雳最珍贵的，从来不是风景，也不是美食。',
+         ms='Tapi yang paling berharga di Perak, bukan pemandangan, bukan juga makanannya.'),
     dict(ch='people', zh='是不管你走进哪一家店，总有人抬头问你一句——',
          ms='Masuklah kedai mana pun, pasti ada orang angkat muka dan bertanya —'),
     dict(ch='people', zh='“吃饱了吗？”', ms='“Dah makan?”', big=True),
@@ -168,7 +174,8 @@ CALLOUTS = {
     31: ('玄天上帝庙', '班台最出名', 'Hian Thian Siang Tee', 'paling terkenal di Pantai Remis'),
     33: ('1903', '三百多位福州先辈来到实兆远', '1903', 'lebih 300 perintis Foochow tiba'),
     40: ('100+', '年 · 斜而不倒', '100+', 'tahun · senget tapi teguh'),
-    48: ('杨紫琼的家乡', '霹雳 · 怡保', 'Michelle Yeoh', 'kampung halamannya · Ipoh, Perak'),
+    50: ('杨紫琼的家乡', '霹雳 · 怡保', 'Michelle Yeoh', 'kampung halamannya · Ipoh, Perak'),
+    42: ('猫山王', '榴梿之王', 'Musang King', 'raja durian'),
 }
 
 # The big map under line 2: what the line names, in the order it names them.

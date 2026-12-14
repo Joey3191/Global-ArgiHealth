@@ -197,7 +197,7 @@ PLAN = {
     'open': ('warm', .35), 'kinta': ('bright', .75), 'kellie': ('dark', .3), 'ipoh': ('warm', .6), 'cave': ('dark', .15),
     'kampar': ('bright', .7), 'tapah': ('bright', .65), 'kk': ('warm', .55), 'lenggong': ('dark', .45), 'belum': ('dark', .5),
     'taiping': ('warm', .5), 'sepetang': ('bright', .75), 'remis': ('bright', .8), 'lumut': ('bright', .85),
-    'pangkor': ('bright', .92), 'sitiawan': ('warm', .6), 'telok': ('bright', .85), 'people': ('warm', .55), 'end': ('bright', 1.0),
+    'pangkor': ('bright', .92), 'sitiawan': ('warm', .6), 'telok': ('bright', .85), 'produce': ('warm', .7), 'people': ('warm', .55), 'end': ('bright', 1.0),
 }
 chapters = CLK['chapters']
 def chapter_at(t):
@@ -336,7 +336,7 @@ if sp:
     for t in sp[0] + np.array([3.1, 3.25, 6.8]):
         add(amb, t, bell(rng.choice([2900, 3400, 3100]), 1.2, .25), pan=.25, gain=.05)
     bed(sp[0], sp[1], lambda n: bp(noise(n), 150, 900), .009)
-for cid, f in (('cave', 98.0), ('pangkor', 110.0), ('sitiawan', 92.0)):      # temple bells
+for cid, f in (('cave', 98.0), ('pangkor', 110.0), ('sitiawan', 92.0), ('remis', 104.0)):      # temple bells
     sp = span(cid)
     if sp:
         add(amb, sp[0] + (.3 if cid == 'cave' else 3.0), temple_bell(f, 7.0), gain=.12)

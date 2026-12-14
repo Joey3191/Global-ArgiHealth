@@ -752,34 +752,34 @@
   "40": [
    "telok_tower"
   ],
-  "41": [
+  "43": [
    "xkids_1976"
   ],
-  "42": [
+  "44": [
    "xhawker_1976",
    "pk_shop"
   ],
-  "43": [
+  "45": [
    "remis_hawker"
   ],
-  "44": [
+  "46": [
    "xparade",
    "sjkc_chungcheng"
   ],
-  "45": [
+  "47": [
    "xnight_market"
   ],
-  "46": [
+  "48": [
    "kurau_stall"
   ],
-  "47": [
+  "49": [
    "pangkor_aerial",
    "telukbatik"
   ],
-  "48": [
+  "50": [
    "xipoh_dawn"
   ],
-  "49": [
+  "51": [
    "xstation_night"
   ]
  },
@@ -838,6 +838,6 @@
  "skip_lines": [],
  "extra_after": {
   "2": 0.6,
-  "47": 0.3
+  "49": 0.3
  }
 }
