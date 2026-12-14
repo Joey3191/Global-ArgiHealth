@@ -746,6 +746,15 @@
    "note_zh": "猫山王榴梿",
    "note_ms": "Durian Musang King",
    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Musang_King_durian_%281298527252%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+   "key": "redwine_meesua",
+   "by": "AasonTing",
+   "lic": "CC BY-SA 4.0",
+   "title": "Red wine Chicken Mee Sua.jpg",
+   "note_zh": "红酒鸡面线",
+   "note_ms": "Mi suah ayam wain merah",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Red_wine_Chicken_Mee_Sua.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   }
  ],
  "lines": {
@@ -935,7 +944,8 @@
    "pangkor_aerial"
   ],
   "35": [
-   "sitiawan_street"
+   "sitiawan_street",
+   "redwine_meesua"
   ],
   "38": [
    "lumut_harbour"
