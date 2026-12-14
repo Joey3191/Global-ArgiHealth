@@ -24,7 +24,7 @@ T0 = CLK['hook']['t0'] if CLK['hook']['n'] else .45
 HOOK_END = CLK['hook']['end']
 START = CLK['start']
 END_T0 = CLK['end_t0']
-END_OUT = CLK['end_card_out']
+SETTLE = min(END_T0 + 8.8, DUR - 1.5)          # the finale melody is done: one held chord to the last frame
 rng = np.random.default_rng(11)
 
 
@@ -213,7 +213,7 @@ def drive_at(t):
     d = PLAN[ch][1]
     if dm['q'] - .8 <= t < dm['rows']:          # "吃饱了吗？" lands in the open
         d = .05
-    if t >= END_OUT:                              # the credits: the music settles
+    if t >= SETTLE:                               # the last seconds: the music settles
         d = .3
     return d
 
@@ -249,7 +249,7 @@ BAR = 4 * BEAT
 b0 = int(np.ceil((START - 1.2 - T0) / BAR))
 bars = []
 k = b0
-while T0 + k * BAR < END_OUT + 4 * BAR:
+while T0 + k * BAR < DUR:
     bars.append(T0 + k * BAR); k += 1
 run_mood, run_i = None, 0
 prev_chord = None
@@ -305,7 +305,7 @@ for c in chapters[1:]:
     if c['s'] > START:
         add(drums, c['s'] - .55, whoosh(.7), pan=rng.uniform(-.3, .3), gain=.5)
 
-# the finale: a long melody over the end card, then a held chord into the credits
+# the finale: a long melody over the end card, then a held chord to the end
 FIN = [(0, 74), (1, 78), (2, 81), (3, 83), (4, 81), (5.5, 78), (6, 76), (8, 74), (9, 78), (10, 81), (11, 86), (12, 83), (13.5, 81), (14, 78)]
 for (b_, m) in FIN:
     add(music, END_T0 + .2 + b_ * BEAT, keys(m, 3.2), pan=.1, gain=.26)
@@ -313,8 +313,8 @@ for (b_, m) in FIN:
 for j, m in enumerate([86, 90, 93]):
     add(music, END_T0 + .1 + j * .08, bell(hz(m), 5.0, 2.0), pan=(j - 1) * .4, gain=.12)
 for j, m in enumerate(CH['Dmaj9'][1] + [74, 78]):
-    add(music, END_OUT, pad_note(hz(m), DUR - END_OUT, att=1.5, rel=2.5), pan=(j / 6 - .5) * 1.1, gain=.09)
-add(music, END_OUT, bass(26, 5.0), gain=.4)
+    add(music, SETTLE, pad_note(hz(m), DUR - SETTLE, att=1.5, rel=2.5), pan=(j / 6 - .5) * 1.1, gain=.09)
+add(music, SETTLE, bass(26, 5.0), gain=.4)
 
 # ------------------------------------------------------------------ 3. the places
 def span(cid):
@@ -441,7 +441,7 @@ ref_hook = speech_rms * 10 ** (1.0 / 20) / (np.median(mr[ix(T0):ix(max(T0 + .5, 
 gain = gain * (1 - hook_zone) + ref_hook * hook_zone
 fade = np.ones(N)
 fade[:ix(T0)] = 0
-fo0 = ix(DUR - 6.5); fade[fo0:] = np.linspace(1, 0, N - fo0) ** 1.5
+fo0 = ix(DUR - 4.0); fade[fo0:] = np.linspace(1, 0, N - fo0) ** 1.5
 score = score * gain * fade
 
 write_wav(os.path.join(HERE, 'audio', f'long_score_{LANG}.wav'), score / (np.max(np.abs(score)) + 1e-9) * .7)

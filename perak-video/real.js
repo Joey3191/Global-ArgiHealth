@@ -72,12 +72,12 @@ function placeLabel(g, t) {
   }
 }
 
-// who took the photograph on screen, top-right in the bar
-function photoCredit(g, t) {
+// what the photograph on screen shows (place, and the year for old ones), top-right in the bar
+function photoNote(g, t) {
   for (const sh of SHOTS) {
-    if (!sh.by) continue;
+    if (!sh.note) continue;
     const a = fadeWin(t, sh.s + .4, sh.e - .2, .5, .4) * (1 - sstep(82.6, 83.4, t)); if (a <= 0) continue;
-    txt(g, `${sh.note}　·　摄影 ${sh.by} · ${sh.lic}`, W - 60, BAR / 2 + 8, { font: '500 20px "LXGW WenKai"', color: '#aaa499', align: 'right', alpha: a * .9, ls: 1 });
+    txt(g, sh.note, W - 60, BAR / 2 + 8, { font: '500 22px "LXGW WenKai"', color: '#aaa499', align: 'right', alpha: a * .9, ls: 3 });
   }
 }
 
@@ -123,7 +123,7 @@ function overlayDahMakan(g, t) {
 
 function overlayEnd(g, t) {
   const t0 = 83.0;
-  const a = sstep(t0 - .5, t0 + 1.5, t) * (1 - sstep(END_CARD_OUT - .8, END_CARD_OUT, t));
+  const a = sstep(t0 - .5, t0 + 1.5, t); // stays under the closing card, which covers it
   if (a <= 0) return;
   const tg = TMP.getContext('2d'); tg.clearRect(0, 0, W, H); tg.drawImage(main, 0, 0);
   g.save(); g.globalAlpha = a; g.filter = `blur(${10 * a}px)`; g.drawImage(TMP, 0, 0); g.restore();
@@ -142,27 +142,22 @@ function overlayEnd(g, t) {
   brandEnd(g, t, a);
 }
 
-// closing card: every photographer, by name
-function overlayCredits(g, t) {
-  const a = sstep(END_CARD_OUT - .4, END_CARD_OUT + .6, t);
+// closing card: Ipoh, the hometown of Michelle Yeoh (杨紫琼)
+function overlayFinal(g, t) {
+  const t0 = END_CARD_OUT, a = sstep(t0 - .6, t0 + .6, t);
   if (a <= 0) return;
   g.fillStyle = `rgba(10,9,8,${a})`; g.fillRect(0, 0, W, H);
-  txt(g, '片中照片均为实拍 · 感谢以下摄影师', W / 2, 205, { font: '500 40px "LXGW WenKai"', color: '#efe6d6', alpha: a, ls: 6 });
-  txt(g, 'All photographs are real, by these photographers, via Wikimedia Commons', W / 2, 250, { font: 'italic 500 26px "Cormorant Garamond"', color: '#bfb6a6', alpha: a, ls: 1 });
-  const seen = new Map();
-  for (const sh of SHOTS) if (sh.by) { const k = sh.by + ' — ' + sh.lic; if (!seen.has(k)) seen.set(k, sh.title); }
-  const items = [...seen.keys()];
-  const cols = items.length > 10 ? 2 : 1, per = Math.ceil(items.length / cols);
-  const lh = Math.min(44, 560 / per);
-  items.forEach((s, i) => {
-    const c = Math.floor(i / per), r = i % per;
-    const x = cols === 1 ? W / 2 : (c === 0 ? W / 2 - 40 : W / 2 + 40);
-    txt(g, s, x, 330 + r * lh, { font: `500 ${Math.round(lh * .62)}px "LXGW WenKai"`, color: '#dcd4c4', align: cols === 1 ? 'center' : (c === 0 ? 'right' : 'left'), alpha: a });
-  });
-  if (BRAND) {
-    txt(g, `出品：${BRAND.name}`, W / 2, H - BAR - (BRAND.line ? 92 : 62), { font: '500 30px "LXGW WenKai"', color: '#e6dccb', alpha: a, ls: 4 });
-    if (BRAND.line) txt(g, BRAND.line, W / 2, H - BAR - 52, { font: '500 26px "LXGW WenKai"', color: '#ecc964', alpha: a * .95, ls: 2 });
-  }
+  const k = clamp((t - t0 - .2) / 1.6);
+  txt(g, '霹雳 · 怡保', W / 2, 380, { font: '500 44px "LXGW WenKai"', color: '#efe6d6', alpha: a * sstep(t0 + .1, t0 + .9, t), ls: 16 });
+  g.save(); g.globalAlpha = a * sstep(t0 + .3, t0 + 1.2, t); g.font = '900 96px "Noto Serif SC"'; g.textAlign = 'center'; g.letterSpacing = '10px';
+  const sw = ((t - t0) / 3) % 1;
+  const gr = g.createLinearGradient(480, 420, 1440, 560);
+  gr.addColorStop(0, '#b9a07a'); gr.addColorStop(clamp(sw - .15), '#e7d7bb'); gr.addColorStop(clamp(sw), '#fffaf0'); gr.addColorStop(clamp(sw + .15), '#e2d2b4'); gr.addColorStop(1, '#c9a96e');
+  g.shadowColor = 'rgba(255,220,170,.35)'; g.shadowBlur = 40;
+  if (k < 1) g.filter = `blur(${(1 - easeOut(k)) * 10}px)`;
+  g.fillStyle = gr; g.fillText('我们最爱的杨紫琼的家乡', W / 2 + 5, 530 + (1 - easeOut(k)) * 16); g.restore();
+  txt(g, 'IPOH · PERAK · MALAYSIA', W / 2, 620, { font: '600 36px "Cormorant Garamond"', color: '#d8cdb8', alpha: a * sstep(t0 + 1, t0 + 2, t), ls: 16 });
+  brandEnd(g, t, a);
 }
 
 // ---------------------------------------------------------------- brand (brand.js)
@@ -246,10 +241,10 @@ function renderFrame(t) {
   overlayDahMakan(M, t);
   M.fillStyle = '#000'; M.fillRect(0, 0, W, BAR); M.fillRect(0, H - BAR, W, BAR);
   placeLabel(M, t);
-  photoCredit(M, t);
+  photoNote(M, t);
   if (t < END_CARD_OUT) subtitle(M, t);
   overlayEnd(M, t);
-  overlayCredits(M, t);
+  overlayFinal(M, t);
   brandLayer(M, t);
   const fade = Math.max(1 - sstep(0, 1.6, t), sstep(TOTAL - 1.2, TOTAL - .05, t));
   if (fade > 0) { M.fillStyle = `rgba(0,0,0,${fade})`; M.fillRect(0, 0, W, H); }
@@ -259,11 +254,11 @@ function renderFrame(t) {
 function loadImg(src) { return new Promise((res, rej) => { const im = new Image(); im.onload = () => res(im); im.onerror = () => rej(new Error('image ' + src)); im.src = src; }); }
 
 async function boot() {
-  const all = LINES.map(l => l.zh).join('') + '银霹雳马来语近打谷锡矿旧地怡保旧街场石灰岩洞庙太平湖皇城江沙邦咯岛皇家贝伦雨林吃饱了吗华语山是银色的人情是暖片中照片均为实拍感谢以下摄影师文字与剪辑配乐程序合成摄影·—' + SHOTS.map(s => (s.by || '') + (s.note || '') + s.lic).join('') + (BRAND ? BRAND.name + (BRAND.short || '') + (BRAND.tel || '') + (BRAND.line || '') + '出品：联络' : '');
+  const all = LINES.map(l => l.zh).join('') + '银霹雳马来语近打谷锡矿旧地怡保旧街场石灰岩洞庙太平湖皇城江沙邦咯岛皇家贝伦雨林吃饱了吗华语山是银色的人情是暖·—' + SHOTS.map(s => (s.by || '') + (s.note || '') + s.lic).join('') + (BRAND ? BRAND.name + (BRAND.short || '') + (BRAND.tel || '') + (BRAND.line || '') + '出品：联络' : '');
   await Promise.all([
     document.fonts.load('500 40px "LXGW WenKai"', all),
-    document.fonts.load('900 100px "Noto Serif SC"', '银霹雳'),
-    document.fonts.load('600 40px "Cormorant Garamond"', 'PERAK MALAYSIA KINTA VALLEY IPOH TAIPING'),
+    document.fonts.load('900 100px "Noto Serif SC"', '银霹雳我们最爱的杨紫琼的家乡'),
+    document.fonts.load('600 40px "Cormorant Garamond"', 'PERAK MALAYSIA KINTA VALLEY IPOH TAIPING ·'),
     document.fonts.load('italic 500 76px "Cormorant Garamond"', 'Jom ke Perak! Dah makan? All photographs'),
     document.fonts.load('600 72px "Noto Serif Tamil"', 'சாப்பிட்டீங்களா? தமிழ்'),
   ]);

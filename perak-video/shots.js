@@ -1,6 +1,6 @@
 // The edit of the photo version: one entry per photograph, in order (written by make_shots.py).
 // s/e: seconds in the film; k0 -> k1: zoom over cover-fit and the photo point held at frame centre.
-const END_CARD_OUT = 93.0;   // the end card gives way to the photo credits
+const END_CARD_OUT = 93.0;   // the end card gives way to the closing card (Ipoh, hometown of Michelle Yeoh)
 const TOTAL = 99.0;
 const SHOTS = [
  {
@@ -114,7 +114,7 @@ const SHOTS = [
   },
   "by": "Natsudragon",
   "lic": "CC BY-SA 4.0",
-  "note": "怡保旧街场 · Ernest Zacharevic 壁画",
+  "note": "怡保旧街场 · 壁画",
   "title": "Old Uncle with White Coffee.jpg"
  },
  {

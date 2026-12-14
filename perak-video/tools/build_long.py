@@ -3,11 +3,12 @@
 usage: python3 tools/build_long.py zh|ms <take.wav>
 
 1. Splits the take into the script's lines at its pauses (dynamic programming over the silent gaps,
-   keeping each line's length close to what its text predicts).
+   keeping each line's length close to what its text predicts). A line with `clip` was recorded on its own:
+   it comes from that file instead, trimmed and matched in loudness to the take.
 2. Lays the lines out on the film's clock with breathing room between places, and the shots under them.
 3. Writes long_<lang>.js (for long.js), long_<lang>.json (for music_long.py) and audio/long_narr_<lang>.wav.
 """
-import json, os, re, sys, wave
+import json, os, re, subprocess, sys, wave
 import numpy as np
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -49,6 +50,12 @@ def weight(s):
     return w + .6
 
 
+def read_any(p):
+    """Any audio file as mono floats at SR (through ffmpeg)."""
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', p, '-ac', '1', '-ar', str(SR), '-f', 's16le', '-'], capture_output=True, check=True).stdout
+    return np.frombuffer(raw, dtype=np.int16).astype(np.float64) / 32768
+
+
 x = read_wav(TAKE)
 hop = int(.01 * SR)
 fr = np.sqrt(np.convolve(x ** 2, np.ones(hop) / hop, 'same')[::hop] + 1e-12)
@@ -67,8 +74,10 @@ while i < len(silent):
 sp0 = next(i for i in range(len(silent)) if not silent[i]) * hop / SR
 sp1 = (len(silent) - next(i for i in range(len(silent)) if not silent[::-1][i])) * hop / SR
 gaps = [(a, b) for (a, b) in runs if b - a >= SIL_MIN and a > sp0 + .2 and b < sp1 - .2]
-n = len(LINES)
-wts = np.array([weight(l[LANG]) for l in LINES])
+ALL = len(LINES)
+DP = [k for k in range(ALL) if not LINES[k].get('clip')]   # the lines that are in the take
+n = len(DP)
+wts = np.array([weight(LINES[k][LANG]) for k in DP])
 mean_gap = float(os.environ.get('MEAN_GAP', .3))
 rate = (sp1 - sp0 - (n - 1) * mean_gap) / wts.sum()
 exp_len = wts * rate
@@ -96,16 +105,37 @@ c = int(np.argmin(tot)); bounds = [c]
 for k in range(n - 2, 0, -1):
     c = back[k, c]; bounds.append(c)
 bounds = bounds[::-1]
-seg = []
-for k in range(n):
-    a = sp0 if k == 0 else starts[bounds[k - 1]]
-    b = sp1 if k == n - 1 else ends[bounds[k]]
-    seg.append((max(0, a - .04), b + .06))
+seg, SRC = {}, {}
+for i, k in enumerate(DP):
+    a = sp0 if i == 0 else starts[bounds[i - 1]]
+    b = sp1 if i == n - 1 else ends[bounds[i]]
+    seg[k] = (max(0, a - .04), b + .06); SRC[k] = x
 print('take', round(len(x) / SR, 1), 's; speech', round(sp0, 2), '-', round(sp1, 2), '; gaps', C)
-for k, (a, b) in enumerate(seg):
-    r = (b - a) / exp_len[k]
+for i, k in enumerate(DP):
+    a, b = seg[k]
+    r = (b - a) / exp_len[i]
     flag = '  <-- check' if r < .65 or r > 1.5 else ''
     print(f'{k:2d} {a:7.2f} {b:7.2f} {b - a:5.2f}s x{r:4.2f} {LINES[k][LANG][:34]}{flag}')
+
+
+def speech_rms(sig, a, b):
+    y = sig[int(a * SR):int(b * SR)]
+    f = np.sqrt(np.convolve(y ** 2, np.ones(hop) / hop, 'same')[::hop] + 1e-12)
+    return float(np.sqrt(np.mean(f[f > np.percentile(f, 95) * .1] ** 2)))
+
+
+take_rms = float(np.median([speech_rms(x, *seg[k]) for k in DP]))
+for k in range(ALL):
+    if k in seg:
+        continue
+    y = read_any(os.path.join(HERE, LINES[k]['clip'].format(lang=LANG)))
+    f = np.sqrt(np.convolve(y ** 2, np.ones(hop) / hop, 'same')[::hop] + 1e-12)
+    on = np.nonzero(20 * np.log10(f / np.percentile(f, 95)) >= SIL_DB)[0]
+    a, b = max(0, on[0] * hop / SR - .04), min(len(y) / SR, on[-1] * hop / SR + .06)
+    y = y * take_rms / speech_rms(y, a, b)
+    seg[k] = (a, b); SRC[k] = y
+    print(f'{k:2d} {a:7.2f} {b:7.2f} {b - a:5.2f}s  own recording  {LINES[k][LANG][:34]}')
+n = ALL
 
 # ------------------------------------------------------------------ 2. the film's clock
 # a fast cold open (one photograph per beat, a place name on each), then the brand card, then the narration
@@ -136,8 +166,8 @@ for i, k in enumerate(keep):
     t = Le[k] + gap
 last = keep[-1]
 END_T0 = Le[last] + .9
-END_CARD_OUT = END_T0 + 10.0
-TOTAL = END_CARD_OUT + 8.5
+END_CARD_OUT = END_T0 + 11.5     # the end card (logo, contact) holds to the last frame
+TOTAL = END_CARD_OUT
 LEAD = .35
 vs = {k: (HOOK_END if i == 0 else Ls[k] - LEAD) for i, k in enumerate(keep)}
 
@@ -221,7 +251,7 @@ N = int(TOTAL * SR)
 out = np.zeros(N)
 for k in keep:
     a, b = seg[k]
-    clip = x[int(a * SR):int(b * SR)].copy()
+    clip = SRC[k][int(a * SR):int(b * SR)].copy()
     f = int(.012 * SR); clip[:f] *= np.linspace(0, 1, f); clip[-f * 3:] *= np.linspace(1, 0, f * 3)
     i0 = int(Ls[k] * SR); out[i0:i0 + len(clip)] += clip[:N - i0]
 write_wav(os.path.join(HERE, 'audio', f'long_narr_{LANG}.wav'), out / (np.max(np.abs(out)) + 1e-9) * .89)

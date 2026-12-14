@@ -118,20 +118,19 @@ LINES = [
     # ---- end
     dict(ch='end', zh='山是银色的，海是蓝色的，人情是暖的。',
          ms='Bukitnya perak, lautnya biru, orangnya mesra.'),
+    dict(ch='end', zh='霹雳怡保，也是我们最爱的杨紫琼的家乡。',
+         ms='Ipoh, Perak — juga kampung halaman Michelle Yeoh yang kita sayangi.',
+         clip='audio/long_{lang}_line42.mp3'),   # recorded on its own, after the main take
     dict(ch='end', zh='来霹雳吧。位子，给你留着。',
          ms='Datanglah ke Perak. Tempat awak, kami dah simpan.'),
 ]
 
 STR = {
-    'zh': dict(photo='摄影', titleBig='银', titleSub1='PERAK', titleSub2='马来语 · 银', dmBig='吃饱了吗？',
-               endBig='霹雳', endSub='PERAK · MALAYSIA', endLine='山是银色的，海是蓝色的，人情是暖的。',
-               credHead='片中照片均为实拍 · 感谢以下摄影师', credBy='出品：', contact='联络：',
-               credMade='',
+    'zh': dict(titleBig='银', titleSub1='PERAK', titleSub2='马来语 · 银', dmBig='吃饱了吗？',
+               endBig='霹雳', endSub='PERAK · MALAYSIA', endLine='我们最爱的杨紫琼的家乡', contact='联络：',
                presents='出品', endBy='出品'),
-    'ms': dict(photo='Foto', titleBig='PERAK', titleSub1='银 · SILVER', titleSub2='nama negeri · nama logam', dmBig='Dah makan?',
-               endBig='PERAK', endSub='MALAYSIA', endLine='Bukitnya perak, lautnya biru, orangnya mesra.',
-               credHead='Semua gambar ialah foto sebenar · Terima kasih kepada jurugambar', credBy='Persembahan: ', contact='Hubungi: ',
-               credMade='',
+    'ms': dict(titleBig='PERAK', titleSub1='银 · SILVER', titleSub2='nama negeri · nama logam', dmBig='Dah makan?',
+               endBig='PERAK', endSub='MALAYSIA', endLine='Kampung halaman Michelle Yeoh yang kita sayangi', contact='Hubungi: ',
                presents='mempersembahkan', endBy='Persembahan'),
 }
 
@@ -154,6 +153,7 @@ CALLOUTS = {
     22: ('马来亚第一', '铁路 · 博物馆', 'Yang pertama', 'kereta api · muzium · Tanah Melayu'),
     25: ('1 个月', '一窑木炭', '1 bulan', 'satu dapur arang'),
     34: ('100+', '年 · 斜而不倒', '100+', 'tahun · senget tapi teguh'),
+    42: ('杨紫琼的家乡', '霹雳 · 怡保', 'Michelle Yeoh', 'kampung halamannya · Ipoh, Perak'),
 }
 
 # The big map under line 2: what the line names, in the order it names them.

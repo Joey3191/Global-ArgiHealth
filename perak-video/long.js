@@ -96,13 +96,13 @@ function placeLabel(g, t) {
   }
 }
 
-// who took the photograph on screen, top-right in the bar
-function photoCredit(g, t) {
+// what the photograph on screen shows (place, and the year for old ones), top-right in the bar
+function photoNote(g, t) {
   const hide = (1 - sstep(CUES.end - .4, CUES.end + .4, t)) * (HOOKS.length ? sstep(HOOKS[HOOKS.length - 1].e + .2, HOOKS[HOOKS.length - 1].e + .8, t) : 1);
   for (const sh of SHOTS) {
-    if (!sh.by) continue;
+    if (!sh.note) continue;
     const a = fadeWin(t, sh.s + .3, sh.e - .15, .45, .35) * hide; if (a <= 0) continue;
-    txt(g, `${sh.note}　·　${STR.photo} ${sh.by} · ${sh.lic}`, W - 60, BAR / 2 + 8, { font: `500 20px ${FONT}`, color: '#aaa499', align: 'right', alpha: a * .9, ls: 1 });
+    txt(g, sh.note, W - 60, BAR / 2 + 8, { font: `500 22px ${FONT}`, color: '#aaa499', align: 'right', alpha: a * .9, ls: ZH ? 3 : 1 });
   }
 }
 
@@ -149,7 +149,7 @@ function overlayDahMakan(g, t) {
 
 function overlayEnd(g, t) {
   const t0 = CUES.end;
-  const a = sstep(t0 - .5, t0 + 1.5, t) * (1 - sstep(END_CARD_OUT - .8, END_CARD_OUT, t));
+  const a = sstep(t0 - .5, t0 + 1.5, t); // holds to the last frame
   if (a <= 0) return;
   const tg = TMP.getContext('2d'); tg.clearRect(0, 0, W, H); tg.drawImage(main, 0, 0);
   g.save(); g.globalAlpha = a; g.filter = `blur(${10 * a}px)`; g.drawImage(TMP, 0, 0); g.restore();
@@ -166,30 +166,6 @@ function overlayEnd(g, t) {
   txt(g, STR.endLine, W / 2, 690, { font: `500 ${ZH ? 50 : 46}px ${FONT}`, color: '#fff3dd', alpha: a * sstep(t0 + 1.8, t0 + 3, t), ls: ZH ? 6 : 2, shadow: 20 });
   txt(g, 'Jom ke Perak!', W / 2, 800, { font: 'italic 500 76px "Cormorant Garamond"', color: '#f0c97a', alpha: a * sstep(t0 + 3, t0 + 4.2, t), ls: 2, shadow: 26, shadowColor: 'rgba(255,170,80,.5)' });
   brandEnd(g, t, a);
-}
-
-// closing card: every photographer, by name
-function overlayCredits(g, t) {
-  const a = sstep(END_CARD_OUT - .4, END_CARD_OUT + .6, t);
-  if (a <= 0) return;
-  g.fillStyle = `rgba(10,9,8,${a})`; g.fillRect(0, 0, W, H);
-  txt(g, STR.credHead, W / 2, 160, { font: `500 40px ${FONT}`, color: '#efe6d6', alpha: a, ls: ZH ? 6 : 2 });
-  txt(g, 'All photographs are real, by these photographers, via Wikimedia Commons', W / 2, 204, { font: 'italic 500 26px "Cormorant Garamond"', color: '#bfb6a6', alpha: a, ls: 1 });
-  const seen = new Set();
-  for (const sh of SHOTS) if (sh.by) seen.add(sh.by + ' — ' + sh.lic);
-  const items = [...seen];
-  const cols = items.length > 24 ? 3 : (items.length > 10 ? 2 : 1), per = Math.ceil(items.length / cols);
-  const lh = Math.min(42, 540 / per);
-  items.forEach((s, i) => {
-    const c = Math.floor(i / per), r = i % per;
-    const x = W / 2 + (c - (cols - 1) / 2) * 600;
-    txt(g, s, x, 270 + r * lh, { font: `500 ${Math.round(Math.min(26, lh * .64))}px ${FONT}`, color: '#dcd4c4', alpha: a });
-  });
-  if (BRAND) {
-    txt(g, `${STR.credBy}${BRAND.name}`, W / 2, H - BAR - 104, { font: `500 30px ${FONT}`, color: '#e6dccb', alpha: a, ls: ZH ? 4 : 2 });
-    if (BRAND.contact) txt(g, STR.contact + BRAND.contact, W / 2, H - BAR - 62, { font: `500 26px ${FONT}`, color: '#ecc964', alpha: a * .95, ls: 2 });
-  }
-  if (STR.credMade) txt(g, STR.credMade, W / 2, H - BAR - 30, { font: `500 23px ${FONT}`, color: '#8f887c', alpha: a, ls: ZH ? 3 : 1 });
 }
 
 
@@ -395,10 +371,9 @@ function renderFrame(t) {
   placeLabel(M, t);
   miniMap(M, t);
   callouts(M, t);
-  photoCredit(M, t);
+  photoNote(M, t);
   if (t < END_CARD_OUT) subtitle(M, t);
   overlayEnd(M, t);
-  overlayCredits(M, t);
   brandOpening(M, t);
   const fade = Math.max(1 - sstep(0, HOOKS.length ? .35 : 1.6, t), sstep(TOTAL - 1.2, TOTAL - .05, t));
   if (fade > 0) { M.fillStyle = `rgba(0,0,0,${fade})`; M.fillRect(0, 0, W, H); }

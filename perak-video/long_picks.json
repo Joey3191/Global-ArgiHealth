@@ -45,8 +45,8 @@
    "by": "Natsudragon",
    "lic": "CC BY-SA 4.0",
    "title": "Old Uncle with White Coffee.jpg",
-   "note_zh": "怡保旧街场 · Ernest Zacharevic 壁画",
-   "note_ms": "Pekan Lama Ipoh · mural Ernest Zacharevic"
+   "note_zh": "怡保旧街场 · 壁画",
+   "note_ms": "Pekan Lama Ipoh · mural"
   },
   {
    "key": "xcave",
@@ -777,6 +777,9 @@
    "telukbatik"
   ],
   "42": [
+   "xipoh_dawn"
+  ],
+  "43": [
    "xstation_night"
   ]
  },
@@ -834,6 +837,7 @@
  ],
  "skip_lines": [],
  "extra_after": {
-  "2": 0.6
+  "2": 0.6,
+  "41": 0.3
  }
 }

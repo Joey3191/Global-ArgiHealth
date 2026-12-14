@@ -3,6 +3,7 @@
 《银色的地方 · 实拍版》里的每一张照片都是真实拍摄的，来自 Wikimedia Commons，按各自的许可证使用。
 Every photograph in the photo version is a real photograph from Wikimedia Commons, used under the licence shown.
 片中只做了裁切、缓慢推拉和交叉淡化，没有生成或改动画面内容。
+UWIN TRAVEL 版（`uwin-perak-*.mp4`）画面上不写摄影师名字；发视频时把 `PHOTO_CREDITS_CAPTION.txt` 贴在文字说明里。
 
 | 时间 | 地点 | 摄影 | 许可证 | 原图 |
 |---|---|---|---|---|

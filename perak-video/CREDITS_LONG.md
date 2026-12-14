@@ -1,8 +1,8 @@
 # 霹雳长片 · 照片与资料来源 / Sumber gambar
 
-`uwin-perak-long-zh.mp4`（华语）和 `uwin-perak-long-ms.mp4`（马来语）里的照片全部是真实照片，来自 Wikimedia Commons，按各自的授权使用。片尾字幕列出了全部摄影师；CC BY / CC BY-SA 授权要求署名，所以摄影师名单要保留。
+`uwin-perak-long-zh.mp4`（华语）和 `uwin-perak-long-ms.mp4`（马来语）里的照片全部是真实照片，来自 Wikimedia Commons，按各自的授权使用。片中画面只标地点（老照片加年份），不写摄影师名字。CC BY / CC BY-SA 授权要求署名：发视频时，把 `PHOTO_CREDITS_CAPTION.txt` 里的名单贴在文字说明里。
 
-Semua gambar dalam video ini ialah foto sebenar dari Wikimedia Commons, digunakan mengikut lesen masing-masing.
+Semua gambar dalam video ini ialah foto sebenar dari Wikimedia Commons, digunakan mengikut lesen masing-masing. Nama jurugambar tidak dipaparkan dalam video; tampal senarai dalam `PHOTO_CREDITS_CAPTION.txt` pada kapsyen semasa memuat naik.
 
 | 画面 / Tempat | 原图 / Fail | 摄影 / Jurugambar | 授权 / Lesen |
 |---|---|---|---|

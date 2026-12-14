@@ -1,7 +1,7 @@
 {
- "total": 252.83999999999986,
- "end_card_out": 244.33999999999986,
- "end_t0": 234.33999999999986,
+ "total": 250.80999999999986,
+ "end_card_out": 250.80999999999986,
+ "end_t0": 239.30999999999986,
  "hook": {
   "t0": 0.45,
   "beat": 0.6,
@@ -112,7 +112,7 @@
   {
    "id": "end",
    "s": 225.99,
-   "e": 244.34
+   "e": 250.81
   }
  ],
  "lines": [
@@ -328,8 +328,13 @@
    "text": "Bukitnya perak, lautnya biru, orangnya mesra."
   },
   {
-   "s": 230.27,
-   "e": 233.44,
+   "s": 230.57,
+   "e": 234.79,
+   "text": "Ipoh, Perak — juga kampung halaman Michelle Yeoh yang kita sayangi."
+  },
+  {
+   "s": 235.24,
+   "e": 238.41,
    "text": "Datanglah ke Perak. Tempat awak, kami dah simpan."
   }
  ],
@@ -343,7 +348,7 @@
    "rows": 213.81,
    "end": 218.39
   },
-  "end": 234.34,
+  "end": 239.31,
   "brand": [
    6.5,
    9.2
