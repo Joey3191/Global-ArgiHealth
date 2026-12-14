@@ -729,57 +729,57 @@
    "kurau_dawn",
    "kurau_boat"
   ],
-  "35": [
+  "36": [
    "tpk_temple",
    "tpk_statues"
   ],
-  "36": [
+  "39": [
    "lumut_ferry",
    "lumut_jetty"
   ],
-  "37": [
+  "41": [
    "pk_drying2",
    "pk_drying"
   ],
-  "38": [
+  "42": [
    "flk1",
    "flk4"
   ],
-  "39": [
+  "43": [
    "pangkor_boats",
    "xpangkor_sunset"
   ],
-  "40": [
+  "44": [
    "telok_tower"
   ],
-  "43": [
+  "47": [
    "xkids_1976"
   ],
-  "44": [
+  "48": [
    "xhawker_1976",
    "pk_shop"
   ],
-  "45": [
+  "49": [
    "remis_hawker"
   ],
-  "46": [
+  "50": [
    "xparade",
    "sjkc_chungcheng"
   ],
-  "47": [
+  "51": [
    "xnight_market"
   ],
-  "48": [
+  "52": [
    "kurau_stall"
   ],
-  "49": [
+  "53": [
    "pangkor_aerial",
    "telukbatik"
   ],
-  "50": [
+  "54": [
    "xipoh_dawn"
   ],
-  "51": [
+  "55": [
    "xstation_night"
   ]
  },
@@ -838,6 +838,6 @@
  "skip_lines": [],
  "extra_after": {
   "2": 0.6,
-  "49": 0.3
+  "53": 0.3
  }
 }
