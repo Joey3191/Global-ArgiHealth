@@ -139,6 +139,7 @@ function overlayEnd(g, t) {
   txt(g, 'PERAK · MALAYSIA', W / 2, 590, { font: '600 40px "Cormorant Garamond"', color: '#efe6d6', alpha: a * sstep(t0 + .8, t0 + 2, t), ls: 18 });
   txt(g, '山是银色的，人情是暖的。', W / 2, 690, { font: '500 50px "LXGW WenKai"', color: '#fff3dd', alpha: a * sstep(t0 + 1.8, t0 + 3, t), ls: 6, shadow: 20 });
   txt(g, 'Jom ke Perak!', W / 2, 800, { font: 'italic 500 76px "Cormorant Garamond"', color: '#f0c97a', alpha: a * sstep(t0 + 3, t0 + 4.2, t), ls: 2, shadow: 26, shadowColor: 'rgba(255,170,80,.5)' });
+  brandEnd(g, t, a);
 }
 
 // closing card: every photographer, by name
@@ -158,7 +159,51 @@ function overlayCredits(g, t) {
     const x = cols === 1 ? W / 2 : (c === 0 ? W / 2 - 40 : W / 2 + 40);
     txt(g, s, x, 330 + r * lh, { font: `500 ${Math.round(lh * .62)}px "LXGW WenKai"`, color: '#dcd4c4', align: cols === 1 ? 'center' : (c === 0 ? 'right' : 'left'), alpha: a });
   });
+  if (BRAND) txt(g, `出品：${BRAND.name}`, W / 2, H - BAR - 82, { font: '500 30px "LXGW WenKai"', color: '#e6dccb', alpha: a, ls: 4 });
   txt(g, '文字与剪辑：Claude · 配乐：程序合成', W / 2, H - BAR - 40, { font: '500 24px "LXGW WenKai"', color: '#8f887c', alpha: a, ls: 3 });
+}
+
+// ---------------------------------------------------------------- brand (brand.js)
+let LOGO = null, LOGO_OPAQUE = false;
+function drawLogo(g, cx, cy, h, a) {
+  if (!LOGO || a <= 0) return 0;
+  const w = LOGO.width / LOGO.height * h;
+  g.save(); g.globalAlpha = clamp(a);
+  if (LOGO_OPAQUE) { // a logo on its own background: give it rounded corners
+    const r = Math.min(12, h * .18); g.beginPath(); g.roundRect(cx - w / 2, cy - h / 2, w, h, r); g.clip();
+  }
+  g.imageSmoothingQuality = 'high'; g.drawImage(LOGO, cx - w / 2, cy - h / 2, w, h); g.restore();
+  return w;
+}
+function brandLayer(g, t) {
+  if (!BRAND) return;
+  // opening: "xx 出品" before the first line is heard
+  const o = fadeWin(t, .5, 3.0, .6, .5);
+  if (o > 0) {
+    g.fillStyle = `rgba(0,0,0,${.45 * o})`; g.fillRect(0, 0, W, H);
+    const lw = drawLogo(g, W / 2, 470, LOGO ? 150 : 0, o);
+    txt(g, BRAND.name, W / 2, LOGO ? 610 : 540, { font: '500 52px "LXGW WenKai"', color: '#f4efe6', alpha: o, ls: 6, shadow: 20 });
+    txt(g, '出品', W / 2, LOGO ? 668 : 600, { font: '500 30px "LXGW WenKai"', color: '#d9d2c4', alpha: o * .9, ls: 16, shadow: 14 });
+  }
+  // the whole film: a quiet mark in the bottom-right of the frame, so a shared copy still says who made it
+  const m = sstep(3.0, 4.0, t) * (1 - sstep(END_CARD_OUT - .8, END_CARD_OUT, t)) * (1 - fadeWin(t, 82.8, END_CARD_OUT, .6, .1));
+  if (m > 0) {
+    const y = H - BAR / 2; let x = W - 60;
+    g.save(); g.font = '500 22px "LXGW WenKai"'; g.letterSpacing = '2px'; const tw = g.measureText(BRAND.name).width; g.restore();
+    txt(g, BRAND.name, x, y + 8, { font: '500 22px "LXGW WenKai"', color: '#d8d2c6', align: 'right', alpha: m * .85, ls: 2 });
+    if (LOGO) drawLogo(g, x - tw - 14 - (LOGO.width / LOGO.height * 44) / 2, y, 44, m * .9);
+  }
+}
+function brandEnd(g, t, a) { // under the end card
+  if (!BRAND || a <= 0) return;
+  const t0 = 83.0, b = a * sstep(t0 + 4.2, t0 + 5.4, t);
+  if (b <= 0) return;
+  const lw = LOGO ? LOGO.width / LOGO.height * 64 : 0;
+  g.save(); g.font = '500 34px "LXGW WenKai"'; g.letterSpacing = '4px'; const tw = g.measureText(BRAND.name + ' 出品').width; g.restore();
+  const total = lw + (lw ? 22 : 0) + tw, x0 = W / 2 - total / 2;
+  if (LOGO) drawLogo(g, x0 + lw / 2, 892, 64, b);
+  txt(g, BRAND.name + ' 出品', x0 + lw + (lw ? 22 : 0), 904, { font: '500 34px "LXGW WenKai"', color: '#efe6d6', align: 'left', alpha: b, ls: 4, shadow: 14 });
+  if (BRAND.line) txt(g, BRAND.line, W / 2, 952, { font: '500 24px "LXGW WenKai"', color: '#cfc6b6', alpha: b * .9, ls: 2 });
 }
 
 // ---------------------------------------------------------------- compositor
@@ -185,6 +230,7 @@ function renderFrame(t) {
   if (t < END_CARD_OUT) subtitle(M, t);
   overlayEnd(M, t);
   overlayCredits(M, t);
+  brandLayer(M, t);
   const fade = Math.max(1 - sstep(0, 1.6, t), sstep(TOTAL - 1.2, TOTAL - .05, t));
   if (fade > 0) { M.fillStyle = `rgba(0,0,0,${fade})`; M.fillRect(0, 0, W, H); }
 }
@@ -192,7 +238,7 @@ function renderFrame(t) {
 function loadImg(src) { return new Promise((res, rej) => { const im = new Image(); im.onload = () => res(im); im.onerror = () => rej(new Error('image ' + src)); im.src = src; }); }
 
 async function boot() {
-  const all = LINES.map(l => l.zh).join('') + '银霹雳马来语近打谷锡矿旧地怡保旧街场石灰岩洞庙太平湖皇城江沙邦咯岛皇家贝伦雨林吃饱了吗华语山是银色的人情是暖片中照片均为实拍感谢以下摄影师文字与剪辑配乐程序合成摄影·—' + SHOTS.map(s => (s.by || '') + (s.note || '') + s.lic).join('');
+  const all = LINES.map(l => l.zh).join('') + '银霹雳马来语近打谷锡矿旧地怡保旧街场石灰岩洞庙太平湖皇城江沙邦咯岛皇家贝伦雨林吃饱了吗华语山是银色的人情是暖片中照片均为实拍感谢以下摄影师文字与剪辑配乐程序合成摄影·—' + SHOTS.map(s => (s.by || '') + (s.note || '') + s.lic).join('') + (BRAND ? BRAND.name + (BRAND.line || '') + '出品：' : '');
   await Promise.all([
     document.fonts.load('500 40px "LXGW WenKai"', all),
     document.fonts.load('900 100px "Noto Serif SC"', '银霹雳'),
@@ -202,6 +248,11 @@ async function boot() {
   ]);
   await document.fonts.ready;
   buildPost();
+  if (BRAND && BRAND.logo) {
+    LOGO = await loadImg(BRAND.logo); await LOGO.decode().catch(() => {});
+    const c = mk(LOGO.width, LOGO.height), cg = c.getContext('2d'); cg.drawImage(LOGO, 0, 0);
+    LOGO_OPAQUE = cg.getImageData(0, 0, 1, 1).data[3] > 250 && cg.getImageData(LOGO.width - 1, LOGO.height - 1, 1, 1).data[3] > 250;
+  }
   const srcs = [...new Set(SHOTS.map(s => s.img))];
   const ims = await Promise.all(srcs.map(loadImg));
   for (let i = 0; i < srcs.length; i++) { await ims[i].decode().catch(() => {}); IMG[srcs[i]] = ims[i]; }
