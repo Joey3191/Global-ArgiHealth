@@ -47,24 +47,17 @@ function buildPost() {
 // A narrower one is shown whole, never cut: centred on a blurred, darkened copy of itself.
 const BLUR = new Map();
 function drawShot(g, sh, u) {
+  // Whole photo, never cropped: fit inside the picture area on a blurred backdrop, with a gentle push-in/out and drift.
   const im = IMG[sh.img]; if (!im) return;
   const iw = im.width, ih = im.height, VH = H - 2 * BAR;
   const e = easeIO(u) * .35 + u * .65;
-  const z = lerp(sh.k0.z, sh.k1.z, e), fx = lerp(sh.k0.fx, sh.k1.fx, e), fy = lerp(sh.k0.fy, sh.k1.fy, e);
+  const z = lerp(sh.k0.z, sh.k1.z, e), drift = (lerp(sh.k0.fx, sh.k1.fx, e) - (sh.k0.fx + sh.k1.fx) / 2) * 800;
   g.imageSmoothingQuality = 'high';
-  if (iw / ih >= 1.74) {                       // wide: fill the picture area, lose at most a sliver
-    const s = Math.max(W / iw, VH / ih) * (1 + (z - 1) * .6);
-    const dw = iw * s, dh = ih * s;
-    let dx = W / 2 - fx * dw, dy = BAR + VH / 2 - fy * dh;
-    dx = Math.min(0, Math.max(W - dw, dx)); dy = Math.min(BAR, Math.max(BAR + VH - dh, dy));
-    g.drawImage(im, dx, dy, dw, dh);
-    return;
-  }
-  const bg = BLUR.get(im);                     // narrow: the whole photograph, nothing cut
+  const bg = BLUR.get(im);
   if (bg) { const bs = Math.max(W / bg.width, H / bg.height) * 1.08; g.drawImage(bg, W / 2 - bg.width * bs / 2, H / 2 - bg.height * bs / 2, bg.width * bs, bg.height * bs); }
-  const s = Math.min(VH / ih, W / iw) * (1 + (z - 1) * .3);
-  const dw = iw * s, dh = ih * s;
-  const dx = W / 2 - dw / 2 + (fx - .5) * 40, dy = BAR + VH / 2 - dh / 2;
+  const s = Math.min(VH / ih, W / iw) * Math.min(1, .92 + (z - 1) * .55);
+  const dw = iw * s, dh = ih * s, slack = Math.max(0, (W - dw) / 2);
+  const dx = W / 2 - dw / 2 + Math.max(-slack, Math.min(slack, drift)), dy = BAR + VH / 2 - dh / 2;
   g.save(); g.shadowColor = 'rgba(0,0,0,.55)'; g.shadowBlur = 40; g.drawImage(im, dx, dy, dw, dh); g.restore();
 }
 
@@ -392,7 +385,7 @@ function renderFrame(t) {
 const GRADE = 'contrast(1.06) saturate(.9) sepia(.08) brightness(.98)';
 function graded(im) {
   const c = mk(im.width, im.height), g = c.getContext('2d'); g.filter = GRADE; g.drawImage(im, 0, 0);
-  if (im.width / im.height < 1.74) {          // the blurred backdrop for a photograph shown whole
+  {          // the blurred backdrop behind every photograph (shown whole)
     const b = mk(320, 320 * im.height / im.width), bg = b.getContext('2d');
     bg.filter = 'blur(10px) brightness(.42) saturate(.85)'; bg.drawImage(c, -16, -16, b.width + 32, b.height + 32); BLUR.set(c, b);
   }

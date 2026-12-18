@@ -7,7 +7,11 @@ PH = {p['key']: p for p in P['photos']}
 
 order = [h['key'] for h in P['hook']]
 for k in sorted(P['lines'], key=int):
-    order += P['lines'][k]
+    if int(k) in P.get('skip_lines', []):
+        continue
+    v = P['lines'][k]
+    for it in (v['zh'] + v['ms'] if isinstance(v, dict) else v):
+        order.append(it if isinstance(it, str) else it['key'])
 seen, used = set(), []
 for k in order:
     if k not in seen:
@@ -79,12 +83,13 @@ Semua gambar dalam video ini ialah foto sebenar: {len(own)} daripada UWIN TRAVEL
 {own_rows}
 
 几点说明：
-- 十八丁“海豚”那一句，画面是十八丁河口的黄昏和瓜拉古楼出海，不是海豚照片（找不到可用的真实海豚照片）。
+- 十八丁“海豚”那一句，画面是印太驼海豚（俗称粉红海豚）的照片，不是在十八丁拍的。
+- “Remis 小贝壳”那一句，画面是同类的海边小贝壳（Donax），不是在班台拍的。
 - 实兆远“大伯公庙”那一句，画面是曼绒县巴丝班让的平仙寺大伯公庙（Ping Sien Si, Pasir Panjang）。
 - 班台“渔民的一天”那一句，画面是同在霹雳海岸的瓜拉古楼（Kuala Kurau）。
-- 打巴“瀑布”那一句，画面是打巴火车站和山里的溪流。
-- 玲珑谷那一句，画面是玲珑谷和玲珑小镇；没有找到可用的考古馆照片。
-- 曼绒发电站那一句，画面是红土坎港湾，不是发电站本身。
+- 打巴“瀑布”那一句，画面是打巴一带的 Lata Kinjang 瀑布。
+- 盐焗鸡的照片不是在霹雳拍的，只用来表示这道菜。
+- 找不到可用照片的内容，已经从旁白里删掉：玲珑谷“霹雳人”半句、曼绒发电站整句。
 - 燕窝工厂工作服上的商标已经模糊处理。
 
 地图：州界来自 Natural Earth（公有领域），霹雳河的走向按沿河城镇手绘，示意用。

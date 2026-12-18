@@ -117,6 +117,29 @@ for i, k in enumerate(DP):
     flag = '  <-- check' if r < .65 or r > 1.5 else ''
     print(f'{k:2d} {a:7.2f} {b:7.2f} {b - a:5.2f}s x{r:4.2f} {LINES[k][LANG][:34]}{flag}')
 
+# A line with 'trim' keeps only its opening words: its audio is cut in the pause after them.
+for k in DP:
+    tr = LINES[k].get('trim')
+    if not tr:
+        continue
+    a, b = seg[k]; kept = tr[LANG]
+    want = a + (b - a) * (weight(kept) - .6) / (weight(LINES[k][LANG]) - .6)
+    y = x[int(a * SR):int(b * SR)]
+    f = np.sqrt(np.convolve(y ** 2, np.ones(hop) / hop, 'same')[::hop] + 1e-12)
+    quiet = 20 * np.log10(f / np.percentile(f, 95)) < SIL_DB
+    runs, i = [], 0
+    while i < len(quiet):
+        j = i
+        while j < len(quiet) and quiet[j] == quiet[i]:
+            j += 1
+        if quiet[i] and (j - i) * hop / SR >= .12:
+            runs.append((a + i * hop / SR, a + j * hop / SR))
+        i = j
+    r0, r1 = min(runs, key=lambda r: abs((r[0] + r[1]) / 2 - want))
+    seg[k] = (a, r0 + .08)
+    LINES[k] = dict(LINES[k], **{LANG: kept})
+    print(f'{k:2d} trimmed at {r0:.2f} (expected {want:.2f}): {kept}')
+
 
 def speech_rms(sig, a, b):
     y = sig[int(a * SR):int(b * SR)]
@@ -185,18 +208,32 @@ for i, k in enumerate(keep):
     a = vs[k]
     b = vs[keep[i + 1]] if i + 1 < len(keep) else END_CARD_OUT + .5
     keys = SHOTS_FOR.get(k, [])
+    if isinstance(keys, dict): keys = keys[LANG]  # per-language shot order
     assert keys, f'line {k} has no shots'
     m = len(keys)
-    for j, key in enumerate(keys):
+    # A shot given as {key, zh, ms} starts when its phrase is spoken (estimated from the text's weight).
+    txt = LINES[k][LANG]; low = txt.lower(); bounds = [a]
+    for j in range(1, m):
+        it = keys[j]
+        if isinstance(it, dict):
+            pos = low.find(it[LANG].lower()); assert pos >= 0, (k, it[LANG])
+            fr = (weight(txt[:pos]) - .6) / (weight(txt) - .6)
+            bounds.append(Ls[k] + (Le[k] - Ls[k]) * fr - .1)
+        else:
+            bounds.append(a + (b - a) * j / m)
+    bounds.append(b)
+    for j, it in enumerate(keys):
+        key = it if isinstance(it, str) else it['key']
         p = LIB[key]
-        s0, s1 = a + (b - a) * j / m, a + (b - a) * (j + 1) / m
+        s0, s1 = bounds[j], bounds[j + 1]
+        assert s1 - s0 > .35, (k, key, s1 - s0)
         mv = p.get('move') or ['in', 'out', 'left', 'right'][len(shots) % 4]
         fx, fy = p.get('fx', .5), p.get('fy', .5)
         z0, z1 = p.get('z', [1.04, 1.13] if mv == 'in' else [1.13, 1.04] if mv == 'out' else [1.12, 1.12])
         dx = {'left': .05, 'right': -.05}.get(mv, 0)
         shots.append(dict(img='photos_long/' + key + '.jpg', s=round(s0, 3), e=round(s1, 3),
                           k0=dict(z=z0, fx=fx + dx / 2, fy=fy), k1=dict(z=z1, fx=fx - dx / 2, fy=fy),
-                          by=p['by'], lic=p['lic'], note=p['note_' + LANG]))
+                          by=p['by'], lic=p['lic'], note=p['note_' + LANG], **({'xf': .35} if isinstance(it, dict) else {})))
 
 places = []
 chs = []

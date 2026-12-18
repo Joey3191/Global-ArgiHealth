@@ -734,8 +734,8 @@
    "by": "AyyanD",
    "lic": "CC BY-SA 4.0",
    "title": "Pomelos for sale, Tapah.jpg",
-   "note_zh": "打巴 · 柚子摊",
-   "note_ms": "Tapah · gerai limau bali",
+   "note_zh": "霹雳 · 柚子摊",
+   "note_ms": "Perak · gerai limau bali",
    "src": "https://upload.wikimedia.org/wikipedia/commons/9/96/Pomelos_for_sale%2C_Tapah.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   {
@@ -976,7 +976,12 @@
    "kellie_in"
   ],
   "6": [
-   "ipoh_townhall"
+   "xdredge",
+   {
+    "key": "ipoh_townhall",
+    "zh": "可那道光",
+    "ms": "Tapi cahaya"
+   }
   ],
   "7": [
    "xwhite_coffee_shop"
@@ -1066,18 +1071,49 @@
    "fish_steamed"
   ],
   "30": [
-   "crab_steamed",
-   "crab_own1",
-   "crab_own2"
+   "crab_own2",
+   {
+    "key": "crab_steamed",
+    "zh": "清蒸",
+    "ms": "dikukus"
+   },
+   {
+    "key": "crab_own1",
+    "zh": "辣炒",
+    "ms": "digoreng pedas"
+   },
+   {
+    "key": "crab_beehoon",
+    "zh": "螃蟹米粉",
+    "ms": "bihun ketam"
+   }
   ],
   "31": [
    "temple_sunset",
    "temple_night"
   ],
   "32": [
-   "remis_school",
-   "temple_festival",
-   "remis_hawker"
+   "remis_road2",
+   {
+    "key": "remis_street",
+    "zh": "一条大路",
+    "ms": "sebatang jalan"
+   },
+   {
+    "key": "remis_school",
+    "zh": "一间铁民华小",
+    "ms": "SJKC"
+   },
+   {
+    "key": "remis_hawker",
+    "zh": "一个小贩中心",
+    "ms": "sebuah pusat penjaja"
+   },
+   {
+    "key": "temple_festival",
+    "zh": "走到哪里",
+    "ms": "ke mana pun"
+   }
   ],
   "33": [
    "segari_beach",
@@ -1155,11 +1191,44 @@
   "52": [
    "remis_hawker"
   ],
-  "53": [
-   "xparade",
-   "bananaleaf",
-   "sjkc_chungcheng"
-  ],
+  "53": {
+   "zh": [
+    "sjkc_chungcheng",
+    {
+     "key": "xubudiah",
+     "zh": "马来语",
+     "ms": "x"
+    },
+    {
+     "key": "bananaleaf",
+     "zh": "淡米尔语",
+     "ms": "x"
+    },
+    {
+     "key": "xparade",
+     "zh": "问的都是",
+     "ms": "x"
+    }
+   ],
+   "ms": [
+    "xubudiah",
+    {
+     "key": "sjkc_chungcheng",
+     "zh": "x",
+     "ms": "Cina"
+    },
+    {
+     "key": "bananaleaf",
+     "zh": "x",
+     "ms": "Tamil"
+    },
+    {
+     "key": "xparade",
+     "zh": "x",
+     "ms": "ia tetap"
+    }
+   ]
+  },
   "54": [
    "xnight_market",
    "kurau_seafood"
@@ -1168,8 +1237,17 @@
    "kurau_stall"
   ],
   "56": [
-   "pangkor_aerial",
-   "telukbatik"
+   "xlimestone",
+   {
+    "key": "pangkor_aerial",
+    "zh": "海是蓝色",
+    "ms": "lautnya biru"
+   },
+   {
+    "key": "xhawker_1976",
+    "zh": "人情是暖的",
+    "ms": "orangnya mesra"
+   }
   ],
   "57": [
    "xipoh_dawn"
@@ -1240,7 +1318,9 @@
    "ms": "Kampar"
   }
  ],
- "skip_lines": [],
+ "skip_lines": [
+  40
+ ],
  "extra_after": {
   "2": 0.6,
   "56": 0.3
