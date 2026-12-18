@@ -951,6 +951,69 @@
    "title": "(supplied by UWIN TRAVEL)",
    "note_zh": "瓦煲螃蟹",
    "note_ms": "ketam periuk tanah"
+  },
+  {
+   "key": "salt_chicken",
+   "by": "Franchin at English Wikipedia",
+   "lic": "CC BY 2.5",
+   "title": "Saltchicken.jpg",
+   "note_zh": "盐焗鸡",
+   "note_ms": "ayam garam",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/4/43/Saltchicken.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+   "key": "ipoh_chicken",
+   "by": "brown_colour",
+   "lic": "CC BY 2.0",
+   "title": "Ipoh Chicken.jpg",
+   "note_zh": "怡保 · 芽菜鸡",
+   "note_ms": "Ipoh · ayam tauge",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/4/48/Ipoh_Chicken.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+   "key": "claypot_ipoh",
+   "by": "Shoestring (Wikivoyage)",
+   "lic": "CC BY-SA 4.0",
+   "title": "Clay Pot Chicken Rice, Ipoh, Malaysia.JPG",
+   "note_zh": "瓦煲鸡饭",
+   "note_ms": "nasi ayam claypot",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/5/58/Clay_Pot_Chicken_Rice%2C_Ipoh%2C_Malaysia.JPG"
+  },
+  {
+   "key": "tapah_waterfall",
+   "by": "Kaveri08",
+   "lic": "CC BY-SA 4.0",
+   "title": "Lata kinjang waterfall 2025.jpg",
+   "note_zh": "打巴一带 · Lata Kinjang 瀑布",
+   "note_ms": "Lata Kinjang, berhampiran Tapah",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Lata_kinjang_waterfall_2025.jpg"
+  },
+  {
+   "key": "dolphin",
+   "by": "Chem7",
+   "lic": "CC BY 2.0",
+   "title": "Sousa chinensis head.jpg",
+   "note_zh": "海豚",
+   "note_ms": "ikan lumba-lumba",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Sousa_chinensis_head.jpg"
+  },
+  {
+   "key": "remis_shell",
+   "by": "Andrey Butko",
+   "lic": "CC BY-SA 3.0",
+   "title": "Donax trunculus shell.jpg",
+   "note_zh": "海边的小贝壳",
+   "note_ms": "kerang kecil di pantai",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Donax_trunculus_shell.jpg"
+  },
+  {
+   "key": "mangrove",
+   "by": "pingnews.com",
+   "lic": "Public domain",
+   "title": "Matang Mangrove Forest, Malaysia (477879399).jpg",
+   "note_zh": "十八丁 · 马登红树林",
+   "note_ms": "Kuala Sepetang · Hutan Paya Laut Matang",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Matang_Mangrove_Forest%2C_Malaysia_%28477879399%29.jpg"
   }
  ],
  "lines": {
@@ -984,7 +1047,12 @@
    }
   ],
   "7": [
-   "xwhite_coffee_shop"
+   "xwhite_coffee_shop",
+   {
+    "key": "ipoh_chicken",
+    "zh": "一盘芽菜鸡",
+    "ms": "sepinggan ayam tauge"
+   }
   ],
   "8": [
    "ipoh_coffee"
@@ -1009,7 +1077,16 @@
   ],
   "14": [
    "tapah_station",
-   "stream_own"
+   {
+    "key": "stream_own",
+    "zh": "山里的瀑布",
+    "ms": "air terjun"
+   },
+   {
+    "key": "tapah_brook",
+    "zh": "清凉",
+    "ms": "sejuk"
+   }
   ],
   "15": [
    "kk_bridge",
@@ -1048,7 +1125,11 @@
   ],
   "24": [
    "sepetang_village",
-   "sepetang_boats"
+   {
+    "key": "sepetang_boats",
+    "zh": "红树林",
+    "ms": "hutan bakau"
+   }
   ],
   "25": [
    "charcoal_kiln",
@@ -1171,7 +1252,16 @@
   ],
   "47": [
    "coffee_cup",
-   "pomelo"
+   {
+    "key": "salt_chicken",
+    "zh": "盐焗鸡",
+    "ms": "ayam garam"
+   },
+   {
+    "key": "pomelo",
+    "zh": "淡汶柚子",
+    "ms": "limau bali"
+   }
   ],
   "48": [
    "durian_mk_own",

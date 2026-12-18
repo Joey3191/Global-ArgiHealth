@@ -70,8 +70,7 @@ LINES = [
     dict(ch='kk', zh='河边的老师傅，还在烧黑色的葫芦陶壶——Labu Sayong。',
          ms='Di tepi sungai, tukang tembikar masih membakar labu sayong yang hitam berkilat.'),
     dict(ch='lenggong', zh='再往北是玲珑谷，联合国世界文化遗产。这里出土了一万多年前的“霹雳人”。',
-         ms='Lebih ke utara, Lembah Lenggong — tapak warisan dunia UNESCO. Di sinilah ditemui Orang Perak, berusia lebih sepuluh ribu tahun.',
-         trim=dict(zh='再往北是玲珑谷，联合国世界文化遗产。', ms='Lebih ke utara, Lembah Lenggong — tapak warisan dunia UNESCO.')),  # no photograph of Perak Man
+         ms='Lebih ke utara, Lembah Lenggong — tapak warisan dunia UNESCO. Di sinilah ditemui Orang Perak, berusia lebih sepuluh ribu tahun.'),
     dict(ch='belum', zh='皇家贝伦雨林，据说比亚马逊还要古老。',
          ms='Hutan Diraja Belum pula dikatakan lebih tua daripada Amazon.'),
     # ---- Taiping
