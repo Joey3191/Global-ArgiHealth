@@ -48,14 +48,14 @@ function buildPost() {
 const BLUR = new Map();
 function drawShot(g, sh, u) {
   // Whole photo, never cropped: fit inside the picture area on a blurred backdrop, with a gentle push-in/out and drift.
-  const im = IMG[sh.img]; if (!im) return;
+  const im = sh.vid ? VCACHE.get(sh.cur) : IMG[sh.img]; if (!im) return;
   const iw = im.width, ih = im.height, VH = H - 2 * BAR;
   const e = easeIO(u) * .35 + u * .65;
   const z = lerp(sh.k0.z, sh.k1.z, e), drift = (lerp(sh.k0.fx, sh.k1.fx, e) - (sh.k0.fx + sh.k1.fx) / 2) * 800;
   g.imageSmoothingQuality = 'high';
   const bg = BLUR.get(im);
   if (bg) { const bs = Math.max(W / bg.width, H / bg.height) * 1.08; g.drawImage(bg, W / 2 - bg.width * bs / 2, H / 2 - bg.height * bs / 2, bg.width * bs, bg.height * bs); }
-  const s = Math.min(VH / ih, W / iw) * Math.min(1, .92 + (z - 1) * .55);
+  const s = Math.min(Math.min(VH / ih, W / iw) * Math.min(1, .92 + (z - 1) * .55), sh.maxup || 1e9); // small pictures are not blown up past maxup
   const dw = iw * s, dh = ih * s, slack = Math.max(0, (W - dw) / 2);
   const dx = W / 2 - dw / 2 + Math.max(-slack, Math.min(slack, drift)), dy = BAR + VH / 2 - dh / 2;
   g.save(); g.shadowColor = 'rgba(0,0,0,.55)'; g.shadowBlur = 40; g.drawImage(im, dx, dy, dw, dh); g.restore();
@@ -349,7 +349,23 @@ function brandEnd(g, t, a) {
 }
 
 // ---------------------------------------------------------------- compositor
-function renderFrame(t) {
+// moving footage: each video shot shows the frame for this moment, loaded (and graded) on demand
+const VCACHE = new Map();
+async function prepVideo(t) {
+  const need = new Set();
+  for (const sh of SHOTS) {
+    if (!sh.vid) continue;
+    const xf = sh.xf ?? XF;
+    if (t < sh.s - xf / 2 || t >= sh.e + xf / 2) continue;
+    const fi = Math.max(1, Math.min(sh.nf, 1 + Math.floor((t - (sh.s - xf / 2)) * FPS * sh.rate + 1e-6)));
+    const src = sh.vid + 'f' + String(fi).padStart(4, '0') + '.jpg'; sh.cur = src; need.add(src);
+    if (!VCACHE.has(src)) { const im = await loadImg(src); await im.decode().catch(() => {}); VCACHE.set(src, graded(im)); }
+  }
+  for (const [k, c] of [...VCACHE]) if (!need.has(k)) { BLUR.delete(c); VCACHE.delete(k); }
+}
+
+async function renderFrame(t) {
+  await prepVideo(t);
   M.setTransform(1, 0, 0, 1, 0, 0); M.globalAlpha = 1; M.globalCompositeOperation = 'source-over'; M.filter = 'none';
   M.fillStyle = '#000'; M.fillRect(0, 0, W, H);
   for (const sh of SHOTS) {

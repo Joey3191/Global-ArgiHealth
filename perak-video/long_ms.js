@@ -1396,22 +1396,25 @@ const SHOTS = [
 "note": "Kuala Sepetang · papan stesen lama Port Weld"
 },
 {
-"img": "photos_long/sepetang_village.jpg",
+"img": "vframes/v_kelong/f0001.jpg",
 "s": 140.44,
 "e": 143.359,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
-"by": "hams Nocete",
-"lic": "CC BY-SA 2.0",
-"note": "Kuala Sepetang · kampung nelayan"
+"by": "UWIN TRAVEL",
+"lic": "own video",
+"note": "Perak · sangkar ikan di muara",
+"vid": "vframes/v_kelong/",
+"nf": 180,
+"rate": 1.0
 },
 {
 "img": "photos_long/sepetang_boats.jpg",
@@ -1469,26 +1472,29 @@ const SHOTS = [
 "note": "Kuala Sepetang · kilang arang"
 },
 {
-"img": "photos_long/sepetang_sunset.jpg",
+"img": "vframes/v_boatride/f0001.jpg",
 "s": 152.07,
-"e": 154.36,
+"e": 154.21,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
-"by": "WIL",
-"lic": "CC BY 2.0",
-"note": "Kuala Sepetang · senja di muara"
+"by": "UWIN TRAVEL",
+"lic": "own video",
+"note": "Perak · menaiki bot",
+"vid": "vframes/v_boatride/",
+"nf": 150,
+"rate": 1.0
 },
 {
-"img": "photos_long/kurau_boattrip.jpg",
-"s": 154.36,
+"img": "photos_long/dolphin.jpg",
+"s": 154.21,
 "e": 156.65,
 "k0": {
 "z": 1.12,
@@ -1500,14 +1506,16 @@ const SHOTS = [
 "fx": 0.525,
 "fy": 0.5
 },
-"by": "UWIN TRAVEL",
-"lic": "own photo",
-"note": "Kuala Kurau · ke laut"
+"by": "Chem7",
+"lic": "CC BY 2.0",
+"note": "ikan lumba-lumba",
+"xf": 0.35,
+"maxup": 1.5
 },
 {
 "img": "photos_long/remis_road.jpg",
 "s": 156.65,
-"e": 159.635,
+"e": 160.428,
 "k0": {
 "z": 1.04,
 "fx": 0.5,
@@ -1523,22 +1531,26 @@ const SHOTS = [
 "note": "Pantai Remis"
 },
 {
-"img": "photos_long/remis_oldtown.jpg",
-"s": 159.635,
+"img": "vframes/v_boats/f0001.jpg",
+"s": 160.428,
 "e": 162.62,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
-"by": "Wiki Farazi",
-"lic": "CC0",
-"note": "Pantai Remis · pekan lama"
+"by": "UWIN TRAVEL",
+"lic": "own video",
+"note": "Perak · jeti nelayan",
+"xf": 0.35,
+"vid": "vframes/v_boats/",
+"nf": 150,
+"rate": 1.0
 },
 {
 "img": "photos_long/remis_road2.jpg",
@@ -1561,7 +1573,7 @@ const SHOTS = [
 {
 "img": "photos_long/kurau_dawn.jpg",
 "s": 169.31,
-"e": 171.067,
+"e": 172.094,
 "k0": {
 "z": 1.12,
 "fx": 0.475,
@@ -1577,53 +1589,39 @@ const SHOTS = [
 "note": "Kuala Kurau · waktu subuh"
 },
 {
-"img": "photos_long/kurau_boat.jpg",
-"s": 171.067,
-"e": 172.823,
-"k0": {
-"z": 1.04,
-"fx": 0.5,
-"fy": 0.5
-},
-"k1": {
-"z": 1.13,
-"fx": 0.5,
-"fy": 0.5
-},
-"by": "Namanegara",
-"lic": "CC BY-SA 3.0",
-"note": "Kuala Kurau · bot nelayan"
-},
-{
-"img": "photos_long/fish_steamed.jpg",
-"s": 172.823,
+"img": "vframes/v_fish/f0001.jpg",
+"s": 172.094,
 "e": 174.58,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
-"lic": "own photo",
-"note": "ikan kukus"
+"lic": "own video",
+"note": "Perak · ikan baru naik ke darat",
+"xf": 0.35,
+"vid": "vframes/v_fish/",
+"nf": 120,
+"rate": 1.0
 },
 {
 "img": "photos_long/crab_own2.jpg",
 "s": 174.58,
 "e": 177.888,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.13,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.04,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
@@ -1636,12 +1634,12 @@ const SHOTS = [
 "e": 178.657,
 "k0": {
 "z": 1.12,
-"fx": 0.475,
+"fx": 0.525,
 "fy": 0.5
 },
 "k1": {
 "z": 1.12,
-"fx": 0.525,
+"fx": 0.475,
 "fy": 0.5
 },
 "by": "Lilblackdog29",
@@ -1654,13 +1652,13 @@ const SHOTS = [
 "s": 178.657,
 "e": 180.213,
 "k0": {
-"z": 1.04,
-"fx": 0.5,
+"z": 1.12,
+"fx": 0.475,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
-"fx": 0.5,
+"z": 1.12,
+"fx": 0.525,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
@@ -1673,12 +1671,12 @@ const SHOTS = [
 "s": 180.213,
 "e": 183.06,
 "k0": {
-"z": 1.13,
+"z": 1.04,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.13,
 "fx": 0.5,
 "fy": 0.5
 },
@@ -1692,13 +1690,13 @@ const SHOTS = [
 "s": 183.06,
 "e": 185.95,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.13,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.04,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
@@ -1711,12 +1709,12 @@ const SHOTS = [
 "e": 188.84,
 "k0": {
 "z": 1.12,
-"fx": 0.475,
+"fx": 0.525,
 "fy": 0.5
 },
 "k1": {
 "z": 1.12,
-"fx": 0.525,
+"fx": 0.475,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
@@ -1728,13 +1726,13 @@ const SHOTS = [
 "s": 188.84,
 "e": 190.555,
 "k0": {
-"z": 1.04,
-"fx": 0.5,
+"z": 1.12,
+"fx": 0.475,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
-"fx": 0.5,
+"z": 1.12,
+"fx": 0.525,
 "fy": 0.5
 },
 "by": "Wiki Farazi",
@@ -1746,12 +1744,12 @@ const SHOTS = [
 "s": 190.555,
 "e": 192.205,
 "k0": {
-"z": 1.13,
+"z": 1.04,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.13,
 "fx": 0.5,
 "fy": 0.5
 },
@@ -1765,13 +1763,13 @@ const SHOTS = [
 "s": 192.205,
 "e": 192.929,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.13,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.04,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Wiki Farazi",
@@ -1785,12 +1783,12 @@ const SHOTS = [
 "e": 194.528,
 "k0": {
 "z": 1.12,
-"fx": 0.475,
+"fx": 0.525,
 "fy": 0.5
 },
 "k1": {
 "z": 1.12,
-"fx": 0.525,
+"fx": 0.475,
 "fy": 0.5
 },
 "by": "*angys*",
@@ -1803,13 +1801,13 @@ const SHOTS = [
 "s": 194.528,
 "e": 198.14,
 "k0": {
-"z": 1.04,
-"fx": 0.5,
+"z": 1.12,
+"fx": 0.475,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
-"fx": 0.5,
+"z": 1.12,
+"fx": 0.525,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
@@ -1822,12 +1820,12 @@ const SHOTS = [
 "s": 198.14,
 "e": 201.19,
 "k0": {
-"z": 1.13,
+"z": 1.04,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.13,
 "fx": 0.5,
 "fy": 0.5
 },
@@ -1840,13 +1838,13 @@ const SHOTS = [
 "s": 201.19,
 "e": 204.24,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.13,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.04,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
@@ -1859,12 +1857,12 @@ const SHOTS = [
 "e": 206.503,
 "k0": {
 "z": 1.12,
-"fx": 0.475,
+"fx": 0.525,
 "fy": 0.5
 },
 "k1": {
 "z": 1.12,
-"fx": 0.525,
+"fx": 0.475,
 "fy": 0.5
 },
 "by": "Wiki Farazi",
@@ -1876,13 +1874,13 @@ const SHOTS = [
 "s": 206.503,
 "e": 208.767,
 "k0": {
-"z": 1.04,
-"fx": 0.5,
+"z": 1.12,
+"fx": 0.475,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
-"fx": 0.5,
+"z": 1.12,
+"fx": 0.525,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
@@ -1894,12 +1892,12 @@ const SHOTS = [
 "s": 208.767,
 "e": 211.03,
 "k0": {
-"z": 1.13,
+"z": 1.04,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.13,
 "fx": 0.5,
 "fy": 0.5
 },
@@ -1912,13 +1910,13 @@ const SHOTS = [
 "s": 211.03,
 "e": 223.18,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.13,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.04,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Wiki Farazi",
@@ -1931,12 +1929,12 @@ const SHOTS = [
 "e": 230.07,
 "k0": {
 "z": 1.12,
-"fx": 0.475,
+"fx": 0.525,
 "fy": 0.5
 },
 "k1": {
 "z": 1.12,
-"fx": 0.525,
+"fx": 0.475,
 "fy": 0.5
 },
 "by": "Ongseokkim01",
@@ -1948,13 +1946,13 @@ const SHOTS = [
 "s": 230.07,
 "e": 234.64,
 "k0": {
-"z": 1.04,
-"fx": 0.5,
+"z": 1.12,
+"fx": 0.475,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
-"fx": 0.5,
+"z": 1.12,
+"fx": 0.525,
 "fy": 0.5
 },
 "by": "Wiki Farazi",
@@ -1966,12 +1964,12 @@ const SHOTS = [
 "s": 234.64,
 "e": 239.21,
 "k0": {
-"z": 1.13,
+"z": 1.04,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.13,
 "fx": 0.5,
 "fy": 0.5
 },
@@ -1984,13 +1982,13 @@ const SHOTS = [
 "s": 239.21,
 "e": 241.29,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.13,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.04,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Photo Dharma",
@@ -2003,12 +2001,12 @@ const SHOTS = [
 "e": 243.37,
 "k0": {
 "z": 1.12,
-"fx": 0.475,
+"fx": 0.525,
 "fy": 0.5
 },
 "k1": {
 "z": 1.12,
-"fx": 0.525,
+"fx": 0.475,
 "fy": 0.5
 },
 "by": "Photo Dharma",
@@ -2020,13 +2018,13 @@ const SHOTS = [
 "s": 243.37,
 "e": 245.803,
 "k0": {
-"z": 1.04,
-"fx": 0.5,
+"z": 1.12,
+"fx": 0.475,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
-"fx": 0.5,
+"z": 1.12,
+"fx": 0.525,
 "fy": 0.5
 },
 "by": "Hiroki.loh.st",
@@ -2038,12 +2036,12 @@ const SHOTS = [
 "s": 245.803,
 "e": 248.237,
 "k0": {
-"z": 1.13,
+"z": 1.04,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.13,
 "fx": 0.5,
 "fy": 0.5
 },
@@ -2056,13 +2054,13 @@ const SHOTS = [
 "s": 248.237,
 "e": 250.67,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.13,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.04,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Hiroki.loh.st",
@@ -2075,12 +2073,12 @@ const SHOTS = [
 "e": 252.157,
 "k0": {
 "z": 1.12,
-"fx": 0.475,
+"fx": 0.525,
 "fy": 0.5
 },
 "k1": {
 "z": 1.12,
-"fx": 0.525,
+"fx": 0.475,
 "fy": 0.5
 },
 "by": "Ahmad Saiful Bahri",
@@ -2092,13 +2090,13 @@ const SHOTS = [
 "s": 252.157,
 "e": 253.643,
 "k0": {
-"z": 1.04,
-"fx": 0.5,
+"z": 1.12,
+"fx": 0.475,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
-"fx": 0.5,
+"z": 1.12,
+"fx": 0.525,
 "fy": 0.5
 },
 "by": "---=XEON=---",
@@ -2110,12 +2108,12 @@ const SHOTS = [
 "s": 253.643,
 "e": 255.13,
 "k0": {
-"z": 1.13,
+"z": 1.04,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.13,
 "fx": 0.5,
 "fy": 0.5
 },
@@ -2128,13 +2126,13 @@ const SHOTS = [
 "s": 255.13,
 "e": 263.76,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.13,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.04,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Cmglee",
@@ -2147,12 +2145,12 @@ const SHOTS = [
 "e": 266.625,
 "k0": {
 "z": 1.12,
-"fx": 0.475,
+"fx": 0.525,
 "fy": 0.5
 },
 "k1": {
 "z": 1.12,
-"fx": 0.525,
+"fx": 0.475,
 "fy": 0.5
 },
 "by": "Arne Müseler",
@@ -2164,13 +2162,13 @@ const SHOTS = [
 "s": 266.625,
 "e": 269.49,
 "k0": {
-"z": 1.04,
-"fx": 0.5,
+"z": 1.12,
+"fx": 0.475,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
-"fx": 0.5,
+"z": 1.12,
+"fx": 0.525,
 "fy": 0.5
 },
 "by": "Arne Müseler",
@@ -2182,12 +2180,12 @@ const SHOTS = [
 "s": 269.49,
 "e": 271.67,
 "k0": {
-"z": 1.13,
+"z": 1.04,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.13,
 "fx": 0.5,
 "fy": 0.5
 },
@@ -2200,13 +2198,13 @@ const SHOTS = [
 "s": 271.67,
 "e": 273.85,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.13,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.04,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Arne Müseler",
@@ -2219,12 +2217,12 @@ const SHOTS = [
 "e": 276.71,
 "k0": {
 "z": 1.12,
-"fx": 0.475,
+"fx": 0.525,
 "fy": 0.5
 },
 "k1": {
 "z": 1.12,
-"fx": 0.525,
+"fx": 0.475,
 "fy": 0.5
 },
 "by": "Michael",
@@ -2236,13 +2234,13 @@ const SHOTS = [
 "s": 276.71,
 "e": 279.57,
 "k0": {
-"z": 1.04,
-"fx": 0.5,
+"z": 1.12,
+"fx": 0.475,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
-"fx": 0.5,
+"z": 1.12,
+"fx": 0.525,
 "fy": 0.5
 },
 "by": "ogwen",
@@ -2254,12 +2252,12 @@ const SHOTS = [
 "s": 279.57,
 "e": 286.4,
 "k0": {
-"z": 1.13,
+"z": 1.04,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.13,
 "fx": 0.5,
 "fy": 0.5
 },
@@ -2272,13 +2270,13 @@ const SHOTS = [
 "s": 286.4,
 "e": 290.123,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.13,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.04,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Sharon Hahn Darlin",
@@ -2291,12 +2289,12 @@ const SHOTS = [
 "e": 291.075,
 "k0": {
 "z": 1.12,
-"fx": 0.475,
+"fx": 0.525,
 "fy": 0.5
 },
 "k1": {
 "z": 1.12,
-"fx": 0.525,
+"fx": 0.475,
 "fy": 0.5
 },
 "by": "Franchin at English Wikipedia",
@@ -2309,6 +2307,25 @@ const SHOTS = [
 "s": 291.075,
 "e": 292.33,
 "k0": {
+"z": 1.12,
+"fx": 0.475,
+"fy": 0.5
+},
+"k1": {
+"z": 1.12,
+"fx": 0.525,
+"fy": 0.5
+},
+"by": "AyyanD",
+"lic": "CC BY-SA 4.0",
+"note": "Perak · gerai limau bali",
+"xf": 0.35
+},
+{
+"img": "photos_long/durian_pile.jpg",
+"s": 292.33,
+"e": 297.345,
+"k0": {
 "z": 1.04,
 "fx": 0.5,
 "fy": 0.5
@@ -2318,15 +2335,14 @@ const SHOTS = [
 "fx": 0.5,
 "fy": 0.5
 },
-"by": "AyyanD",
+"by": "kallerna",
 "lic": "CC BY-SA 4.0",
-"note": "Perak · gerai limau bali",
-"xf": 0.35
+"note": "Durian Musang King"
 },
 {
 "img": "photos_long/durian_mk_own.jpg",
-"s": 292.33,
-"e": 296.235,
+"s": 297.345,
+"e": 300.14,
 "k0": {
 "z": 1.13,
 "fx": 0.5,
@@ -2339,25 +2355,8 @@ const SHOTS = [
 },
 "by": "UWIN TRAVEL",
 "lic": "own photo",
-"note": "Durian Musang King"
-},
-{
-"img": "photos_long/durian_pile.jpg",
-"s": 296.235,
-"e": 300.14,
-"k0": {
-"z": 1.12,
-"fx": 0.525,
-"fy": 0.5
-},
-"k1": {
-"z": 1.12,
-"fx": 0.475,
-"fy": 0.5
-},
-"by": "kallerna",
-"lic": "CC BY-SA 4.0",
-"note": "Durian Musang King"
+"note": "Durian Musang King",
+"xf": 0.35
 },
 {
 "img": "photos_long/nest_raw.jpg",
@@ -2365,12 +2364,12 @@ const SHOTS = [
 "e": 303.87,
 "k0": {
 "z": 1.12,
-"fx": 0.475,
+"fx": 0.525,
 "fy": 0.5
 },
 "k1": {
 "z": 1.12,
-"fx": 0.525,
+"fx": 0.475,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
@@ -2382,13 +2381,13 @@ const SHOTS = [
 "s": 303.87,
 "e": 307.6,
 "k0": {
-"z": 1.04,
-"fx": 0.5,
+"z": 1.12,
+"fx": 0.475,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
-"fx": 0.5,
+"z": 1.12,
+"fx": 0.525,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
@@ -2400,12 +2399,12 @@ const SHOTS = [
 "s": 307.6,
 "e": 311.33,
 "k0": {
-"z": 1.13,
+"z": 1.04,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.13,
 "fx": 0.5,
 "fy": 0.5
 },
@@ -2418,13 +2417,13 @@ const SHOTS = [
 "s": 311.33,
 "e": 317.15,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.13,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.04,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Wilford Peloquin",
@@ -2437,12 +2436,12 @@ const SHOTS = [
 "e": 321.57,
 "k0": {
 "z": 1.12,
-"fx": 0.475,
+"fx": 0.525,
 "fy": 0.5
 },
 "k1": {
 "z": 1.12,
-"fx": 0.525,
+"fx": 0.475,
 "fy": 0.5
 },
 "by": "Arne Müseler",
@@ -2450,34 +2449,37 @@ const SHOTS = [
 "note": "Pulau Pangkor · kedai ikan kering"
 },
 {
-"img": "photos_long/remis_hawker.jpg",
+"img": "vframes/v_feast1/f0001.jpg",
 "s": 321.57,
 "e": 322.96,
 "k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
-"by": "*angys*",
-"lic": "CC BY-SA 4.0",
-"note": "Pantai Remis · tapak penjaja"
+"by": "UWIN TRAVEL",
+"lic": "own video",
+"note": "Perak · jamuan daun pisang",
+"vid": "vframes/v_feast1/",
+"nf": 96,
+"rate": 1.0
 },
 {
 "img": "photos_long/xubudiah.jpg",
 "s": 322.96,
 "e": 324.779,
 "k0": {
-"z": 1.13,
+"z": 1.04,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.13,
 "fx": 0.5,
 "fy": 0.5
 },
@@ -2490,13 +2492,13 @@ const SHOTS = [
 "s": 324.779,
 "e": 325.483,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.13,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.04,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Wiki Farazi",
@@ -2510,12 +2512,12 @@ const SHOTS = [
 "e": 326.123,
 "k0": {
 "z": 1.12,
-"fx": 0.475,
+"fx": 0.525,
 "fy": 0.5
 },
 "k1": {
 "z": 1.12,
-"fx": 0.525,
+"fx": 0.475,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
@@ -2528,13 +2530,13 @@ const SHOTS = [
 "s": 326.123,
 "e": 328.18,
 "k0": {
-"z": 1.04,
-"fx": 0.5,
+"z": 1.12,
+"fx": 0.475,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
-"fx": 0.5,
+"z": 1.12,
+"fx": 0.525,
 "fy": 0.5
 },
 "by": "hams Nocete",
@@ -2545,14 +2547,14 @@ const SHOTS = [
 {
 "img": "photos_long/xnight_market.jpg",
 "s": 328.18,
-"e": 330.49,
+"e": 330.547,
 "k0": {
-"z": 1.13,
+"z": 1.04,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.13,
 "fx": 0.5,
 "fy": 0.5
 },
@@ -2561,22 +2563,26 @@ const SHOTS = [
 "note": "Ipoh · pasar malam"
 },
 {
-"img": "photos_long/kurau_seafood.jpg",
-"s": 330.49,
+"img": "vframes/v_feast2/f0001.jpg",
+"s": 330.547,
 "e": 332.8,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
-"lic": "own photo",
-"note": "Kuala Kurau · makanan laut"
+"lic": "own video",
+"note": "Perak · jamuan daun pisang",
+"xf": 0.35,
+"vid": "vframes/v_feast2/",
+"nf": 120,
+"rate": 1.0
 },
 {
 "img": "photos_long/kurau_stall.jpg",
@@ -2584,12 +2590,12 @@ const SHOTS = [
 "e": 335.7,
 "k0": {
 "z": 1.12,
-"fx": 0.475,
+"fx": 0.525,
 "fy": 0.5
 },
 "k1": {
 "z": 1.12,
-"fx": 0.525,
+"fx": 0.475,
 "fy": 0.5
 },
 "by": "Nur Amin Jamaludin",
@@ -2601,13 +2607,13 @@ const SHOTS = [
 "s": 335.7,
 "e": 337.283,
 "k0": {
-"z": 1.04,
-"fx": 0.5,
+"z": 1.12,
+"fx": 0.475,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
-"fx": 0.5,
+"z": 1.12,
+"fx": 0.525,
 "fy": 0.5
 },
 "by": "Aczoom20",
@@ -2619,12 +2625,12 @@ const SHOTS = [
 "s": 337.283,
 "e": 338.39,
 "k0": {
-"z": 1.13,
+"z": 1.04,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.13,
 "fx": 0.5,
 "fy": 0.5
 },
@@ -2638,13 +2644,13 @@ const SHOTS = [
 "s": 338.39,
 "e": 340.14,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.13,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.04,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Wilford Peloquin",
@@ -2658,12 +2664,12 @@ const SHOTS = [
 "e": 344.44,
 "k0": {
 "z": 1.12,
-"fx": 0.475,
+"fx": 0.525,
 "fy": 0.5
 },
 "k1": {
 "z": 1.12,
-"fx": 0.525,
+"fx": 0.475,
 "fy": 0.5
 },
 "by": "Su Siock Ching",
@@ -2673,20 +2679,42 @@ const SHOTS = [
 {
 "img": "photos_long/xstation_night.jpg",
 "s": 344.44,
-"e": 360.96,
+"e": 345.949,
 "k0": {
-"z": 1.04,
-"fx": 0.5,
+"z": 1.12,
+"fx": 0.475,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
-"fx": 0.5,
+"z": 1.12,
+"fx": 0.525,
 "fy": 0.5
 },
 "by": "Leonardo0511",
 "lic": "CC BY-SA 4.0",
 "note": "Stesen Kereta Api Ipoh"
+},
+{
+"img": "vframes/v_fireworks/f0001.jpg",
+"s": 345.949,
+"e": 360.96,
+"k0": {
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"k1": {
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"by": "UWIN TRAVEL",
+"lic": "own video",
+"note": "Perak · bunga api di pantai",
+"xf": 0.35,
+"vid": "vframes/v_fireworks/",
+"nf": 300,
+"rate": 0.651
 }
 ];
 const CUES = {"title": [15.36, 19.32], "dm": {"q": 321.92, "rows": 323.31, "end": 327.98}, "end": 348.96, "brand": [7.7, 10.4], "map": {"s": 19.07, "e": 26.61, "words": [{"key": "north", "label": "Hutan hujan", "t": 19.639}, {"key": "west", "label": "Laut", "t": 21.276}, {"key": "centre", "label": "Bukit batu kapur", "t": 22.724}, {"key": "river", "label": "Sungai Perak", "t": 24.173}]}};

@@ -21,6 +21,9 @@ SKIP = set(json.load(open(os.path.join(HERE, 'long_picks.json')))['skip_lines'])
 PICKS = json.load(open(os.path.join(HERE, 'long_picks.json')))
 LIB = {p['key']: p for p in PICKS['photos']}
 SHOTS_FOR = {int(k): v for k, v in PICKS['lines'].items()}
+VIDX = json.load(open(os.path.join(HERE, 'vframes', 'index.json'))) if os.path.exists(os.path.join(HERE, 'vframes', 'index.json')) else {}
+XF = 1.1  # default crossfade, as in long.js
+AMB = []  # (key, start, length, gain): the clip's own sound under the film
 
 
 def read_wav(p):
@@ -231,9 +234,16 @@ for i, k in enumerate(keep):
         fx, fy = p.get('fx', .5), p.get('fy', .5)
         z0, z1 = p.get('z', [1.04, 1.13] if mv == 'in' else [1.13, 1.04] if mv == 'out' else [1.12, 1.12])
         dx = {'left': .05, 'right': -.05}.get(mv, 0)
-        shots.append(dict(img='photos_long/' + key + '.jpg', s=round(s0, 3), e=round(s1, 3),
-                          k0=dict(z=z0, fx=fx + dx / 2, fy=fy), k1=dict(z=z1, fx=fx - dx / 2, fy=fy),
-                          by=p['by'], lic=p['lic'], note=p['note_' + LANG], **({'xf': .35} if isinstance(it, dict) else {})))
+        sh = dict(img='photos_long/' + key + '.jpg', s=round(s0, 3), e=round(s1, 3),
+                  k0=dict(z=z0, fx=fx + dx / 2, fy=fy), k1=dict(z=z1, fx=fx - dx / 2, fy=fy),
+                  by=p['by'], lic=p['lic'], note=p['note_' + LANG], **({'xf': .35} if isinstance(it, dict) else {}))
+        if p.get('maxup'): sh['maxup'] = p['maxup']
+        if p.get('video'):  # moving footage: frames from vframes/<key>/, played at real speed (slowed only if the clip is short)
+            nf = VIDX[key]; span = s1 - s0 + sh.get('xf', XF)
+            sh.update(img=f'vframes/{key}/f0001.jpg', vid=f'vframes/{key}/', nf=nf, rate=round(min(1.0, nf / 30 / span), 4),
+                      k0=dict(z=1.03, fx=.5, fy=.5), k1=dict(z=1.03, fx=.5, fy=.5))
+            if p.get('amb'): AMB.append((key, s0 - sh.get('xf', XF) / 2, span, p['amb']))
+        shots.append(sh)
 
 places = []
 chs = []
@@ -292,4 +302,12 @@ for k in keep:
     f = int(.012 * SR); clip[:f] *= np.linspace(0, 1, f); clip[-f * 3:] *= np.linspace(1, 0, f * 3)
     i0 = int(Ls[k] * SR); out[i0:i0 + len(clip)] += clip[:N - i0]
 write_wav(os.path.join(HERE, 'audio', f'long_narr_{LANG}.wav'), out / (np.max(np.abs(out)) + 1e-9) * .89)
+amb = np.zeros(N)  # the footage's own sound (waves, engines, fireworks), mixed under narration and music at encode
+for key, t0, span, gain in AMB:
+    raw = subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-i', os.path.join(HERE, 'videos_long', key + '.mp4'), '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'],
+                         capture_output=True, check=True).stdout
+    x = np.frombuffer(raw, np.float32).astype(float)[:int(span * SR)]
+    f = min(len(x) // 3, int(.6 * SR)); x[:f] *= np.linspace(0, 1, f); x[-f:] *= np.linspace(1, 0, f)
+    i0 = max(0, int(t0 * SR)); x = x[:N - i0]; amb[i0:i0 + len(x)] += x * gain
+write_wav(os.path.join(HERE, 'audio', f'long_amb_{LANG}.wav'), amb)
 print(f'{LANG}: {len(keep)} lines, {len(shots)} shots, total {TOTAL:.1f}s ({int(TOTAL // 60)}:{TOTAL % 60:04.1f})')

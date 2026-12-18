@@ -110,7 +110,8 @@
    "lic": "CC BY 2.0",
    "title": "058 Pangkor, July 1976 (51746732765).jpg",
    "note_zh": "1976 · 邦咯岛的小贩摊",
-   "note_ms": "1976 · gerai penjaja, Pulau Pangkor"
+   "note_ms": "1976 · gerai penjaja, Pulau Pangkor",
+   "fy16": 0.42
   },
   {
    "key": "xnight_market",
@@ -250,7 +251,8 @@
    "title": "SJKC Chung Cheng, Sitiawan 20231220 144610.jpg",
    "note_zh": "实兆远 · 中正华小",
    "note_ms": "Sitiawan · SJKC Chung Cheng",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/a/af/SJKC_Chung_Cheng%2C_Sitiawan_20231220_144610.jpg"
+   "src": "https://upload.wikimedia.org/wikipedia/commons/a/af/SJKC_Chung_Cheng%2C_Sitiawan_20231220_144610.jpg",
+   "fy16": 0.58
   },
   {
    "key": "charcoal_smoke",
@@ -304,7 +306,8 @@
    "title": "Port Weld 3.jpg",
    "note_zh": "十八丁 · 旧 Port Weld 火车站牌",
    "note_ms": "Kuala Sepetang · papan stesen lama Port Weld",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Port_Weld_3.jpg"
+   "src": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Port_Weld_3.jpg",
+   "fy16": 0.58
   },
   {
    "key": "telok_tower",
@@ -313,7 +316,8 @@
    "title": "The Leaning Clock Tower of Teluk Intan.jpg",
    "note_zh": "安顺斜塔",
    "note_ms": "Menara Condong Teluk Intan",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/3/3b/The_Leaning_Clock_Tower_of_Teluk_Intan.jpg"
+   "src": "https://upload.wikimedia.org/wikipedia/commons/3/3b/The_Leaning_Clock_Tower_of_Teluk_Intan.jpg",
+   "fy16": 0.4
   },
   {
    "key": "telok_night",
@@ -430,7 +434,8 @@
    "title": "SJKC Tit Bin, Pantai Remis 20231222 144654.jpg",
    "note_zh": "班台 · 铁民华小",
    "note_ms": "Pantai Remis · SJKC Tit Bin",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/1/15/SJKC_Tit_Bin%2C_Pantai_Remis_20231222_144654.jpg"
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/15/SJKC_Tit_Bin%2C_Pantai_Remis_20231222_144654.jpg",
+   "fy16": 0.62
   },
   {
    "key": "kampar_1910",
@@ -511,7 +516,8 @@
    "title": "Ping Sien Si - 003 Kuan Yin , Tua Pek Kong (15638336189).jpg",
    "note_zh": "曼绒 · 巴丝班让 平仙寺的大伯公",
    "note_ms": "Manjung · Ping Sien Si, Pasir Panjang",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Ping_Sien_Si_-_003_Kuan_Yin_%2C_Tua_Pek_Kong_%2815638336189%29.jpg"
+   "src": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Ping_Sien_Si_-_003_Kuan_Yin_%2C_Tua_Pek_Kong_%2815638336189%29.jpg",
+   "fy16": 0.38
   },
   {
    "key": "tpk_temple",
@@ -700,7 +706,8 @@
    "title": "Jalan Klang-Sitiawan-Ipoh (Malaysia Federal Highway 5), Sitiawan 20231220 145129.jpg",
    "note_zh": "实兆远",
    "note_ms": "Sitiawan",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Jalan_Klang-Sitiawan-Ipoh_%28Malaysia_Federal_Highway_5%29%2C_Sitiawan_20231220_145129.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Jalan_Klang-Sitiawan-Ipoh_%28Malaysia_Federal_Highway_5%29%2C_Sitiawan_20231220_145129.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "fy16": 0.35
   },
   {
    "key": "sitiawan_1938",
@@ -844,7 +851,8 @@
    "lic": "own photo",
    "title": "(supplied by UWIN TRAVEL)",
    "note_zh": "香蕉叶饭",
-   "note_ms": "nasi daun pisang"
+   "note_ms": "nasi daun pisang",
+   "fy16": 0.38
   },
   {
    "key": "nest_raw",
@@ -995,7 +1003,8 @@
    "title": "Sousa chinensis head.jpg",
    "note_zh": "海豚",
    "note_ms": "ikan lumba-lumba",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Sousa_chinensis_head.jpg"
+   "src": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Sousa_chinensis_head.jpg",
+   "maxup": 1.5
   },
   {
    "key": "remis_shell",
@@ -1014,6 +1023,76 @@
    "note_zh": "十八丁 · 马登红树林",
    "note_ms": "Kuala Sepetang · Hutan Paya Laut Matang",
    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Matang_Mangrove_Forest%2C_Malaysia_%28477879399%29.jpg"
+  },
+  {
+   "key": "v_boats",
+   "by": "UWIN TRAVEL",
+   "lic": "own video",
+   "title": "(supplied by UWIN TRAVEL)",
+   "note_zh": "霹雳 · 渔船码头",
+   "note_ms": "Perak · jeti nelayan",
+   "video": true,
+   "amb": 0
+  },
+  {
+   "key": "v_kelong",
+   "by": "UWIN TRAVEL",
+   "lic": "own video",
+   "title": "(supplied by UWIN TRAVEL)",
+   "note_zh": "霹雳 · 河口渔排",
+   "note_ms": "Perak · sangkar ikan di muara",
+   "video": true,
+   "amb": 0.22
+  },
+  {
+   "key": "v_boatride",
+   "by": "UWIN TRAVEL",
+   "lic": "own video",
+   "title": "(supplied by UWIN TRAVEL)",
+   "note_zh": "霹雳 · 坐船出海",
+   "note_ms": "Perak · menaiki bot",
+   "video": true,
+   "amb": 0
+  },
+  {
+   "key": "v_fish",
+   "by": "UWIN TRAVEL",
+   "lic": "own video",
+   "title": "(supplied by UWIN TRAVEL)",
+   "note_zh": "霹雳 · 渔获上岸",
+   "note_ms": "Perak · ikan baru naik ke darat",
+   "video": true,
+   "amb": 0
+  },
+  {
+   "key": "v_feast1",
+   "by": "UWIN TRAVEL",
+   "lic": "own video",
+   "title": "(supplied by UWIN TRAVEL)",
+   "note_zh": "霹雳 · 香蕉叶宴",
+   "note_ms": "Perak · jamuan daun pisang",
+   "video": true,
+   "amb": 0
+  },
+  {
+   "key": "v_feast2",
+   "by": "UWIN TRAVEL",
+   "lic": "own video",
+   "title": "(supplied by UWIN TRAVEL)",
+   "note_zh": "霹雳 · 香蕉叶宴",
+   "note_ms": "Perak · jamuan daun pisang",
+   "video": true,
+   "amb": 0
+  },
+  {
+   "key": "v_fireworks",
+   "by": "UWIN TRAVEL",
+   "lic": "own video",
+   "title": "(supplied by UWIN TRAVEL)",
+   "note_zh": "霹雳 · 海边烟花",
+   "note_ms": "Perak · bunga api di pantai",
+   "video": true,
+   "amb": 1.0
   }
  ],
  "lines": {
@@ -1124,7 +1203,7 @@
    "portweld_sign"
   ],
   "24": [
-   "sepetang_village",
+   "v_kelong",
    {
     "key": "sepetang_boats",
     "zh": "红树林",
@@ -1136,20 +1215,31 @@
    "charcoal_smoke"
   ],
   "26": [
-   "sepetang_sunset",
-   "kurau_boattrip"
+   "v_boatride",
+   {
+    "key": "dolphin",
+    "zh": "还能看见海豚",
+    "ms": "ikan lumba-lumba"
+   }
   ],
   "27": [
    "remis_road",
-   "remis_oldtown"
+   {
+    "key": "v_boats",
+    "zh": "一个靠海吃海",
+    "ms": "pekan nelayan"
+   }
   ],
   "28": [
    "remis_road2"
   ],
   "29": [
    "kurau_dawn",
-   "kurau_boat",
-   "fish_steamed"
+   {
+    "key": "v_fish",
+    "zh": "刚上岸的鱼",
+    "ms": "ikan yang baru naik"
+   }
   ],
   "30": [
    "crab_own2",
@@ -1264,8 +1354,12 @@
    }
   ],
   "48": [
-   "durian_mk_own",
-   "durian_pile"
+   "durian_pile",
+   {
+    "key": "durian_mk_own",
+    "zh": "金黄软糯",
+    "ms": "kuning, lembut"
+   }
   ],
   "49": [
    "nest_raw",
@@ -1279,7 +1373,7 @@
    "pk_shop"
   ],
   "52": [
-   "remis_hawker"
+   "v_feast1"
   ],
   "53": {
    "zh": [
@@ -1321,7 +1415,11 @@
   },
   "54": [
    "xnight_market",
-   "kurau_seafood"
+   {
+    "key": "v_feast2",
+    "zh": "一桌一桌",
+    "ms": "setiap meja"
+   }
   ],
   "55": [
    "kurau_stall"
@@ -1343,7 +1441,12 @@
    "xipoh_dawn"
   ],
   "58": [
-   "xstation_night"
+   "xstation_night",
+   {
+    "key": "v_fireworks",
+    "zh": "位子",
+    "ms": "Tempat awak"
+   }
   ]
  },
  "hook": [
