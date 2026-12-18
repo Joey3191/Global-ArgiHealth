@@ -1,0 +1,93 @@
+# Writes CREDITS_LONG.md and PHOTO_CREDITS_CAPTION.txt from long_picks.json:
+# only the photographs the long film actually shows, in the order they first appear.
+import json, os, urllib.parse
+HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+P = json.load(open(os.path.join(HERE, 'long_picks.json'), encoding='utf-8'))
+PH = {p['key']: p for p in P['photos']}
+
+order = [h['key'] for h in P['hook']]
+for k in sorted(P['lines'], key=int):
+    order += P['lines'][k]
+seen, used = set(), []
+for k in order:
+    if k not in seen:
+        seen.add(k); used.append(PH[k])
+commons = [p for p in used if p['lic'] != 'own photo']
+own = [p for p in used if p['lic'] == 'own photo']
+
+LIC_URL = {
+    'CC BY 2.0': 'https://creativecommons.org/licenses/by/2.0/',
+    'CC BY 3.0': 'https://creativecommons.org/licenses/by/3.0/',
+    'CC BY 4.0': 'https://creativecommons.org/licenses/by/4.0/',
+    'CC BY-SA 2.0': 'https://creativecommons.org/licenses/by-sa/2.0/',
+    'CC BY-SA 3.0': 'https://creativecommons.org/licenses/by-sa/3.0/',
+    'CC BY-SA 3.0 de': 'https://creativecommons.org/licenses/by-sa/3.0/de/',
+    'CC BY-SA 4.0': 'https://creativecommons.org/licenses/by-sa/4.0/',
+}
+LIC_ORDER = list(LIC_URL) + ['CC0', 'Public domain']
+def lic_name(l): return 'CC BY-SA 3.0 DE' if l == 'CC BY-SA 3.0 de' else l
+def url(title): return 'https://commons.wikimedia.org/wiki/' + urllib.parse.quote('File:' + title.replace(' ', '_'), safe=':/()')
+
+groups = {}
+for p in commons:
+    groups.setdefault(p['lic'], set()).add(p['by'])
+
+def caption_block(zh):
+    out = []
+    for l in LIC_ORDER:
+        if l not in groups: continue
+        names = sorted(groups[l], key=lambda s: s.lower().lstrip('*-=').lower())
+        head = lic_name(l) + (f'（{LIC_URL[l]}）：' if zh and l in LIC_URL else f' ({LIC_URL[l]}): ' if l in LIC_URL else ('：' if zh else ': '))
+        out.append(head + ('、' if zh else ', ').join(names))
+    return '\n'.join(out)
+
+cap = f"""# 片中 Wikimedia Commons 照片的摄影师 · 发视频时贴在文字说明里（CC 授权要求署名）
+# Jurugambar foto Wikimedia Commons dalam video · tampal dalam kapsyen semasa memuat naik (lesen CC mewajibkan kredit)
+# 每张照片的原图链接 / pautan setiap foto: CREDITS_LONG.md
+
+【贴文用 · 照片来源】
+片中照片均为真实照片：部分由 UWIN TRAVEL 提供，其余来自 Wikimedia Commons，画面经裁切、调色、缓慢推拉并加上文字。Wikimedia Commons 摄影：
+
+{caption_block(True)}
+
+
+【Untuk kapsyen · Sumber gambar】
+Semua gambar ialah foto sebenar: sebahagian daripada UWIN TRAVEL, selebihnya dari Wikimedia Commons (dipotong, diwarnakan, dizum perlahan dan ditambah teks). Jurugambar Wikimedia Commons:
+
+{caption_block(False)}
+"""
+open(os.path.join(HERE, 'PHOTO_CREDITS_CAPTION.txt'), 'w', encoding='utf-8').write(cap)
+
+rows = '\n'.join(f"| {p['note_zh']} / {p['note_ms']} | [{p['title']}]({url(p['title'])}) | {p['by']} | {lic_name(p['lic'])} |" for p in commons)
+own_rows = '\n'.join(f"| {p['note_zh']} / {p['note_ms']} | UWIN TRAVEL |" for p in own)
+md = f"""# 霹雳长片 · 照片与资料来源 / Sumber gambar
+
+`uwin-perak-long-zh.mp4`（华语）和 `uwin-perak-long-ms.mp4`（马来语）里的照片全部是真实照片：{len(own)} 张由 UWIN TRAVEL 提供，{len(commons)} 张来自 Wikimedia Commons，按各自的授权使用。片中画面只标地点（老照片加年份），不写摄影师名字。CC BY / CC BY-SA 授权要求署名：发视频时，把 `PHOTO_CREDITS_CAPTION.txt` 里的名单贴在文字说明里。
+
+Semua gambar dalam video ini ialah foto sebenar: {len(own)} daripada UWIN TRAVEL, {len(commons)} dari Wikimedia Commons, digunakan mengikut lesen masing-masing. Nama jurugambar tidak dipaparkan dalam video; tampal senarai dalam `PHOTO_CREDITS_CAPTION.txt` pada kapsyen semasa memuat naik.
+
+## Wikimedia Commons
+
+| 画面 / Tempat | 原图 / Fail | 摄影 / Jurugambar | 授权 / Lesen |
+|---|---|---|---|
+{rows}
+
+## UWIN TRAVEL 提供 / Foto UWIN TRAVEL
+
+| 画面 / Tempat | 来源 / Sumber |
+|---|---|
+{own_rows}
+
+几点说明：
+- 十八丁“海豚”那一句，画面是十八丁河口的黄昏和瓜拉古楼出海，不是海豚照片（找不到可用的真实海豚照片）。
+- 实兆远“大伯公庙”那一句，画面是曼绒县巴丝班让的平仙寺大伯公庙（Ping Sien Si, Pasir Panjang）。
+- 班台“渔民的一天”那一句，画面是同在霹雳海岸的瓜拉古楼（Kuala Kurau）。
+- 打巴“瀑布”那一句，画面是打巴火车站和山里的溪流。
+- 玲珑谷那一句，画面是玲珑谷和玲珑小镇；没有找到可用的考古馆照片。
+- 曼绒发电站那一句，画面是红土坎港湾，不是发电站本身。
+- 燕窝工厂工作服上的商标已经模糊处理。
+
+地图：州界来自 Natural Earth（公有领域），霹雳河的走向按沿河城镇手绘，示意用。
+"""
+open(os.path.join(HERE, 'CREDITS_LONG.md'), 'w', encoding='utf-8').write(md)
+print(len(used), 'photos:', len(commons), 'Commons,', len(own), 'own')

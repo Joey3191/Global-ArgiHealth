@@ -1,381 +1,461 @@
 {
- "total": 250.80999999999986,
- "end_card_out": 250.80999999999986,
- "end_t0": 239.30999999999986,
+ "total": 368.01,
+ "end_card_out": 368.01,
+ "end_t0": 356.51,
  "hook": {
   "t0": 0.45,
   "beat": 0.6,
-  "n": 10,
-  "end": 6.45
+  "n": 12,
+  "end": 7.6499999999999995
  },
  "brand": [
-  6.5,
-  9.2
+  7.7,
+  10.4
  ],
- "start": 9.6,
+ "start": 10.799999999999999,
  "chapters": [
   {
    "id": "open",
-   "s": 6.45,
-   "e": 26.05
+   "s": 7.65,
+   "e": 27.16
   },
   {
    "id": "kinta",
-   "s": 26.05,
-   "e": 36.77
+   "s": 27.16,
+   "e": 37.44
   },
   {
    "id": "kellie",
-   "s": 36.77,
-   "e": 49.59
+   "s": 37.44,
+   "e": 50.27
   },
   {
    "id": "ipoh",
-   "s": 49.59,
-   "e": 65.01
+   "s": 50.27,
+   "e": 65.83
   },
   {
    "id": "cave",
-   "s": 65.01,
-   "e": 71.11
+   "s": 65.83,
+   "e": 71.96
   },
   {
    "id": "kampar",
-   "s": 71.11,
-   "e": 88.86
+   "s": 71.96,
+   "e": 88.4
   },
   {
    "id": "tapah",
-   "s": 88.86,
-   "e": 96.37
+   "s": 88.4,
+   "e": 95.6
   },
   {
    "id": "kk",
-   "s": 96.37,
-   "e": 109.36
+   "s": 95.6,
+   "e": 108.69
   },
   {
    "id": "lenggong",
-   "s": 109.36,
-   "e": 118.36
+   "s": 108.69,
+   "e": 117.75
   },
   {
    "id": "belum",
-   "s": 118.36,
-   "e": 122.83
+   "s": 117.75,
+   "e": 122.23
   },
   {
    "id": "taiping",
-   "s": 122.83,
-   "e": 137.52
+   "s": 122.23,
+   "e": 136.73
   },
   {
    "id": "sepetang",
-   "s": 137.52,
-   "e": 157.22
+   "s": 136.73,
+   "e": 156.65
   },
   {
    "id": "remis",
-   "s": 157.22,
-   "e": 169.03
+   "s": 156.65,
+   "e": 195.07
   },
   {
-   "id": "lumut",
-   "s": 169.03,
-   "e": 173.91
-  },
-  {
-   "id": "pangkor",
-   "s": 173.91,
-   "e": 185.17
+   "id": "segari",
+   "s": 195.07,
+   "e": 207.96
   },
   {
    "id": "sitiawan",
-   "s": 185.17,
-   "e": 190.09
+   "s": 207.96,
+   "e": 240.3
+  },
+  {
+   "id": "lumut",
+   "s": 240.3,
+   "e": 262.68
   },
   {
    "id": "pangkor",
-   "s": 190.09,
-   "e": 196.12
+   "s": 262.68,
+   "e": 287.12
   },
   {
    "id": "telok",
-   "s": 196.12,
-   "e": 203.8
+   "s": 287.12,
+   "e": 293.95
+  },
+  {
+   "id": "produce",
+   "s": 293.95,
+   "e": 318.88
   },
   {
    "id": "people",
-   "s": 203.8,
-   "e": 225.99
+   "s": 318.88,
+   "e": 343.25
   },
   {
    "id": "end",
-   "s": 225.99,
-   "e": 250.81
+   "s": 343.25,
+   "e": 368.01
   }
  ],
  "lines": [
   {
-   "s": 9.6,
-   "e": 13.53,
+   "s": 10.8,
+   "e": 15.06,
    "text": "Kalau awak tanya apa warna Perak, saya akan jawab… perak."
   },
   {
-   "s": 13.98,
-   "e": 16.02,
+   "s": 15.51,
+   "e": 17.52,
    "text": "Namanya sendiri pun sudah berkilau."
   },
   {
-   "s": 17.42,
-   "e": 24.8,
+   "s": 18.92,
+   "e": 25.91,
    "text": "Di utara ada hutan hujan, di barat ada laut, dan di tengahnya bukit batu kapur serta Sungai Perak yang panjang."
   },
   {
-   "s": 26.4,
-   "e": 30.82,
+   "s": 27.51,
+   "e": 31.82,
    "text": "Lebih seabad lalu, bijih timah di Lembah Kinta membuat tanah ini bersinar."
   },
   {
-   "s": 31.27,
-   "e": 36.12,
+   "s": 32.27,
+   "e": 36.79,
    "text": "Kapal korek bekerja siang dan malam — Ipoh dan Kampar berkembang kerana timah."
   },
   {
-   "s": 37.12,
-   "e": 43.45,
+   "s": 37.79,
+   "e": 43.75,
    "text": "Seorang peladang Scotland membina istana di atas bukit, kononnya untuk isterinya — tapi ia tak pernah siap."
   },
   {
-   "s": 43.9,
-   "e": 48.94,
+   "s": 44.2,
+   "e": 49.62,
    "text": "Kemudian, lombong-lombong menjadi sunyi. Tapi cahaya itu… tak pernah pergi."
   },
   {
-   "s": 49.94,
-   "e": 54.66,
+   "s": 50.62,
+   "e": 55.28,
    "text": "Ia tinggal dalam secawan kopi putih pagi di Ipoh, dalam sepinggan ayam tauge."
   },
   {
-   "s": 55.11,
-   "e": 58.74,
+   "s": 55.73,
+   "e": 59.53,
    "text": "Tauke tak tanya awak nak minum apa — dia masih ingat pesanan awak."
   },
   {
-   "s": 59.19,
-   "e": 64.36,
+   "s": 59.98,
+   "e": 65.18,
    "text": "Di dinding bandar lama, seorang pak cik menghirup kopi — seperti kenangan seluruh kota."
   },
   {
-   "s": 65.36,
-   "e": 70.46,
+   "s": 66.18,
+   "e": 71.31,
    "text": "Ia bersembunyi dalam gua batu kapur — sebatang colok, harapan beberapa generasi."
   },
   {
-   "s": 71.46,
-   "e": 75.44,
+   "s": 72.31,
+   "e": 76.1,
    "text": "Sedikit ke selatan, Kampar — pekan yang lahir daripada timah."
   },
   {
-   "s": 75.89,
-   "e": 82.17,
-   "text": "Rumah kedai lamanya hampir seratus tahun, dan biskut ayam serta pau kari ayamnya masih rasa yang sama."
+   "s": 76.55,
+   "e": 81.78,
+   "text": "Rumah kedai lamanya hampir seratus tahun, dan nasi ayam claypotnya masih rasa yang sama."
   },
   {
-   "s": 82.62,
-   "e": 88.21,
+   "s": 82.23,
+   "e": 87.75,
    "text": "Kini, Universiti Tunku Abdul Rahman membawa orang muda ke sini, dan pekan ini hidup semula."
   },
   {
-   "s": 89.21,
-   "e": 95.72,
+   "s": 88.75,
+   "e": 94.95,
    "text": "Ke selatan lagi, di Tapah, air terjun dalam hutan jatuh dari tempat tinggi — sejuk dan semula jadi."
   },
   {
-   "s": 96.72,
-   "e": 100.73,
+   "s": 95.95,
+   "e": 99.98,
    "text": "Ikut Sungai Perak ke utara, sampailah ke bandar diraja Kuala Kangsar."
   },
   {
-   "s": 101.18,
-   "e": 103.85,
+   "s": 100.43,
+   "e": 103.26,
    "text": "Kubah emas Masjid Ubudiah menyambut senja."
   },
   {
-   "s": 104.3,
-   "e": 108.71,
+   "s": 103.71,
+   "e": 108.04,
    "text": "Di tepi sungai, tukang tembikar masih membakar labu sayong yang hitam berkilat."
   },
   {
-   "s": 109.71,
-   "e": 117.71,
+   "s": 109.04,
+   "e": 117.1,
    "text": "Lebih ke utara, Lembah Lenggong — tapak warisan dunia UNESCO. Di sinilah ditemui Orang Perak, berusia lebih sepuluh ribu tahun."
   },
   {
-   "s": 118.71,
-   "e": 122.18,
+   "s": 118.1,
+   "e": 121.58,
    "text": "Hutan Diraja Belum pula dikatakan lebih tua daripada Amazon."
   },
   {
-   "s": 123.18,
-   "e": 127.17,
+   "s": 122.58,
+   "e": 126.45,
    "text": "Ke barat daya, Taiping — bandar paling banyak hujan di Semenanjung."
   },
   {
-   "s": 127.62,
-   "e": 131.61,
+   "s": 126.9,
+   "e": 131.08,
    "text": "Pokok hujan-hujan tunduk ke tasik, seperti berbisik pada kawan lama."
   },
   {
-   "s": 132.06,
-   "e": 136.87,
+   "s": 131.53,
+   "e": 136.08,
    "text": "Landasan kereta api pertama dan muzium pertama di Tanah Melayu, semuanya di sini."
   },
   {
-   "s": 137.87,
-   "e": 141.19,
+   "s": 137.08,
+   "e": 140.34,
    "text": "Hujung landasan itu sampai ke tepi laut — Kuala Sepetang."
   },
   {
-   "s": 141.64,
-   "e": 147.52,
+   "s": 140.79,
+   "e": 146.57,
    "text": "Rumah kayu nelayan berdiri di atas air, dan hutan bakau menjaga pantai ini lebih seratus tahun."
   },
   {
-   "s": 147.97,
-   "e": 152.54,
+   "s": 147.02,
+   "e": 151.97,
    "text": "Di dapur arang, kayu bakau dibakar perlahan — sebulan untuk satu dapur."
   },
   {
-   "s": 152.99,
-   "e": 156.57,
+   "s": 152.42,
+   "e": 156.0,
    "text": "Kalau bernasib baik, awak boleh nampak ikan lumba-lumba di muara sungai."
   },
   {
-   "s": 157.57,
-   "e": 163.05,
+   "s": 157.0,
+   "e": 162.52,
    "text": "Menyusur pantai ke selatan, tak jauh, ada Pantai Remis — pekan nelayan yang hidup dari laut."
   },
   {
-   "s": 163.5,
-   "e": 168.38,
+   "s": 162.97,
+   "e": 169.21,
+   "text": "Kononnya, remis ialah sejenis kerang kecil berwarna kelabu — nama pekan ini pun datang dari laut."
+  },
+  {
+   "s": 169.66,
+   "e": 174.48,
    "text": "Hari nelayan bermula sebelum subuh; ikan yang baru naik masih berbau air laut."
   },
   {
-   "s": 169.38,
-   "e": 173.26,
-   "text": "Kemudian Lumut — feri berulang-alik membawa orang ke Pulau Pangkor."
+   "s": 174.93,
+   "e": 179.89,
+   "text": "Pagi-pagi, semangkuk kari mi Pantai Remis dengan isi ikan — begitulah hari bermula."
   },
   {
-   "s": 174.26,
-   "e": 179.75,
+   "s": 180.34,
+   "e": 185.67,
+   "text": "Yang paling terkenal di pekan ini ialah Tokong Hian Thian Siang Tee, yang menjaga pekan kecil ini."
+  },
+  {
+   "s": 186.12,
+   "e": 194.42,
+   "text": "Pantai Remis tak besar: sebatang jalan utama, SJKC Tit Bin, sebuah pusat penjaja — ke mana pun, semuanya muka yang dikenali."
+  },
+  {
+   "s": 195.42,
+   "e": 201.07,
+   "text": "Sedikit ke selatan, Segari. Pantainya ialah tempat utama penyu agar naik bertelur di Perak."
+  },
+  {
+   "s": 201.52,
+   "e": 207.31,
+   "text": "Pusat penyu menjaga telurnya, dan bila anak penyu menetas, satu demi satu dilepaskan ke laut."
+  },
+  {
+   "s": 208.31,
+   "e": 220.01,
+   "text": "Ke selatan lagi, Sitiawan. Orang Cina di pesisir ini kebanyakannya berketurunan Hokkien, Foochow, Teochew dan Hakka — nenek moyang mereka belayar merantau ke sini, lalu berakar di tanah ini."
+  },
+  {
+   "s": 220.46,
+   "e": 226.9,
+   "text": "Pada tahun 1903, lebih tiga ratus perintis Foochow tiba di Sitiawan untuk membuka tanah."
+  },
+  {
+   "s": 227.35,
+   "e": 236.04,
+   "text": "Lebih seratus tahun kemudian, loghat Foochow masih kedengaran di setiap sudut pekan, dan semangkuk mi suah wain merah masih rasa kampung halaman orang Sitiawan."
+  },
+  {
+   "s": 236.49,
+   "e": 239.65,
+   "text": "Di tepi pantai, Kuil Tua Pek Kong menghadap ke laut."
+  },
+  {
+   "s": 240.65,
+   "e": 247.5,
+   "text": "Dari Sitiawan ke tepi laut, ada Lumut — pangkalan utama Tentera Laut Diraja Malaysia; kapal perangnya berlabuh di teluk."
+  },
+  {
+   "s": 247.95,
+   "e": 258.12,
+   "text": "Tak jauh, di sebuah pulau buatan, berdiri Stesen Janakuasa Manjung — antara stesen janakuasa arang batu terbesar di Malaysia, membekalkan elektrik ke Semenanjung siang dan malam."
+  },
+  {
+   "s": 258.57,
+   "e": 262.03,
+   "text": "Feri berulang-alik dari sini membawa orang ke Pulau Pangkor."
+  },
+  {
+   "s": 263.03,
+   "e": 271.21,
+   "text": "Pada tahun 1874, Perjanjian Pangkor dimeterai di perairan ini — satu halaman penting dalam sejarah Tanah Melayu."
+  },
+  {
+   "s": 271.66,
+   "e": 276.94,
    "text": "Di pulau, ikan bilis dan ikan masin dijemur di merata tempat — udaranya berbau laut."
   },
   {
-   "s": 180.2,
-   "e": 184.52,
+   "s": 277.39,
+   "e": 281.3,
    "text": "Asap colok di Kuil Foo Lin Kong mendoakan mereka yang turun ke laut."
   },
   {
-   "s": 185.52,
-   "e": 189.44,
-   "text": "Di seberang, di Sitiawan, Kuil Tua Pek Kong menghadap laut."
-  },
-  {
-   "s": 190.44,
-   "e": 195.47,
+   "s": 281.75,
+   "e": 286.47,
    "text": "Petang, bot nelayan pulang, dan matahari tenggelam perlahan ke Selat Melaka."
   },
   {
-   "s": 196.47,
-   "e": 203.15,
+   "s": 287.47,
+   "e": 293.3,
    "text": "Lebih ke selatan, Menara Condong Teluk Intan — lebih seratus tahun, senget tapi masih teguh."
   },
   {
-   "s": 204.15,
-   "e": 207.76,
-   "text": "Tapi yang paling berharga di Perak, bukan pemandangannya."
+   "s": 294.3,
+   "e": 299.78,
+   "text": "Bila sebut hasil Perak — secawan kopi putih Ipoh, seekor ayam garam, dan limau bali Tambun."
   },
   {
-   "s": 208.21,
-   "e": 212.0,
+   "s": 300.23,
+   "e": 307.59,
+   "text": "Bila musim durian tiba, Musang King di dusun-dusun Perak gugur masak — kuning, lembut, harumnya satu kampung."
+  },
+  {
+   "s": 308.04,
+   "e": 318.23,
+   "text": "Ada juga sarang burung walit — dibina sedikit demi sedikit di rumah burung, kemudian dibersihkan dengan teliti, helai demi helai, oleh tangan-tangan yang cekap."
+  },
+  {
+   "s": 319.23,
+   "e": 324.6,
+   "text": "Tapi yang paling berharga di Perak, bukan pemandangan, bukan juga makanannya."
+  },
+  {
+   "s": 325.05,
+   "e": 329.02,
    "text": "Masuklah kedai mana pun, pasti ada orang angkat muka dan bertanya —"
   },
   {
-   "s": 212.45,
-   "e": 213.11,
+   "s": 329.47,
+   "e": 330.16,
    "text": "Dah makan?",
    "big": true
   },
   {
-   "s": 213.81,
-   "e": 218.49,
+   "s": 330.86,
+   "e": 335.63,
    "text": "Dalam bahasa Melayu, Cina atau Tamil — ia tetap tanda kasih yang sama."
   },
   {
-   "s": 218.94,
-   "e": 223.05,
+   "s": 336.08,
+   "e": 340.25,
    "text": "Bila lampu pasar malam menyala, setiap meja penuh dengan cerita."
   },
   {
-   "s": 223.5,
-   "e": 225.34,
+   "s": 340.7,
+   "e": 342.6,
    "text": "Di sini, tiada orang asing."
   },
   {
-   "s": 226.34,
-   "e": 229.82,
+   "s": 343.6,
+   "e": 347.29,
    "text": "Bukitnya perak, lautnya biru, orangnya mesra."
   },
   {
-   "s": 230.57,
-   "e": 234.79,
+   "s": 348.04,
+   "e": 351.89,
    "text": "Ipoh, Perak — juga kampung halaman Michelle Yeoh yang kita sayangi."
   },
   {
-   "s": 235.24,
-   "e": 238.41,
+   "s": 352.34,
+   "e": 355.61,
    "text": "Datanglah ke Perak. Tempat awak, kami dah simpan."
   }
  ],
  "cues": {
   "title": [
-   13.83,
-   17.82
+   15.36,
+   19.32
   ],
   "dm": {
-   "q": 212.45,
-   "rows": 213.81,
-   "end": 218.39
+   "q": 329.47,
+   "rows": 330.86,
+   "end": 335.53
   },
-  "end": 239.31,
+  "end": 356.51,
   "brand": [
-   6.5,
-   9.2
+   7.7,
+   10.4
   ],
   "map": {
-   "s": 17.57,
-   "e": 25.5,
+   "s": 19.07,
+   "e": 26.61,
    "words": [
     {
      "key": "north",
      "label": "Hutan hujan",
-     "t": 18.184
+     "t": 19.639
     },
     {
      "key": "west",
      "label": "Laut",
-     "t": 19.913
+     "t": 21.276
     },
     {
      "key": "centre",
      "label": "Bukit batu kapur",
-     "t": 21.442
+     "t": 22.724
     },
     {
      "key": "river",
      "label": "Sungai Perak",
-     "t": 22.971
+     "t": 24.173
     }
    ]
   }
