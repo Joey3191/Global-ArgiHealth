@@ -23,7 +23,7 @@ function txt(g, s, x, y, o = {}) {
 const textW = (g, s, font, ls) => { g.save(); g.font = font; g.letterSpacing = ls + 'px'; const w = g.measureText(s).width; g.restore(); return w; };
 function fadeWin(t, a, b, fi = .5, fo = .5) { return sstep(a, a + fi, t) * (1 - sstep(b - fo, b, t)); }
 
-const XF = 0.9;
+const XF = 1.1;
 const TMP = mk(W, H);
 let VIG, GRAIN = [];
 const IMG = {};
@@ -174,10 +174,6 @@ function hookLayer(g, t) {
   if (!HOOKS.length || t > HOOKS[HOOKS.length - 1].e + .3) return;
   const end = HOOKS[HOOKS.length - 1].e;
   g.fillStyle = `rgba(0,0,0,${.22 * (1 - sstep(end - .1, end + .3, t))})`; g.fillRect(0, 0, W, H);
-  for (let i = 1; i < HOOKS.length; i++) {           // a flash of light on every cut
-    const d = t - HOOKS[i].s;
-    if (d >= 0 && d < .18) { g.fillStyle = `rgba(255,248,235,${.3 * (1 - d / .18)})`; g.fillRect(0, 0, W, H); }
-  }
   const h = HOOKS.find(x => t >= x.s && t < x.e); if (!h) return;
   const u = (t - h.s) / (h.e - h.s);
   const a = sstep(0, .1, u) * (1 - sstep(.86, 1, u));
@@ -380,6 +376,10 @@ function renderFrame(t) {
   brandMark(M); // over everything, so every frame carries it
 }
 
+// one film grade over every photograph, so phone pictures, old prints and archive scans read as one film
+const GRADE = 'contrast(1.06) saturate(.9) sepia(.08) brightness(.98)';
+function graded(im) { const c = mk(im.width, im.height), g = c.getContext('2d'); g.filter = GRADE; g.drawImage(im, 0, 0); return c; }
+
 function loadImg(src) { return new Promise((res, rej) => { const im = new Image(); im.onload = () => res(im); im.onerror = () => rej(new Error('image ' + src)); im.src = src; }); }
 
 async function boot() {
@@ -403,7 +403,7 @@ async function boot() {
   if (BRAND && BRAND.icon) { ICON = await loadImg(BRAND.icon); await ICON.decode().catch(() => {}); }
   const srcs = [...new Set(SHOTS.map(s => s.img))];
   const ims = await Promise.all(srcs.map(loadImg));
-  for (let i = 0; i < srcs.length; i++) { await ims[i].decode().catch(() => {}); IMG[srcs[i]] = ims[i]; }
+  for (let i = 0; i < srcs.length; i++) { await ims[i].decode().catch(() => {}); IMG[srcs[i]] = graded(ims[i]); }
   window.READY = true;
 }
 window.renderFrame = renderFrame;
