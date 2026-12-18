@@ -1577,7 +1577,7 @@ const SHOTS = [
 "note": "清蒸螃蟹"
 },
 {
-"img": "photos_long/crab_chilli.jpg",
+"img": "photos_long/crab_own1.jpg",
 "s": 165.423,
 "e": 167.947,
 "k0": {
@@ -1590,12 +1590,12 @@ const SHOTS = [
 "fx": 0.5,
 "fy": 0.5
 },
-"by": "Dekcuf",
-"lic": "CC BY-SA 2.0",
+"by": "UWIN TRAVEL",
+"lic": "own photo",
 "note": "辣炒螃蟹"
 },
 {
-"img": "photos_long/crab_beehoon.jpg",
+"img": "photos_long/crab_own2.jpg",
 "s": 167.947,
 "e": 170.47,
 "k0": {
@@ -1610,7 +1610,7 @@ const SHOTS = [
 },
 "by": "UWIN TRAVEL",
 "lic": "own photo",
-"note": "螃蟹炒米粉"
+"note": "瓦煲螃蟹"
 },
 {
 "img": "photos_long/temple_sunset.jpg",

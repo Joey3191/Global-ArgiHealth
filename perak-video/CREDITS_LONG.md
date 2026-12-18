@@ -1,8 +1,8 @@
 # 霹雳长片 · 照片与资料来源 / Sumber gambar
 
-`uwin-perak-long-zh.mp4`（华语）和 `uwin-perak-long-ms.mp4`（马来语）里的照片全部是真实照片：18 张由 UWIN TRAVEL 提供，85 张来自 Wikimedia Commons，按各自的授权使用。片中画面只标地点（老照片加年份），不写摄影师名字。CC BY / CC BY-SA 授权要求署名：发视频时，把 `PHOTO_CREDITS_CAPTION.txt` 里的名单贴在文字说明里。
+`uwin-perak-long-zh.mp4`（华语）和 `uwin-perak-long-ms.mp4`（马来语）里的照片全部是真实照片：19 张由 UWIN TRAVEL 提供，84 张来自 Wikimedia Commons，按各自的授权使用。片中画面只标地点（老照片加年份），不写摄影师名字。CC BY / CC BY-SA 授权要求署名：发视频时，把 `PHOTO_CREDITS_CAPTION.txt` 里的名单贴在文字说明里。
 
-Semua gambar dalam video ini ialah foto sebenar: 18 daripada UWIN TRAVEL, 85 dari Wikimedia Commons, digunakan mengikut lesen masing-masing. Nama jurugambar tidak dipaparkan dalam video; tampal senarai dalam `PHOTO_CREDITS_CAPTION.txt` pada kapsyen semasa memuat naik.
+Semua gambar dalam video ini ialah foto sebenar: 19 daripada UWIN TRAVEL, 84 dari Wikimedia Commons, digunakan mengikut lesen masing-masing. Nama jurugambar tidak dipaparkan dalam video; tampal senarai dalam `PHOTO_CREDITS_CAPTION.txt` pada kapsyen semasa memuat naik.
 
 ## Wikimedia Commons
 
@@ -60,7 +60,6 @@ Semua gambar dalam video ini ialah foto sebenar: 18 daripada UWIN TRAVEL, 85 dar
 | 瓜拉古楼 · 清晨 / Kuala Kurau · waktu subuh | [Sungai Kurau in Kuala Kurau at dawn.jpg](https://commons.wikimedia.org/wiki/File:Sungai_Kurau_in_Kuala_Kurau_at_dawn.jpg) | Serpicozaure | CC BY-SA 4.0 |
 | 瓜拉古楼 · 渔船 / Kuala Kurau · bot nelayan | [Suasana aktiviti di Kuala Kurau..jpg](https://commons.wikimedia.org/wiki/File:Suasana_aktiviti_di_Kuala_Kurau..jpg) | Namanegara | CC BY-SA 3.0 |
 | 清蒸螃蟹 / ketam kukus | [Steamed crabs.jpg](https://commons.wikimedia.org/wiki/File:Steamed_crabs.jpg) | Lilblackdog29 | CC BY-SA 4.0 |
-| 辣炒螃蟹 / ketam masak cili | [Chilli crab-01.jpg](https://commons.wikimedia.org/wiki/File:Chilli_crab-01.jpg) | Dekcuf | CC BY-SA 2.0 |
 | 班台 · 铁民华小 / Pantai Remis · SJKC Tit Bin | [SJKC Tit Bin, Pantai Remis 20231222 144654.jpg](https://commons.wikimedia.org/wiki/File:SJKC_Tit_Bin%2C_Pantai_Remis_20231222_144654.jpg) | Wiki Farazi | CC0 |
 | 班台 · 小贩中心 / Pantai Remis · tapak penjaja | [Tapak Penjaja Pantai Remis (230318).jpg](https://commons.wikimedia.org/wiki/File:Tapak_Penjaja_Pantai_Remis_(230318).jpg) | *angys* | CC BY-SA 4.0 |
 | 实加里 · 巴西班让海滩 / Segari · Pantai Pasir Panjang | [Pantai Pasir Panjang, Segari 20231222 131452.jpg](https://commons.wikimedia.org/wiki/File:Pantai_Pasir_Panjang%2C_Segari_20231222_131452.jpg) | Wiki Farazi | CC0 |
@@ -101,7 +100,8 @@ Semua gambar dalam video ini ialah foto sebenar: 18 daripada UWIN TRAVEL, 85 dar
 | 山里的溪流 / anak sungai di hutan | UWIN TRAVEL |
 | 瓜拉古楼 · 出海 / Kuala Kurau · ke laut | UWIN TRAVEL |
 | 清蒸鱼 / ikan kukus | UWIN TRAVEL |
-| 螃蟹炒米粉 / Bihun goreng ketam | UWIN TRAVEL |
+| 辣炒螃蟹 / ketam masak cili | UWIN TRAVEL |
+| 瓦煲螃蟹 / ketam periuk tanah | UWIN TRAVEL |
 | 班台 · 玄天上帝庙 / Pantai Remis · Tokong Hian Thian Siang Tee | UWIN TRAVEL |
 | 班台 · 玄天上帝庙 · 夜 / Pantai Remis · Tokong Hian Thian Siang Tee · malam | UWIN TRAVEL |
 | 班台 · 游神夜 / Pantai Remis · malam perarakan | UWIN TRAVEL |

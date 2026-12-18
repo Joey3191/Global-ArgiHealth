@@ -1577,7 +1577,7 @@ const SHOTS = [
 "note": "ketam kukus"
 },
 {
-"img": "photos_long/crab_chilli.jpg",
+"img": "photos_long/crab_own1.jpg",
 "s": 177.407,
 "e": 180.233,
 "k0": {
@@ -1590,12 +1590,12 @@ const SHOTS = [
 "fx": 0.5,
 "fy": 0.5
 },
-"by": "Dekcuf",
-"lic": "CC BY-SA 2.0",
+"by": "UWIN TRAVEL",
+"lic": "own photo",
 "note": "ketam masak cili"
 },
 {
-"img": "photos_long/crab_beehoon.jpg",
+"img": "photos_long/crab_own2.jpg",
 "s": 180.233,
 "e": 183.06,
 "k0": {
@@ -1610,7 +1610,7 @@ const SHOTS = [
 },
 "by": "UWIN TRAVEL",
 "lic": "own photo",
-"note": "Bihun goreng ketam"
+"note": "ketam periuk tanah"
 },
 {
 "img": "photos_long/temple_sunset.jpg",

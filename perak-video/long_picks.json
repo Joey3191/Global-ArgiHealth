@@ -935,6 +935,22 @@
    "title": "(supplied by UWIN TRAVEL)",
    "note_zh": "清蒸鱼",
    "note_ms": "ikan kukus"
+  },
+  {
+   "key": "crab_own1",
+   "by": "UWIN TRAVEL",
+   "lic": "own photo",
+   "title": "(supplied by UWIN TRAVEL)",
+   "note_zh": "辣炒螃蟹",
+   "note_ms": "ketam masak cili"
+  },
+  {
+   "key": "crab_own2",
+   "by": "UWIN TRAVEL",
+   "lic": "own photo",
+   "title": "(supplied by UWIN TRAVEL)",
+   "note_zh": "瓦煲螃蟹",
+   "note_ms": "ketam periuk tanah"
   }
  ],
  "lines": {
@@ -1051,8 +1067,8 @@
   ],
   "30": [
    "crab_steamed",
-   "crab_chilli",
-   "crab_beehoon"
+   "crab_own1",
+   "crab_own2"
   ],
   "31": [
    "temple_sunset",
