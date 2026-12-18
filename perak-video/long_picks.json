@@ -903,6 +903,38 @@
    "note_zh": "辣炒螃蟹",
    "note_ms": "ketam masak cili",
    "src": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Chilli_crab-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+   "key": "temple_sunset",
+   "by": "UWIN TRAVEL",
+   "lic": "own photo",
+   "title": "(supplied by UWIN TRAVEL)",
+   "note_zh": "班台 · 玄天上帝庙",
+   "note_ms": "Pantai Remis · Tokong Hian Thian Siang Tee"
+  },
+  {
+   "key": "temple_night",
+   "by": "UWIN TRAVEL",
+   "lic": "own photo",
+   "title": "(supplied by UWIN TRAVEL)",
+   "note_zh": "班台 · 玄天上帝庙 · 夜",
+   "note_ms": "Pantai Remis · Tokong Hian Thian Siang Tee · malam"
+  },
+  {
+   "key": "temple_festival",
+   "by": "UWIN TRAVEL",
+   "lic": "own photo",
+   "title": "(supplied by UWIN TRAVEL)",
+   "note_zh": "班台 · 游神夜",
+   "note_ms": "Pantai Remis · malam perarakan"
+  },
+  {
+   "key": "fish_steamed",
+   "by": "UWIN TRAVEL",
+   "lic": "own photo",
+   "title": "(supplied by UWIN TRAVEL)",
+   "note_zh": "清蒸鱼",
+   "note_ms": "ikan kukus"
   }
  ],
  "lines": {
@@ -1014,7 +1046,8 @@
   ],
   "29": [
    "kurau_dawn",
-   "kurau_boat"
+   "kurau_boat",
+   "fish_steamed"
   ],
   "30": [
    "crab_steamed",
@@ -1022,10 +1055,12 @@
    "crab_beehoon"
   ],
   "31": [
-   "remis_street"
+   "temple_sunset",
+   "temple_night"
   ],
   "32": [
    "remis_school",
+   "temple_festival",
    "remis_hawker"
   ],
   "33": [
