@@ -408,992 +408,1132 @@ const PLACES = [
 ];
 const SHOTS = [
 {
-"img": "photos_long/telok_night.jpg",
+"img": "vframes/telok_night/f0001.jpg",
 "s": 0.45,
 "e": 1.05,
 "xf": 0.001,
 "k0": {
-"z": 1.02,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.48,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Williamtklee",
 "lic": "CC BY-SA 4.0",
-"note": "Menara Condong Teluk Intan · malam"
+"note": "Menara Condong Teluk Intan · malam",
+"vid": "vframes/telok_night/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/xbelum.jpg",
+"img": "vframes/xbelum/f0001.jpg",
 "s": 1.05,
 "e": 1.65,
 "xf": 0.001,
 "k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.1400000000000001,
-"fx": 0.52,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Ckpixel",
 "lic": "CC BY-SA 4.0",
-"note": "Hutan Diraja Belum"
+"note": "Hutan Diraja Belum",
+"vid": "vframes/xbelum/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/kellie2.jpg",
+"img": "vframes/kellie2/f0001.jpg",
 "s": 1.65,
 "e": 2.25,
 "xf": 0.001,
 "k0": {
-"z": 1.06,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.1600000000000001,
-"fx": 0.48,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Artboyz",
 "lic": "CC BY-SA 4.0",
-"note": "Istana Kellie"
+"note": "Istana Kellie",
+"vid": "vframes/kellie2/",
+"nf": 134,
+"rate": 1.0
 },
 {
-"img": "photos_long/pangkor_dawn.jpg",
+"img": "vframes/pangkor_dawn/f0001.jpg",
 "s": 2.25,
 "e": 2.85,
 "xf": 0.001,
 "k0": {
-"z": 1.02,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.52,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "MithunAhamed",
 "lic": "CC BY-SA 4.0",
-"note": "Pulau Pangkor · laut waktu subuh"
+"note": "Pulau Pangkor · laut waktu subuh",
+"vid": "vframes/pangkor_dawn/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/xcave.jpg",
+"img": "photos16/xcave.jpg",
 "s": 2.85,
 "e": 3.45,
 "xf": 0.001,
 "k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.1400000000000001,
-"fx": 0.48,
+"z": 1.15,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Cerevisae",
 "lic": "CC BY-SA 4.0",
-"note": "Ipoh · Gua Kek Look Tong"
+"note": "Ipoh · Gua Kek Look Tong",
+"fill": true
 },
 {
-"img": "photos_long/charcoal_kiln.jpg",
+"img": "vframes/charcoal_kiln/f0001.jpg",
 "s": 3.45,
 "e": 4.05,
 "xf": 0.001,
 "k0": {
-"z": 1.06,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.1600000000000001,
-"fx": 0.52,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "udeyismail",
 "lic": "CC BY-SA 2.0",
-"note": "Kuala Sepetang · dalam dapur arang"
+"note": "Kuala Sepetang · dalam dapur arang",
+"vid": "vframes/charcoal_kiln/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/remis_road2.jpg",
+"img": "vframes/remis_road2/f0001.jpg",
 "s": 4.05,
 "e": 4.65,
 "xf": 0.001,
 "k0": {
-"z": 1.02,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.48,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Wiki Farazi",
 "lic": "CC0",
-"note": "Pantai Remis"
+"note": "Pantai Remis",
+"vid": "vframes/remis_road2/",
+"nf": 309,
+"rate": 1.0
 },
 {
-"img": "photos_long/xubudiah.jpg",
+"img": "photos16/xubudiah.jpg",
 "s": 4.65,
 "e": 5.25,
 "xf": 0.001,
 "k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.1400000000000001,
-"fx": 0.52,
+"z": 1.15,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Ranjith Mehenderkar",
 "lic": "CC BY-SA 4.0",
-"note": "Kuala Kangsar · Masjid Ubudiah"
+"note": "Kuala Kangsar · Masjid Ubudiah",
+"fill": true
 },
 {
-"img": "photos_long/taiping_lake.jpg",
+"img": "vframes/taiping_lake/f0001.jpg",
 "s": 5.25,
 "e": 5.85,
 "xf": 0.001,
 "k0": {
-"z": 1.06,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.1600000000000001,
-"fx": 0.48,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "hams Nocete",
 "lic": "CC BY-SA 2.0",
-"note": "Taman Tasik Taiping"
+"note": "Taman Tasik Taiping",
+"vid": "vframes/taiping_lake/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/sitiawan_sign.jpg",
+"img": "vframes/sitiawan_sign/f0001.jpg",
 "s": 5.85,
 "e": 6.45,
 "xf": 0.001,
 "k0": {
-"z": 1.02,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.52,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Wiki Farazi",
 "lic": "CC0",
-"note": "Sitiawan"
+"note": "Sitiawan",
+"vid": "vframes/sitiawan_sign/",
+"nf": 309,
+"rate": 1.0
 },
 {
-"img": "photos_long/lumut_ferry.jpg",
+"img": "vframes/lumut_ferry/f0001.jpg",
 "s": 6.45,
 "e": 7.05,
 "xf": 0.001,
 "k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.1400000000000001,
-"fx": 0.48,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Ahmad Saiful Bahri",
 "lic": "CC BY 3.0",
-"note": "Lumut · feri ke Pulau Pangkor"
+"note": "Lumut · feri ke Pulau Pangkor",
+"vid": "vframes/lumut_ferry/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/utar.jpg",
+"img": "vframes/utar/f0001.jpg",
 "s": 7.05,
 "e": 7.65,
 "xf": 0.001,
 "k0": {
-"z": 1.06,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.1600000000000001,
-"fx": 0.52,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Jason Thien",
 "lic": "CC BY 2.0",
-"note": "Kampar · UTAR"
+"note": "Kampar · UTAR",
+"vid": "vframes/utar/",
+"nf": 309,
+"rate": 1.0
 },
 {
-"img": "photos_long/xipoh_dawn.jpg",
+"img": "vframes/xipoh_dawn/f0001.jpg",
 "s": 7.65,
 "e": 11.405,
 "k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Su Siock Ching",
 "lic": "CC BY-SA 4.0",
-"note": "Ipoh"
+"note": "Ipoh",
+"vid": "vframes/xipoh_dawn/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/pangkor_dawn.jpg",
+"img": "vframes/pangkor_dawn/f0001.jpg",
 "s": 11.405,
 "e": 15.16,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "MithunAhamed",
 "lic": "CC BY-SA 4.0",
-"note": "Pulau Pangkor · laut waktu subuh"
+"note": "Pulau Pangkor · laut waktu subuh",
+"vid": "vframes/pangkor_dawn/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/xlimestone.jpg",
+"img": "photos16/xlimestone.jpg",
 "s": 15.16,
 "e": 18.57,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
-"fy": 0.5
-},
-"k1": {
-"z": 1.12,
-"fx": 0.475,
-"fy": 0.5
-},
-"by": "Aczoom20",
-"lic": "CC BY-SA 4.0",
-"note": "Ipoh · bukit batu kapur"
-},
-{
-"img": "photos_long/belum_wonder.jpg",
-"s": 18.57,
-"e": 27.16,
-"k0": {
-"z": 1.12,
-"fx": 0.475,
-"fy": 0.5
-},
-"k1": {
-"z": 1.12,
-"fx": 0.525,
-"fy": 0.5
-},
-"by": "Ckpixel",
-"lic": "CC BY-SA 4.0",
-"note": "Hutan Diraja Belum"
-},
-{
-"img": "photos_long/xtinmine_1916.jpg",
-"s": 27.16,
-"e": 29.54,
-"k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.15,
+"fx": 0.5,
+"fy": 0.5
+},
+"by": "Aczoom20",
+"lic": "CC BY-SA 4.0",
+"note": "Ipoh · bukit batu kapur",
+"fill": true
+},
+{
+"img": "vframes/belum_wonder/f0001.jpg",
+"s": 18.57,
+"e": 27.16,
+"k0": {
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"k1": {
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"by": "Ckpixel",
+"lic": "CC BY-SA 4.0",
+"note": "Hutan Diraja Belum",
+"vid": "vframes/belum_wonder/",
+"nf": 309,
+"rate": 1.0
+},
+{
+"img": "photos16/xtinmine_1916.jpg",
+"s": 27.16,
+"e": 29.54,
+"k0": {
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"k1": {
+"z": 1.15,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Internet Archive Book Images",
 "lic": "Public domain",
-"note": "1916 · lombong timah Kramat Pulai, Lembah Kinta"
+"note": "1916 · lombong timah Kramat Pulai, Lembah Kinta",
+"fill": true
 },
 {
-"img": "photos_long/kampar_1910.jpg",
+"img": "vframes/kampar_1910/f0001.jpg",
 "s": 29.54,
 "e": 31.92,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Kleingrothe, C.J.",
 "lic": "Public domain",
-"note": "Kira-kira 1910 · lombong timah Kampar"
+"note": "Kira-kira 1910 · lombong timah Kampar",
+"vid": "vframes/kampar_1910/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/xdredge.jpg",
+"img": "vframes/xdredge/f0001.jpg",
 "s": 31.92,
 "e": 37.44,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
-"fy": 0.5
-},
-"k1": {
-"z": 1.12,
-"fx": 0.475,
-"fy": 0.5
-},
-"by": "LokHK99",
-"lic": "CC BY-SA 4.0",
-"note": "Kapal korek di Muzium Perlombongan Kinta"
-},
-{
-"img": "photos_long/kellie2.jpg",
-"s": 37.44,
-"e": 40.645,
-"k0": {
-"z": 1.12,
-"fx": 0.475,
-"fy": 0.5
-},
-"k1": {
-"z": 1.12,
-"fx": 0.525,
-"fy": 0.5
-},
-"by": "Artboyz",
-"lic": "CC BY-SA 4.0",
-"note": "Istana Kellie"
-},
-{
-"img": "photos_long/kellie_in.jpg",
-"s": 40.645,
-"e": 43.85,
-"k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"by": "LokHK99",
+"lic": "CC BY-SA 4.0",
+"note": "Kapal korek di Muzium Perlombongan Kinta",
+"vid": "vframes/xdredge/",
+"nf": 184,
+"rate": 0.9265
+},
+{
+"img": "vframes/kellie2/f0001.jpg",
+"s": 37.44,
+"e": 40.645,
+"k0": {
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"k1": {
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"by": "Artboyz",
+"lic": "CC BY-SA 4.0",
+"note": "Istana Kellie",
+"vid": "vframes/kellie2/",
+"nf": 134,
+"rate": 1.0
+},
+{
+"img": "vframes/kellie_in/f0001.jpg",
+"s": 40.645,
+"e": 43.85,
+"k0": {
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"k1": {
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Graystravels",
 "lic": "CC BY-SA 4.0",
-"note": "Istana Kellie · bahagian dalam"
+"note": "Istana Kellie · bahagian dalam",
+"vid": "vframes/kellie_in/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/xdredge.jpg",
+"img": "vframes/xdredge/f0001.jpg",
 "s": 43.85,
 "e": 46.655,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "LokHK99",
 "lic": "CC BY-SA 4.0",
-"note": "Kapal korek di Muzium Perlombongan Kinta"
+"note": "Kapal korek di Muzium Perlombongan Kinta",
+"vid": "vframes/xdredge/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/ipoh_townhall.jpg",
+"img": "vframes/ipoh_townhall/f0001.jpg",
 "s": 46.655,
 "e": 50.27,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Michael",
 "lic": "Public domain",
 "note": "Ipoh · Dewan Bandaran Lama",
-"xf": 0.35
+"xf": 0.35,
+"vid": "vframes/ipoh_townhall/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/xwhite_coffee_shop.jpg",
+"img": "photos16/xwhite_coffee_shop.jpg",
 "s": 50.27,
 "e": 53.899,
 "k0": {
-"z": 1.12,
-"fx": 0.475,
-"fy": 0.5
-},
-"k1": {
-"z": 1.12,
-"fx": 0.525,
-"fy": 0.5
-},
-"by": "CK Tan",
-"lic": "CC BY 3.0",
-"note": "Pekan Lama Ipoh · kedai kopi putih"
-},
-{
-"img": "photos_long/ipoh_chicken.jpg",
-"s": 53.899,
-"e": 55.38,
-"k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.15,
+"fx": 0.5,
+"fy": 0.5
+},
+"by": "CK Tan",
+"lic": "CC BY 3.0",
+"note": "Pekan Lama Ipoh · kedai kopi putih",
+"fill": true
+},
+{
+"img": "vframes/ipoh_chicken/f0001.jpg",
+"s": 53.899,
+"e": 55.38,
+"k0": {
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"k1": {
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "brown_colour",
 "lic": "CC BY 2.0",
 "note": "Ipoh · ayam tauge",
-"xf": 0.35
+"xf": 0.35,
+"vid": "vframes/ipoh_chicken/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/ipoh_coffee.jpg",
+"img": "vframes/ipoh_coffee/f0001.jpg",
 "s": 55.38,
 "e": 59.63,
 "k0": {
-"z": 1.13,
-"fx": 0.5,
-"fy": 0.5
+"z": 1.73,
+"fx": 1.0,
+"fy": 0.0
 },
 "k1": {
-"z": 1.04,
-"fx": 0.5,
-"fy": 0.5
+"z": 1.73,
+"fx": 1.0,
+"fy": 0.0
 },
 "by": "Hhaithait",
 "lic": "CC BY-SA 3.0",
-"note": "Kopi putih Ipoh"
+"note": "Kopi putih Ipoh",
+"vid": "vframes/ipoh_coffee/",
+"nf": 63,
+"rate": 0.3925
 },
 {
-"img": "photos_long/xuncle_mural.jpg",
+"img": "photos16/xuncle_mural.jpg",
 "s": 59.63,
 "e": 65.83,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.15,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Natsudragon",
 "lic": "CC BY-SA 4.0",
-"note": "Pekan Lama Ipoh · mural"
+"note": "Pekan Lama Ipoh · mural",
+"fill": true
 },
 {
-"img": "photos_long/xcave.jpg",
+"img": "photos16/xcave.jpg",
 "s": 65.83,
 "e": 68.895,
 "k0": {
-"z": 1.12,
-"fx": 0.475,
-"fy": 0.5
-},
-"k1": {
-"z": 1.12,
-"fx": 0.525,
-"fy": 0.5
-},
-"by": "Cerevisae",
-"lic": "CC BY-SA 4.0",
-"note": "Ipoh · Gua Kek Look Tong"
-},
-{
-"img": "photos_long/xincense.jpg",
-"s": 68.895,
-"e": 71.96,
-"k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.15,
+"fx": 0.5,
+"fy": 0.5
+},
+"by": "Cerevisae",
+"lic": "CC BY-SA 4.0",
+"note": "Ipoh · Gua Kek Look Tong",
+"fill": true
+},
+{
+"img": "photos16/xincense.jpg",
+"s": 68.895,
+"e": 71.96,
+"k0": {
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"k1": {
+"z": 1.15,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "shankar s.",
 "lic": "CC BY 2.0",
-"note": "Ipoh · Gua Ling Sen Tong"
+"note": "Ipoh · Gua Ling Sen Tong",
+"fill": true
 },
 {
-"img": "photos_long/kampar_station.jpg",
+"img": "vframes/kampar_station/f0001.jpg",
 "s": 71.96,
 "e": 74.08,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Slleong",
 "lic": "CC0",
-"note": "Kampar · stesen kereta api lama"
+"note": "Kampar · stesen kereta api lama",
+"vid": "vframes/kampar_station/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/kampar_sky.jpg",
+"img": "vframes/kampar_sky/f0001.jpg",
 "s": 74.08,
 "e": 76.2,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Jason Thien",
 "lic": "CC BY 2.0",
-"note": "Kampar"
+"note": "Kampar",
+"vid": "vframes/kampar_sky/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/kampar_old.jpg",
+"img": "vframes/kampar_old/f0001.jpg",
 "s": 76.2,
 "e": 79.04,
 "k0": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Marufish",
 "lic": "CC BY-SA 2.0",
-"note": "Kampar · rumah kedai lama"
+"note": "Kampar · rumah kedai lama",
+"vid": "vframes/kampar_old/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/kampar_old2.jpg",
+"img": "vframes/kampar_old2/f0001.jpg",
 "s": 79.04,
 "e": 81.88,
 "k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Marufish",
 "lic": "CC BY-SA 2.0",
-"note": "Kampar · jalan lama"
+"note": "Kampar · jalan lama",
+"vid": "vframes/kampar_old2/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/utar.jpg",
+"img": "vframes/utar/f0001.jpg",
 "s": 81.88,
 "e": 88.4,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Jason Thien",
 "lic": "CC BY 2.0",
-"note": "Kampar · UTAR"
+"note": "Kampar · UTAR",
+"vid": "vframes/utar/",
+"nf": 309,
+"rate": 1.0
 },
 {
-"img": "photos_long/tapah_station.jpg",
+"img": "vframes/tapah_station/f0001.jpg",
 "s": 88.4,
 "e": 90.513,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Slleong",
 "lic": "CC0",
-"note": "Tapah Road · stesen lama"
+"note": "Tapah Road · stesen lama",
+"vid": "vframes/tapah_station/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/stream_own.jpg",
+"img": "vframes/stream_own/f0001.jpg",
 "s": 90.513,
 "e": 93.378,
 "k0": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
 "lic": "own photo",
 "note": "anak sungai di hutan",
-"xf": 0.35
+"xf": 0.35,
+"vid": "vframes/stream_own/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/tapah_brook.jpg",
+"img": "vframes/tapah_brook/f0001.jpg",
 "s": 93.378,
 "e": 95.6,
 "k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Bernard DUPONT",
 "lic": "CC BY-SA 2.0",
 "note": "Bukit Tapah · anak sungai di hutan",
-"xf": 0.35
+"xf": 0.35,
+"vid": "vframes/tapah_brook/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/kk_bridge.jpg",
+"img": "vframes/kk_bridge/f0001.jpg",
 "s": 95.6,
 "e": 97.84,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Oldmattsally",
 "lic": "CC BY-SA 4.0",
-"note": "Kuala Kangsar · jambatan Sungai Perak"
+"note": "Kuala Kangsar · jambatan Sungai Perak",
+"vid": "vframes/kk_bridge/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/istana.jpg",
+"img": "vframes/istana/f0001.jpg",
 "s": 97.84,
 "e": 100.08,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
-"fy": 0.5
-},
-"k1": {
-"z": 1.12,
-"fx": 0.475,
-"fy": 0.5
-},
-"by": "Gerd Fahrenhorst",
-"lic": "CC BY 4.0",
-"note": "Kuala Kangsar · Istana Iskandariah"
-},
-{
-"img": "photos_long/xubudiah.jpg",
-"s": 100.08,
-"e": 101.72,
-"k0": {
-"z": 1.12,
-"fx": 0.475,
-"fy": 0.5
-},
-"k1": {
-"z": 1.12,
-"fx": 0.525,
-"fy": 0.5
-},
-"by": "Ranjith Mehenderkar",
-"lic": "CC BY-SA 4.0",
-"note": "Kuala Kangsar · Masjid Ubudiah"
-},
-{
-"img": "photos_long/xkk_evening.jpg",
-"s": 101.72,
-"e": 103.36,
-"k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"by": "Gerd Fahrenhorst",
+"lic": "CC BY 4.0",
+"note": "Kuala Kangsar · Istana Iskandariah",
+"vid": "vframes/istana/",
+"nf": 184,
+"rate": 1.0
+},
+{
+"img": "photos16/xubudiah.jpg",
+"s": 100.08,
+"e": 101.72,
+"k0": {
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"k1": {
+"z": 1.15,
+"fx": 0.5,
+"fy": 0.5
+},
+"by": "Ranjith Mehenderkar",
+"lic": "CC BY-SA 4.0",
+"note": "Kuala Kangsar · Masjid Ubudiah",
+"fill": true
+},
+{
+"img": "photos16/xkk_evening.jpg",
+"s": 101.72,
+"e": 103.36,
+"k0": {
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"k1": {
+"z": 1.15,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Muqree",
 "lic": "CC BY-SA 4.0",
-"note": "Kuala Kangsar · senja"
+"note": "Kuala Kangsar · senja",
+"fill": true
 },
 {
-"img": "photos_long/labu_potter.jpg",
+"img": "vframes/labu_potter/f0001.jpg",
 "s": 103.36,
 "e": 106.025,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Mszf 92",
 "lic": "CC BY-SA 4.0",
-"note": "Kuala Kangsar · membuat labu sayong"
+"note": "Kuala Kangsar · membuat labu sayong",
+"vid": "vframes/labu_potter/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/labu_black.jpg",
+"img": "vframes/labu_black/f0001.jpg",
 "s": 106.025,
 "e": 108.69,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
-"fy": 0.5
-},
-"k1": {
-"z": 1.12,
-"fx": 0.475,
-"fy": 0.5
-},
-"by": "Wikismktm",
-"lic": "CC BY-SA 4.0",
-"note": "Kuala Kangsar · labu sayong"
-},
-{
-"img": "photos_long/lenggong_valley.jpg",
-"s": 108.69,
-"e": 113.22,
-"k0": {
-"z": 1.12,
-"fx": 0.475,
-"fy": 0.5
-},
-"k1": {
-"z": 1.12,
-"fx": 0.525,
-"fy": 0.5
-},
-"by": "Wiki Farazi",
-"lic": "CC0",
-"note": "Lembah Lenggong"
-},
-{
-"img": "photos_long/lenggong_town.jpg",
-"s": 113.22,
-"e": 117.75,
-"k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"by": "Wikismktm",
+"lic": "CC BY-SA 4.0",
+"note": "Kuala Kangsar · labu sayong",
+"vid": "vframes/labu_black/",
+"nf": 184,
+"rate": 1.0
+},
+{
+"img": "vframes/lenggong_valley/f0001.jpg",
+"s": 108.69,
+"e": 113.22,
+"k0": {
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"k1": {
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"by": "Wiki Farazi",
+"lic": "CC0",
+"note": "Lembah Lenggong",
+"vid": "vframes/lenggong_valley/",
+"nf": 184,
+"rate": 1.0
+},
+{
+"img": "vframes/lenggong_town/f0001.jpg",
+"s": 113.22,
+"e": 117.75,
+"k0": {
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"k1": {
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "*angys*",
 "lic": "CC BY-SA 4.0",
-"note": "Pekan Lenggong"
+"note": "Pekan Lenggong",
+"vid": "vframes/lenggong_town/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/xbelum.jpg",
+"img": "vframes/xbelum/f0001.jpg",
 "s": 117.75,
 "e": 119.99,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Ckpixel",
 "lic": "CC BY-SA 4.0",
-"note": "Hutan Diraja Belum"
+"note": "Hutan Diraja Belum",
+"vid": "vframes/xbelum/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/belum_river.jpg",
+"img": "vframes/belum_river/f0001.jpg",
 "s": 119.99,
 "e": 122.23,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
-"fy": 0.5
-},
-"k1": {
-"z": 1.12,
-"fx": 0.475,
-"fy": 0.5
-},
-"by": "Adznee Abas",
-"lic": "CC BY 2.0",
-"note": "Hutan Diraja Belum · sungai"
-},
-{
-"img": "photos_long/xtaiping_mist.jpg",
-"s": 122.23,
-"e": 124.39,
-"k0": {
-"z": 1.12,
-"fx": 0.475,
-"fy": 0.5
-},
-"k1": {
-"z": 1.12,
-"fx": 0.525,
-"fy": 0.5
-},
-"by": "Photo Dharma",
-"lic": "CC BY 2.0",
-"note": "Taman Tasik Taiping"
-},
-{
-"img": "photos_long/taiping_town.jpg",
-"s": 124.39,
-"e": 126.55,
-"k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"by": "Adznee Abas",
+"lic": "CC BY 2.0",
+"note": "Hutan Diraja Belum · sungai",
+"vid": "vframes/belum_river/",
+"nf": 184,
+"rate": 1.0
+},
+{
+"img": "photos16/xtaiping_mist.jpg",
+"s": 122.23,
+"e": 124.39,
+"k0": {
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"k1": {
+"z": 1.15,
+"fx": 0.5,
+"fy": 0.5
+},
+"by": "Photo Dharma",
+"lic": "CC BY 2.0",
+"note": "Taman Tasik Taiping",
+"fill": true
+},
+{
+"img": "vframes/taiping_town/f0001.jpg",
+"s": 124.39,
+"e": 126.55,
+"k0": {
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"k1": {
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Slleong",
 "lic": "CC0",
-"note": "Bandar Taiping"
+"note": "Bandar Taiping",
+"vid": "vframes/taiping_town/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/taiping_lake.jpg",
+"img": "vframes/taiping_lake/f0001.jpg",
 "s": 126.55,
 "e": 128.865,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "hams Nocete",
 "lic": "CC BY-SA 2.0",
-"note": "Taman Tasik Taiping"
+"note": "Taman Tasik Taiping",
+"vid": "vframes/taiping_lake/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/taiping_raintree.jpg",
+"img": "vframes/taiping_raintree/f0001.jpg",
 "s": 128.865,
 "e": 131.18,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
-"fy": 0.5
-},
-"k1": {
-"z": 1.12,
-"fx": 0.475,
-"fy": 0.5
-},
-"by": "Slleong",
-"lic": "CC0",
-"note": "Taman Tasik Taiping · pokok hujan"
-},
-{
-"img": "photos_long/taiping_oldstation.jpg",
-"s": 131.18,
-"e": 133.955,
-"k0": {
-"z": 1.12,
-"fx": 0.475,
-"fy": 0.5
-},
-"k1": {
-"z": 1.12,
-"fx": 0.525,
-"fy": 0.5
-},
-"by": "*angys*",
-"lic": "CC BY-SA 4.0",
-"note": "Taiping · stesen kereta api lama (1885)"
-},
-{
-"img": "photos_long/perak_museum.jpg",
-"s": 133.955,
-"e": 136.73,
-"k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"by": "Slleong",
+"lic": "CC0",
+"note": "Taman Tasik Taiping · pokok hujan",
+"vid": "vframes/taiping_raintree/",
+"nf": 184,
+"rate": 1.0
+},
+{
+"img": "vframes/taiping_oldstation/f0001.jpg",
+"s": 131.18,
+"e": 133.955,
+"k0": {
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"k1": {
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"by": "*angys*",
+"lic": "CC BY-SA 4.0",
+"note": "Taiping · stesen kereta api lama (1885)",
+"vid": "vframes/taiping_oldstation/",
+"nf": 184,
+"rate": 1.0
+},
+{
+"img": "vframes/perak_museum/f0001.jpg",
+"s": 133.955,
+"e": 136.73,
+"k0": {
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"k1": {
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Marufish",
 "lic": "CC BY-SA 2.0",
-"note": "Taiping · Muzium Perak"
+"note": "Taiping · Muzium Perak",
+"vid": "vframes/perak_museum/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/portweld_sign.jpg",
+"img": "vframes/portweld_sign/f0001.jpg",
 "s": 136.73,
 "e": 140.44,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Slleong",
 "lic": "CC0",
-"note": "Kuala Sepetang · papan stesen lama Port Weld"
+"note": "Kuala Sepetang · papan stesen lama Port Weld",
+"vid": "vframes/portweld_sign/",
+"nf": 184,
+"rate": 1.0
 },
 {
 "img": "vframes/v_kelong/f0001.jpg",
@@ -1417,59 +1557,68 @@ const SHOTS = [
 "rate": 1.0
 },
 {
-"img": "photos_long/sepetang_boats.jpg",
+"img": "vframes/sepetang_boats/f0001.jpg",
 "s": 143.359,
 "e": 146.67,
 "k0": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Slleong",
 "lic": "CC0",
 "note": "Kuala Sepetang · bot nelayan",
-"xf": 0.35
+"xf": 0.35,
+"vid": "vframes/sepetang_boats/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/charcoal_kiln.jpg",
+"img": "vframes/charcoal_kiln/f0001.jpg",
 "s": 146.67,
 "e": 149.37,
 "k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "udeyismail",
 "lic": "CC BY-SA 2.0",
-"note": "Kuala Sepetang · dalam dapur arang"
+"note": "Kuala Sepetang · dalam dapur arang",
+"vid": "vframes/charcoal_kiln/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/charcoal_smoke.jpg",
+"img": "vframes/charcoal_smoke/f0001.jpg",
 "s": 149.37,
 "e": 152.07,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "udeyismail",
 "lic": "CC BY-SA 2.0",
-"note": "Kuala Sepetang · kilang arang"
+"note": "Kuala Sepetang · kilang arang",
+"vid": "vframes/charcoal_smoke/",
+"nf": 184,
+"rate": 1.0
 },
 {
 "img": "vframes/v_boatride/f0001.jpg",
@@ -1493,42 +1642,47 @@ const SHOTS = [
 "rate": 1.0
 },
 {
-"img": "photos_long/dolphin.jpg",
+"img": "vframes/dolphin/f0001.jpg",
 "s": 154.21,
 "e": 156.65,
 "k0": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Chem7",
 "lic": "CC BY 2.0",
 "note": "ikan lumba-lumba",
 "xf": 0.35,
-"maxup": 1.5
+"vid": "vframes/dolphin/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/remis_road.jpg",
+"img": "vframes/remis_road/f0001.jpg",
 "s": 156.65,
 "e": 160.428,
 "k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Wiki Farazi",
 "lic": "CC0",
-"note": "Pantai Remis"
+"note": "Pantai Remis",
+"vid": "vframes/remis_road/",
+"nf": 184,
+"rate": 1.0
 },
 {
 "img": "vframes/v_boats/f0001.jpg",
@@ -1553,40 +1707,46 @@ const SHOTS = [
 "rate": 1.0
 },
 {
-"img": "photos_long/remis_road2.jpg",
+"img": "vframes/remis_road2/f0001.jpg",
 "s": 162.62,
 "e": 169.31,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Wiki Farazi",
 "lic": "CC0",
-"note": "Pantai Remis"
+"note": "Pantai Remis",
+"vid": "vframes/remis_road2/",
+"nf": 309,
+"rate": 1.0
 },
 {
-"img": "photos_long/kurau_dawn.jpg",
+"img": "vframes/kurau_dawn/f0001.jpg",
 "s": 169.31,
 "e": 172.094,
 "k0": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Serpicozaure",
 "lic": "CC BY-SA 4.0",
-"note": "Kuala Kurau · waktu subuh"
+"note": "Kuala Kurau · waktu subuh",
+"vid": "vframes/kurau_dawn/",
+"nf": 184,
+"rate": 1.0
 },
 {
 "img": "vframes/v_fish/f0001.jpg",
@@ -1611,842 +1771,966 @@ const SHOTS = [
 "rate": 1.0
 },
 {
-"img": "photos_long/crab_own2.jpg",
+"img": "vframes/crab_own2/f0001.jpg",
 "s": 174.58,
 "e": 177.888,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
 "lic": "own photo",
-"note": "ketam periuk tanah"
+"note": "ketam periuk tanah",
+"vid": "vframes/crab_own2/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/crab_steamed.jpg",
+"img": "photos16/crab_steamed.jpg",
 "s": 177.888,
 "e": 178.657,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.15,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Lilblackdog29",
 "lic": "CC BY-SA 4.0",
 "note": "ketam kukus",
-"xf": 0.35
+"xf": 0.35,
+"fill": true
 },
 {
-"img": "photos_long/crab_own1.jpg",
+"img": "vframes/crab_own1/f0001.jpg",
 "s": 178.657,
 "e": 180.213,
 "k0": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
 "lic": "own photo",
 "note": "ketam masak cili",
-"xf": 0.35
+"xf": 0.35,
+"vid": "vframes/crab_own1/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/crab_beehoon.jpg",
+"img": "vframes/crab_beehoon/f0001.jpg",
 "s": 180.213,
 "e": 183.06,
 "k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
 "lic": "own photo",
 "note": "Bihun goreng ketam",
-"xf": 0.35
+"xf": 0.35,
+"vid": "vframes/crab_beehoon/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/temple_sunset.jpg",
+"img": "vframes/temple_sunset/f0001.jpg",
 "s": 183.06,
 "e": 185.95,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
 "lic": "own photo",
-"note": "Pantai Remis · Tokong Hian Thian Siang Tee"
+"note": "Pantai Remis · Tokong Hian Thian Siang Tee",
+"vid": "vframes/temple_sunset/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/temple_night.jpg",
+"img": "vframes/temple_night/f0001.jpg",
 "s": 185.95,
 "e": 188.84,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
 "lic": "own photo",
-"note": "Pantai Remis · Tokong Hian Thian Siang Tee · malam"
+"note": "Pantai Remis · Tokong Hian Thian Siang Tee · malam",
+"vid": "vframes/temple_night/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/remis_road2.jpg",
+"img": "vframes/remis_road2/f0001.jpg",
 "s": 188.84,
 "e": 190.555,
 "k0": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Wiki Farazi",
 "lic": "CC0",
-"note": "Pantai Remis"
+"note": "Pantai Remis",
+"vid": "vframes/remis_road2/",
+"nf": 309,
+"rate": 1.0
 },
 {
-"img": "photos_long/remis_street.jpg",
+"img": "vframes/remis_street/f0001.jpg",
 "s": 190.555,
 "e": 192.205,
 "k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Wiki Farazi",
 "lic": "CC0",
 "note": "Pantai Remis · jalan utama",
-"xf": 0.35
+"xf": 0.35,
+"vid": "vframes/remis_street/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/remis_school.jpg",
+"img": "photos16/remis_school.jpg",
 "s": 192.205,
 "e": 192.929,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.15,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Wiki Farazi",
 "lic": "CC0",
 "note": "Pantai Remis · SJKC Tit Bin",
-"xf": 0.35
+"xf": 0.35,
+"fill": true
 },
 {
-"img": "photos_long/remis_hawker.jpg",
+"img": "vframes/remis_hawker/f0001.jpg",
 "s": 192.929,
 "e": 194.528,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "*angys*",
 "lic": "CC BY-SA 4.0",
 "note": "Pantai Remis · tapak penjaja",
-"xf": 0.35
+"xf": 0.35,
+"vid": "vframes/remis_hawker/",
+"nf": 83,
+"rate": 1.0
 },
 {
-"img": "photos_long/temple_festival.jpg",
+"img": "vframes/temple_festival/f0001.jpg",
 "s": 194.528,
 "e": 198.14,
 "k0": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
 "lic": "own photo",
 "note": "Pantai Remis · malam perarakan",
-"xf": 0.35
+"xf": 0.35,
+"vid": "vframes/temple_festival/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/segari_beach.jpg",
+"img": "vframes/segari_beach/f0001.jpg",
 "s": 198.14,
 "e": 201.19,
 "k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Wiki Farazi",
 "lic": "CC0",
-"note": "Segari · Pantai Pasir Panjang"
+"note": "Segari · Pantai Pasir Panjang",
+"vid": "vframes/segari_beach/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/turtle_big.jpg",
+"img": "photos16/turtle_big.jpg",
 "s": 201.19,
 "e": 204.24,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.15,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
 "lic": "own photo",
-"note": "Segari · Pusat Penyu"
+"note": "Segari · Pusat Penyu",
+"fill": true
 },
 {
-"img": "photos_long/pkpp_sign.jpg",
+"img": "vframes/pkpp_sign/f0001.jpg",
 "s": 204.24,
 "e": 206.503,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Wiki Farazi",
 "lic": "CC0",
-"note": "Segari · Pusat Konservasi dan Penerangan Penyu"
+"note": "Segari · Pusat Konservasi dan Penerangan Penyu",
+"vid": "vframes/pkpp_sign/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/turtle_tank.jpg",
+"img": "photos16/turtle_tank.jpg",
 "s": 206.503,
 "e": 208.767,
 "k0": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.15,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
 "lic": "own photo",
-"note": "Segari · anak penyu di kolam"
+"note": "Segari · anak penyu di kolam",
+"fill": true
 },
 {
-"img": "photos_long/turtle_kids.jpg",
+"img": "vframes/turtle_kids/f0001.jpg",
 "s": 208.767,
 "e": 211.03,
 "k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
 "lic": "own photo",
-"note": "Segari · Pusat Penyu"
+"note": "Segari · Pusat Penyu",
+"vid": "vframes/turtle_kids/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/sitiawan_sign.jpg",
+"img": "vframes/sitiawan_sign/f0001.jpg",
 "s": 211.03,
 "e": 223.18,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Wiki Farazi",
 "lic": "CC0",
-"note": "Sitiawan"
+"note": "Sitiawan",
+"vid": "vframes/sitiawan_sign/",
+"nf": 309,
+"rate": 0.7774
 },
 {
-"img": "photos_long/sitiawan_1938.jpg",
+"img": "vframes/sitiawan_1938/f0001.jpg",
 "s": 223.18,
 "e": 230.07,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Ongseokkim01",
 "lic": "CC BY-SA 3.0",
-"note": "Sitiawan · 1938"
+"note": "Sitiawan · 1938",
+"vid": "vframes/sitiawan_1938/",
+"nf": 309,
+"rate": 1.0
 },
 {
-"img": "photos_long/sitiawan_street.jpg",
+"img": "photos16/sitiawan_street.jpg",
 "s": 230.07,
 "e": 234.64,
 "k0": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.15,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Wiki Farazi",
 "lic": "CC0",
-"note": "Sitiawan"
+"note": "Sitiawan",
+"fill": true
 },
 {
-"img": "photos_long/redwine_own.jpg",
+"img": "vframes/redwine_own/f0001.jpg",
 "s": 234.64,
 "e": 239.21,
 "k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
 "lic": "own photo",
-"note": "Mi suah wain merah"
+"note": "Mi suah wain merah",
+"vid": "vframes/redwine_own/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/tpk_temple.jpg",
+"img": "vframes/tpk_temple/f0001.jpg",
 "s": 239.21,
 "e": 241.29,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Photo Dharma",
 "lic": "CC BY 2.0",
-"note": "Manjung · tokong Tua Pek Kong, Pasir Panjang"
+"note": "Manjung · tokong Tua Pek Kong, Pasir Panjang",
+"vid": "vframes/tpk_temple/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/tpk_statues.jpg",
+"img": "photos16/tpk_statues.jpg",
 "s": 241.29,
 "e": 243.37,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.15,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Photo Dharma",
 "lic": "CC BY 2.0",
-"note": "Manjung · Ping Sien Si, Pasir Panjang"
+"note": "Manjung · Ping Sien Si, Pasir Panjang",
+"fill": true
 },
 {
-"img": "photos_long/navy_base.jpg",
+"img": "vframes/navy_base/f0001.jpg",
 "s": 243.37,
 "e": 245.803,
 "k0": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Hiroki.loh.st",
 "lic": "CC BY-SA 4.0",
-"note": "Lumut · pangkalan TLDM waktu pagi"
+"note": "Lumut · pangkalan TLDM waktu pagi",
+"vid": "vframes/navy_base/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/navy_kasturi.jpg",
+"img": "vframes/navy_kasturi/f0001.jpg",
 "s": 245.803,
 "e": 248.237,
 "k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Hiroki.loh.st",
 "lic": "CC BY-SA 4.0",
-"note": "Pangkalan TLDM Lumut · kapal perang"
+"note": "Pangkalan TLDM Lumut · kapal perang",
+"vid": "vframes/navy_kasturi/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/navy_openday.jpg",
+"img": "vframes/navy_openday/f0001.jpg",
 "s": 248.237,
 "e": 250.67,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Hiroki.loh.st",
 "lic": "CC BY-SA 4.0",
-"note": "Pangkalan TLDM Lumut · hari terbuka"
+"note": "Pangkalan TLDM Lumut · hari terbuka",
+"vid": "vframes/navy_openday/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/lumut_ferry.jpg",
+"img": "vframes/lumut_ferry/f0001.jpg",
 "s": 250.67,
 "e": 252.157,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Ahmad Saiful Bahri",
 "lic": "CC BY 3.0",
-"note": "Lumut · feri ke Pulau Pangkor"
+"note": "Lumut · feri ke Pulau Pangkor",
+"vid": "vframes/lumut_ferry/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/lumut_jetty.jpg",
+"img": "vframes/lumut_jetty/f0001.jpg",
 "s": 252.157,
 "e": 253.643,
 "k0": {
-"z": 1.12,
-"fx": 0.475,
-"fy": 0.5
-},
-"k1": {
-"z": 1.12,
-"fx": 0.525,
-"fy": 0.5
-},
-"by": "---=XEON=---",
-"lic": "CC BY 3.0",
-"note": "Lumut · jeti feri"
-},
-{
-"img": "photos_long/marina.jpg",
-"s": 253.643,
-"e": 255.13,
-"k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"by": "---=XEON=---",
+"lic": "CC BY 3.0",
+"note": "Lumut · jeti feri",
+"vid": "vframes/lumut_jetty/",
+"nf": 184,
+"rate": 1.0
+},
+{
+"img": "vframes/marina/f0001.jpg",
+"s": 253.643,
+"e": 255.13,
+"k0": {
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"k1": {
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
 "lic": "own photo",
-"note": "Marina Island · marina"
+"note": "Marina Island · marina",
+"vid": "vframes/marina/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/pangkor_aerial.jpg",
+"img": "vframes/pangkor_aerial/f0001.jpg",
 "s": 255.13,
 "e": 263.76,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Cmglee",
 "lic": "CC BY-SA 4.0",
-"note": "Pulau Pangkor dan Lumut · dari udara"
+"note": "Pulau Pangkor dan Lumut · dari udara",
+"vid": "vframes/pangkor_aerial/",
+"nf": 309,
+"rate": 1.0
 },
 {
-"img": "photos_long/pk_drying2.jpg",
+"img": "vframes/pk_drying2/f0001.jpg",
 "s": 263.76,
 "e": 266.625,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Arne Müseler",
 "lic": "CC BY-SA 3.0 de",
-"note": "Pulau Pangkor · menjemur ikan"
+"note": "Pulau Pangkor · menjemur ikan",
+"vid": "vframes/pk_drying2/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/pk_drying.jpg",
+"img": "vframes/pk_drying/f0001.jpg",
 "s": 266.625,
 "e": 269.49,
 "k0": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Arne Müseler",
 "lic": "CC BY-SA 3.0 de",
-"note": "Pulau Pangkor · memproses ikan"
+"note": "Pulau Pangkor · memproses ikan",
+"vid": "vframes/pk_drying/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/flk1.jpg",
+"img": "vframes/flk1/f0001.jpg",
 "s": 269.49,
 "e": 271.67,
 "k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Arne Müseler",
 "lic": "CC BY-SA 3.0 de",
-"note": "Pulau Pangkor · Kuil Foo Lin Kong"
+"note": "Pulau Pangkor · Kuil Foo Lin Kong",
+"vid": "vframes/flk1/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/flk4.jpg",
+"img": "vframes/flk4/f0001.jpg",
 "s": 271.67,
 "e": 273.85,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Arne Müseler",
 "lic": "CC BY-SA 3.0 de",
-"note": "Pulau Pangkor · Kuil Foo Lin Kong"
+"note": "Pulau Pangkor · Kuil Foo Lin Kong",
+"vid": "vframes/flk4/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/pangkor_boats.jpg",
+"img": "vframes/pangkor_boats/f0001.jpg",
 "s": 273.85,
 "e": 276.71,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Michael",
 "lic": "Public domain",
-"note": "Pulau Pangkor · bot nelayan"
+"note": "Pulau Pangkor · bot nelayan",
+"vid": "vframes/pangkor_boats/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/xpangkor_sunset.jpg",
+"img": "vframes/xpangkor_sunset/f0001.jpg",
 "s": 276.71,
 "e": 279.57,
 "k0": {
-"z": 1.12,
-"fx": 0.475,
-"fy": 0.5
-},
-"k1": {
-"z": 1.12,
-"fx": 0.525,
-"fy": 0.5
-},
-"by": "ogwen",
-"lic": "CC BY-SA 3.0",
-"note": "Pulau Pangkor · matahari terbenam"
-},
-{
-"img": "photos_long/telok_tower.jpg",
-"s": 279.57,
-"e": 286.4,
-"k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"by": "ogwen",
+"lic": "CC BY-SA 3.0",
+"note": "Pulau Pangkor · matahari terbenam",
+"vid": "vframes/xpangkor_sunset/",
+"nf": 184,
+"rate": 1.0
+},
+{
+"img": "vframes/telok_tower/f0001.jpg",
+"s": 279.57,
+"e": 286.4,
+"k0": {
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"k1": {
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Williamtklee",
 "lic": "CC BY-SA 4.0",
-"note": "Menara Condong Teluk Intan"
+"note": "Menara Condong Teluk Intan",
+"vid": "vframes/telok_tower/",
+"nf": 309,
+"rate": 1.0
 },
 {
-"img": "photos_long/coffee_cup.jpg",
+"img": "vframes/coffee_cup/f0001.jpg",
 "s": 286.4,
 "e": 290.123,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Sharon Hahn Darlin",
 "lic": "CC BY 2.0",
-"note": "Ipoh · kopi putih"
+"note": "Ipoh · kopi putih",
+"vid": "vframes/coffee_cup/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/salt_chicken.jpg",
+"img": "vframes/salt_chicken/f0001.jpg",
 "s": 290.123,
 "e": 291.075,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Franchin at English Wikipedia",
 "lic": "CC BY 2.5",
 "note": "ayam garam",
-"xf": 0.35
+"xf": 0.35,
+"vid": "vframes/salt_chicken/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/pomelo.jpg",
+"img": "vframes/pomelo/f0001.jpg",
 "s": 291.075,
 "e": 292.33,
 "k0": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "AyyanD",
 "lic": "CC BY-SA 4.0",
 "note": "Perak · gerai limau bali",
-"xf": 0.35
+"xf": 0.35,
+"vid": "vframes/pomelo/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/durian_pile.jpg",
+"img": "vframes/durian_pile/f0001.jpg",
 "s": 292.33,
 "e": 297.345,
 "k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "kallerna",
 "lic": "CC BY-SA 4.0",
-"note": "Durian Musang King"
+"note": "Durian Musang King",
+"vid": "vframes/durian_pile/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/durian_mk_own.jpg",
+"img": "vframes/durian_mk_own/f0001.jpg",
 "s": 297.345,
 "e": 300.14,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
 "lic": "own photo",
 "note": "Durian Musang King",
-"xf": 0.35
+"xf": 0.35,
+"vid": "vframes/durian_mk_own/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/nest_raw.jpg",
+"img": "photos16/nest_raw.jpg",
 "s": 300.14,
 "e": 303.87,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.15,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
 "lic": "own photo",
-"note": "sarang di rumah burung walit"
+"note": "sarang di rumah burung walit",
+"fill": true
 },
 {
-"img": "photos_long/nest_cleaning.jpg",
+"img": "vframes/nest_cleaning/f0001.jpg",
 "s": 303.87,
 "e": 307.6,
 "k0": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
 "lic": "own photo",
-"note": "membersihkan sarang burung"
+"note": "membersihkan sarang burung",
+"vid": "vframes/nest_cleaning/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/nest_clean.jpg",
+"img": "vframes/nest_clean/f0001.jpg",
 "s": 307.6,
 "e": 311.33,
 "k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
 "lic": "own photo",
-"note": "sarang burung yang bersih"
+"note": "sarang burung yang bersih",
+"vid": "vframes/nest_clean/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/xkids_1976.jpg",
+"img": "vframes/xkids_1976/f0001.jpg",
 "s": 311.33,
 "e": 317.15,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Wilford Peloquin",
 "lic": "CC BY 2.0",
-"note": "1976 · Pulau Pangkor"
+"note": "1976 · Pulau Pangkor",
+"vid": "vframes/xkids_1976/",
+"nf": 184,
+"rate": 0.8863
 },
 {
-"img": "photos_long/pk_shop.jpg",
+"img": "vframes/pk_shop/f0001.jpg",
 "s": 317.15,
 "e": 321.57,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Arne Müseler",
 "lic": "CC BY-SA 3.0 de",
-"note": "Pulau Pangkor · kedai ikan kering"
+"note": "Pulau Pangkor · kedai ikan kering",
+"vid": "vframes/pk_shop/",
+"nf": 184,
+"rate": 1.0
 },
 {
 "img": "vframes/v_feast1/f0001.jpg",
@@ -2470,97 +2754,108 @@ const SHOTS = [
 "rate": 1.0
 },
 {
-"img": "photos_long/xubudiah.jpg",
+"img": "photos16/xubudiah.jpg",
 "s": 322.96,
 "e": 324.779,
 "k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.15,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Ranjith Mehenderkar",
 "lic": "CC BY-SA 4.0",
-"note": "Kuala Kangsar · Masjid Ubudiah"
+"note": "Kuala Kangsar · Masjid Ubudiah",
+"fill": true
 },
 {
-"img": "photos_long/sjkc_chungcheng.jpg",
+"img": "vframes/sjkc_chungcheng/f0001.jpg",
 "s": 324.779,
 "e": 325.483,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Wiki Farazi",
 "lic": "CC0",
 "note": "Sitiawan · SJKC Chung Cheng",
-"xf": 0.35
+"xf": 0.35,
+"vid": "vframes/sjkc_chungcheng/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/bananaleaf.jpg",
+"img": "vframes/bananaleaf/f0001.jpg",
 "s": 325.483,
 "e": 326.123,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
 "lic": "own photo",
 "note": "nasi daun pisang",
-"xf": 0.35
+"xf": 0.35,
+"vid": "vframes/bananaleaf/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/xparade.jpg",
+"img": "photos16/xparade.jpg",
 "s": 326.123,
 "e": 328.18,
 "k0": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.15,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "hams Nocete",
 "lic": "CC BY-SA 2.0",
 "note": "Ipoh · Perarakan Budaya 2017",
-"xf": 0.35
+"xf": 0.35,
+"fill": true
 },
 {
-"img": "photos_long/xnight_market.jpg",
+"img": "vframes/xnight_market/f0001.jpg",
 "s": 328.18,
 "e": 330.547,
 "k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Insankerdilmahubersuara1993",
 "lic": "CC BY-SA 4.0",
-"note": "Ipoh · pasar malam"
+"note": "Ipoh · pasar malam",
+"vid": "vframes/xnight_market/",
+"nf": 184,
+"rate": 1.0
 },
 {
 "img": "vframes/v_feast2/f0001.jpg",
@@ -2585,114 +2880,126 @@ const SHOTS = [
 "rate": 1.0
 },
 {
-"img": "photos_long/kurau_stall.jpg",
+"img": "vframes/kurau_stall/f0001.jpg",
 "s": 332.8,
 "e": 335.7,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
-"fy": 0.5
-},
-"k1": {
-"z": 1.12,
-"fx": 0.475,
-"fy": 0.5
-},
-"by": "Nur Amin Jamaludin",
-"lic": "CC BY-SA 4.0",
-"note": "Kuala Kurau · gerai ayam goreng"
-},
-{
-"img": "photos_long/xlimestone.jpg",
-"s": 335.7,
-"e": 337.283,
-"k0": {
-"z": 1.12,
-"fx": 0.475,
-"fy": 0.5
-},
-"k1": {
-"z": 1.12,
-"fx": 0.525,
-"fy": 0.5
-},
-"by": "Aczoom20",
-"lic": "CC BY-SA 4.0",
-"note": "Ipoh · bukit batu kapur"
-},
-{
-"img": "photos_long/pangkor_aerial.jpg",
-"s": 337.283,
-"e": 338.39,
-"k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"by": "Nur Amin Jamaludin",
+"lic": "CC BY-SA 4.0",
+"note": "Kuala Kurau · gerai ayam goreng",
+"vid": "vframes/kurau_stall/",
+"nf": 184,
+"rate": 1.0
+},
+{
+"img": "photos16/xlimestone.jpg",
+"s": 335.7,
+"e": 337.283,
+"k0": {
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"k1": {
+"z": 1.15,
+"fx": 0.5,
+"fy": 0.5
+},
+"by": "Aczoom20",
+"lic": "CC BY-SA 4.0",
+"note": "Ipoh · bukit batu kapur",
+"fill": true
+},
+{
+"img": "vframes/pangkor_aerial/f0001.jpg",
+"s": 337.283,
+"e": 338.39,
+"k0": {
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"k1": {
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Cmglee",
 "lic": "CC BY-SA 4.0",
 "note": "Pulau Pangkor dan Lumut · dari udara",
-"xf": 0.35
+"xf": 0.35,
+"vid": "vframes/pangkor_aerial/",
+"nf": 309,
+"rate": 1.0
 },
 {
-"img": "photos_long/xhawker_1976.jpg",
+"img": "photos16/xhawker_1976.jpg",
 "s": 338.39,
 "e": 340.14,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.15,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Wilford Peloquin",
 "lic": "CC BY 2.0",
 "note": "1976 · gerai penjaja, Pulau Pangkor",
-"xf": 0.35
+"xf": 0.35,
+"fill": true
 },
 {
-"img": "photos_long/xipoh_dawn.jpg",
+"img": "vframes/xipoh_dawn/f0001.jpg",
 "s": 340.14,
 "e": 344.44,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Su Siock Ching",
 "lic": "CC BY-SA 4.0",
-"note": "Ipoh"
+"note": "Ipoh",
+"vid": "vframes/xipoh_dawn/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/xstation_night.jpg",
+"img": "photos16/xstation_night.jpg",
 "s": 344.44,
 "e": 345.949,
 "k0": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.15,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Leonardo0511",
 "lic": "CC BY-SA 4.0",
-"note": "Stesen Kereta Api Ipoh"
+"note": "Stesen Kereta Api Ipoh",
+"fill": true
 },
 {
 "img": "vframes/v_fireworks/f0001.jpg",

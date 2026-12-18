@@ -1,8 +1,8 @@
 # 霹雳长片 · 照片与资料来源 / Sumber gambar
 
-`uwin-perak-long-zh.mp4`（华语）和 `uwin-perak-long-ms.mp4`（马来语）里的照片全部是真实照片：19 张由 UWIN TRAVEL 提供，84 张来自 Wikimedia Commons，按各自的授权使用。片中画面只标地点（老照片加年份），不写摄影师名字。CC BY / CC BY-SA 授权要求署名：发视频时，把 `PHOTO_CREDITS_CAPTION.txt` 里的名单贴在文字说明里。
+`uwin-perak-long-zh.mp4`（华语）和 `uwin-perak-long-ms.mp4`（马来语）里的画面全部来自真实的照片和视频：24 段视频或照片由 UWIN TRAVEL 提供，84 张照片来自 Wikimedia Commons，按各自的授权使用。大部分照片用 AI 图生视频（image-to-video）做成了几秒的动态镜头。片中画面只标地点（老照片加年份），不写摄影师名字。CC BY / CC BY-SA 授权要求署名：发视频时，把 `PHOTO_CREDITS_CAPTION.txt` 里的名单贴在文字说明里。
 
-Semua gambar dalam video ini ialah foto sebenar: 19 daripada UWIN TRAVEL, 84 dari Wikimedia Commons, digunakan mengikut lesen masing-masing. Nama jurugambar tidak dipaparkan dalam video; tampal senarai dalam `PHOTO_CREDITS_CAPTION.txt` pada kapsyen semasa memuat naik.
+Semua visual dalam video ini berasaskan foto dan video sebenar: 24 daripada UWIN TRAVEL, 84 foto dari Wikimedia Commons, digunakan mengikut lesen masing-masing. Kebanyakan foto dijadikan klip bergerak beberapa saat dengan AI (image-to-video). Nama jurugambar tidak dipaparkan dalam video; tampal senarai dalam `PHOTO_CREDITS_CAPTION.txt` pada kapsyen semasa memuat naik.
 
 ## Wikimedia Commons
 
@@ -29,6 +29,7 @@ Semua gambar dalam video ini ialah foto sebenar: 19 daripada UWIN TRAVEL, 84 dar
 | 凯利古堡 · 里面 / Istana Kellie · bahagian dalam | [Kellie's Castle interior - Ipoh.jpg](https://commons.wikimedia.org/wiki/File:Kellie%27s_Castle_interior_-_Ipoh.jpg) | Graystravels | CC BY-SA 4.0 |
 | 怡保 · 旧市政厅 / Ipoh · Dewan Bandaran Lama | [Old Ipoh Town Hall.jpg](https://commons.wikimedia.org/wiki/File:Old_Ipoh_Town_Hall.jpg) | Michael | Public domain |
 | 怡保旧街场 · 白咖啡老店 / Pekan Lama Ipoh · kedai kopi putih | [Ipoh Famous White Coffee - panoramio.jpg](https://commons.wikimedia.org/wiki/File:Ipoh_Famous_White_Coffee_-_panoramio.jpg) | CK Tan | CC BY 3.0 |
+| 怡保 · 芽菜鸡 / Ipoh · ayam tauge | [Ipoh Chicken.jpg](https://commons.wikimedia.org/wiki/File:Ipoh_Chicken.jpg) | brown_colour | CC BY 2.0 |
 | 怡保白咖啡 / Kopi putih Ipoh | [IpohWhiteCoffee..jpg](https://commons.wikimedia.org/wiki/File:IpohWhiteCoffee..jpg) | Hhaithait | CC BY-SA 3.0 |
 | 怡保旧街场 · 壁画 / Pekan Lama Ipoh · mural | [Old Uncle with White Coffee.jpg](https://commons.wikimedia.org/wiki/File:Old_Uncle_with_White_Coffee.jpg) | Natsudragon | CC BY-SA 4.0 |
 | 怡保 · 灵仙岩 / Ipoh · Gua Ling Sen Tong | [Taoist prayer doodads and offerings inside Ipoh's Ling Sen Tong cave temple (53472204814).jpg](https://commons.wikimedia.org/wiki/File:Taoist_prayer_doodads_and_offerings_inside_Ipoh%27s_Ling_Sen_Tong_cave_temple_(53472204814).jpg) | shankar s. | CC BY 2.0 |
@@ -37,6 +38,7 @@ Semua gambar dalam video ini ialah foto sebenar: 19 daripada UWIN TRAVEL, 84 dar
 | 金宝 · 老街店屋 / Kampar · rumah kedai lama | [Kampar, Perak (6066584403).jpg](https://commons.wikimedia.org/wiki/File:Kampar%2C_Perak_(6066584403).jpg) | Marufish | CC BY-SA 2.0 |
 | 金宝 · 老街 / Kampar · jalan lama | [Kampar, Perak (6066589851).jpg](https://commons.wikimedia.org/wiki/File:Kampar%2C_Perak_(6066589851).jpg) | Marufish | CC BY-SA 2.0 |
 | 打巴路 · 旧火车站 / Tapah Road · stesen lama | [Old Tapah Road 1.jpg](https://commons.wikimedia.org/wiki/File:Old_Tapah_Road_1.jpg) | Slleong | CC0 |
+| 打巴山区 · 森林溪流 / Bukit Tapah · anak sungai di hutan | [Forest Brook in Tapah Hills, Perak, Malaysia.jpg](https://commons.wikimedia.org/wiki/File:Forest_Brook_in_Tapah_Hills%2C_Perak%2C_Malaysia.jpg) | Bernard DUPONT | CC BY-SA 2.0 |
 | 江沙 · 霹雳河上的桥 / Kuala Kangsar · jambatan Sungai Perak | [Sultan Abdul Jalil Shah Bridge, Kuala Kangsar.jpg](https://commons.wikimedia.org/wiki/File:Sultan_Abdul_Jalil_Shah_Bridge%2C_Kuala_Kangsar.jpg) | Oldmattsally | CC BY-SA 4.0 |
 | 江沙 · 依斯干达里亚王宫 / Kuala Kangsar · Istana Iskandariah | [Istana Iskandariah, Kuala Kangsar.jpg](https://commons.wikimedia.org/wiki/File:Istana_Iskandariah%2C_Kuala_Kangsar.jpg) | Gerd Fahrenhorst | CC BY 4.0 |
 | 江沙 · 黄昏 / Kuala Kangsar · senja | [Evening's Cloud at Chandan Putri Park,Kuala Kangsar,Perak.jpg](https://commons.wikimedia.org/wiki/File:Evening%27s_Cloud_at_Chandan_Putri_Park%2CKuala_Kangsar%2CPerak.jpg) | Muqree | CC BY-SA 4.0 |
@@ -51,15 +53,13 @@ Semua gambar dalam video ini ialah foto sebenar: 19 daripada UWIN TRAVEL, 84 dar
 | 太平 · 旧火车站（1885） / Taiping · stesen kereta api lama (1885) | [Old Taiping Railway Station (221003) 02.jpg](https://commons.wikimedia.org/wiki/File:Old_Taiping_Railway_Station_(221003)_02.jpg) | *angys* | CC BY-SA 4.0 |
 | 太平 · 霹雳博物馆 / Taiping · Muzium Perak | [20060415DSC 0216 (2644223568).jpg](https://commons.wikimedia.org/wiki/File:20060415DSC_0216_(2644223568).jpg) | Marufish | CC BY-SA 2.0 |
 | 十八丁 · 旧 Port Weld 火车站牌 / Kuala Sepetang · papan stesen lama Port Weld | [Port Weld 3.jpg](https://commons.wikimedia.org/wiki/File:Port_Weld_3.jpg) | Slleong | CC0 |
-| 十八丁 · 水上渔村 / Kuala Sepetang · kampung nelayan | [Fishing village in Kuala Sepetang, Perak, Malaysia.jpg](https://commons.wikimedia.org/wiki/File:Fishing_village_in_Kuala_Sepetang%2C_Perak%2C_Malaysia.jpg) | hams Nocete | CC BY-SA 2.0 |
 | 十八丁 · 渔船 / Kuala Sepetang · bot nelayan | [Kuala Sepetang 3.jpg](https://commons.wikimedia.org/wiki/File:Kuala_Sepetang_3.jpg) | Slleong | CC0 |
 | 十八丁 · 炭窑 / Kuala Sepetang · kilang arang | [Charcoal factory, Kuala Sepetang (6134069135).jpg](https://commons.wikimedia.org/wiki/File:Charcoal_factory%2C_Kuala_Sepetang_(6134069135).jpg) | udeyismail | CC BY-SA 2.0 |
-| 十八丁 · 河口黄昏 / Kuala Sepetang · senja di muara | [Kuala Sepetang Sunset.jpg](https://commons.wikimedia.org/wiki/File:Kuala_Sepetang_Sunset.jpg) | WIL | CC BY 2.0 |
+| 海豚 / ikan lumba-lumba | [Sousa chinensis head.jpg](https://commons.wikimedia.org/wiki/File:Sousa_chinensis_head.jpg) | Chem7 | CC BY 2.0 |
 | 班台 / Pantai Remis | [Jalan Changkat Jering-Seri Manjung-Kampung Koh (Malaysia Federal Highway 60), Pantai Remis 20231222 141340.jpg](https://commons.wikimedia.org/wiki/File:Jalan_Changkat_Jering-Seri_Manjung-Kampung_Koh_(Malaysia_Federal_Highway_60)%2C_Pantai_Remis_20231222_141340.jpg) | Wiki Farazi | CC0 |
-| 班台 · 老街口 / Pantai Remis · pekan lama | [Perhentian Teksi Pantai Remis, Pantai Remis 20231222 143256.jpg](https://commons.wikimedia.org/wiki/File:Perhentian_Teksi_Pantai_Remis%2C_Pantai_Remis_20231222_143256.jpg) | Wiki Farazi | CC0 |
 | 瓜拉古楼 · 清晨 / Kuala Kurau · waktu subuh | [Sungai Kurau in Kuala Kurau at dawn.jpg](https://commons.wikimedia.org/wiki/File:Sungai_Kurau_in_Kuala_Kurau_at_dawn.jpg) | Serpicozaure | CC BY-SA 4.0 |
-| 瓜拉古楼 · 渔船 / Kuala Kurau · bot nelayan | [Suasana aktiviti di Kuala Kurau..jpg](https://commons.wikimedia.org/wiki/File:Suasana_aktiviti_di_Kuala_Kurau..jpg) | Namanegara | CC BY-SA 3.0 |
 | 清蒸螃蟹 / ketam kukus | [Steamed crabs.jpg](https://commons.wikimedia.org/wiki/File:Steamed_crabs.jpg) | Lilblackdog29 | CC BY-SA 4.0 |
+| 班台 · 大路 / Pantai Remis · jalan utama | [Jalan Changkat Jering-Seri Manjung-Kampung Koh (Malaysia Federal Highway 60), Pantai Remis 20231222 141353.jpg](https://commons.wikimedia.org/wiki/File:Jalan_Changkat_Jering-Seri_Manjung-Kampung_Koh_(Malaysia_Federal_Highway_60)%2C_Pantai_Remis_20231222_141353.jpg) | Wiki Farazi | CC0 |
 | 班台 · 铁民华小 / Pantai Remis · SJKC Tit Bin | [SJKC Tit Bin, Pantai Remis 20231222 144654.jpg](https://commons.wikimedia.org/wiki/File:SJKC_Tit_Bin%2C_Pantai_Remis_20231222_144654.jpg) | Wiki Farazi | CC0 |
 | 班台 · 小贩中心 / Pantai Remis · tapak penjaja | [Tapak Penjaja Pantai Remis (230318).jpg](https://commons.wikimedia.org/wiki/File:Tapak_Penjaja_Pantai_Remis_(230318).jpg) | *angys* | CC BY-SA 4.0 |
 | 实加里 · 巴西班让海滩 / Segari · Pantai Pasir Panjang | [Pantai Pasir Panjang, Segari 20231222 131452.jpg](https://commons.wikimedia.org/wiki/File:Pantai_Pasir_Panjang%2C_Segari_20231222_131452.jpg) | Wiki Farazi | CC0 |
@@ -71,7 +71,6 @@ Semua gambar dalam video ini ialah foto sebenar: 19 daripada UWIN TRAVEL, 84 dar
 | 红土坎 · 海军基地的清晨 / Lumut · pangkalan TLDM waktu pagi | [Lumut base 1.jpg](https://commons.wikimedia.org/wiki/File:Lumut_base_1.jpg) | Hiroki.loh.st | CC BY-SA 4.0 |
 | 红土坎海军基地 · 军舰 / Pangkalan TLDM Lumut · kapal perang | [KD Kasturi starboard.jpg](https://commons.wikimedia.org/wiki/File:KD_Kasturi_starboard.jpg) | Hiroki.loh.st | CC BY-SA 4.0 |
 | 红土坎海军基地 · 开放日 / Pangkalan TLDM Lumut · hari terbuka | [HTA TLDM Lumut 2022.jpg](https://commons.wikimedia.org/wiki/File:HTA_TLDM_Lumut_2022.jpg) | Hiroki.loh.st | CC BY-SA 4.0 |
-| 曼绒 · 红土坎海边 / Manjung · tepi laut Lumut | [Lumut, Perak, Malaysia - panoramio.jpg](https://commons.wikimedia.org/wiki/File:Lumut%2C_Perak%2C_Malaysia_-_panoramio.jpg) | Ahmad Saiful Bahri | CC BY 3.0 |
 | 红土坎 · 渡轮码头 / Lumut · jeti feri | [Boat Station - panoramio.jpg](https://commons.wikimedia.org/wiki/File:Boat_Station_-_panoramio.jpg) | ---=XEON=--- | CC BY 3.0 |
 | 邦咯岛与红土坎 · 航拍 / Pulau Pangkor dan Lumut · dari udara | [Cmglee Malaysia Pangkor Island and Lumut.jpg](https://commons.wikimedia.org/wiki/File:Cmglee_Malaysia_Pangkor_Island_and_Lumut.jpg) | Cmglee | CC BY-SA 4.0 |
 | 邦咯岛 · 晒鱼干 / Pulau Pangkor · menjemur ikan | [Trockenfisch pulau pangkor malaysia 6.jpg](https://commons.wikimedia.org/wiki/File:Trockenfisch_pulau_pangkor_malaysia_6.jpg) | Arne Müseler | CC BY-SA 3.0 DE |
@@ -82,15 +81,16 @@ Semua gambar dalam video ini ialah foto sebenar: 19 daripada UWIN TRAVEL, 84 dar
 | 邦咯岛 · 日落 / Pulau Pangkor · matahari terbenam | [Sunset on Pangkor Island - panoramio.jpg](https://commons.wikimedia.org/wiki/File:Sunset_on_Pangkor_Island_-_panoramio.jpg) | ogwen | CC BY-SA 3.0 |
 | 安顺斜塔 / Menara Condong Teluk Intan | [The Leaning Clock Tower of Teluk Intan.jpg](https://commons.wikimedia.org/wiki/File:The_Leaning_Clock_Tower_of_Teluk_Intan.jpg) | Williamtklee | CC BY-SA 4.0 |
 | 怡保 · 白咖啡 / Ipoh · kopi putih | [Ipoh, Malaysia March 2023 Chang Jiang White Coffee.jpg](https://commons.wikimedia.org/wiki/File:Ipoh%2C_Malaysia_March_2023_Chang_Jiang_White_Coffee.jpg) | Sharon Hahn Darlin | CC BY 2.0 |
-| 打巴 · 柚子摊 / Tapah · gerai limau bali | [Pomelos for sale, Tapah.jpg](https://commons.wikimedia.org/wiki/File:Pomelos_for_sale%2C_Tapah.jpg) | AyyanD | CC BY-SA 4.0 |
+| 盐焗鸡 / ayam garam | [Saltchicken.jpg](https://commons.wikimedia.org/wiki/File:Saltchicken.jpg) | Franchin at English Wikipedia | CC BY 2.5 |
+| 霹雳 · 柚子摊 / Perak · gerai limau bali | [Pomelos for sale, Tapah.jpg](https://commons.wikimedia.org/wiki/File:Pomelos_for_sale%2C_Tapah.jpg) | AyyanD | CC BY-SA 4.0 |
 | 猫山王榴梿 / Durian Musang King | [Durians Chinatown Singapore.jpg](https://commons.wikimedia.org/wiki/File:Durians_Chinatown_Singapore.jpg) | kallerna | CC BY-SA 4.0 |
 | 1976 · 邦咯岛 / 1976 · Pulau Pangkor | [052 Pangkor, July 1976 (51745846366).jpg](https://commons.wikimedia.org/wiki/File:052_Pangkor%2C_July_1976_(51745846366).jpg) | Wilford Peloquin | CC BY 2.0 |
 | 邦咯岛 · 海产干货店 / Pulau Pangkor · kedai ikan kering | [Trockenfisch pulau pangkor malaysia 7.jpg](https://commons.wikimedia.org/wiki/File:Trockenfisch_pulau_pangkor_malaysia_7.jpg) | Arne Müseler | CC BY-SA 3.0 DE |
-| 怡保 · 2017 文化游行 / Ipoh · Perarakan Budaya 2017 | [Dance at the 2017 Ipoh Cultural Parade.jpg](https://commons.wikimedia.org/wiki/File:Dance_at_the_2017_Ipoh_Cultural_Parade.jpg) | hams Nocete | CC BY-SA 2.0 |
 | 实兆远 · 中正华小 / Sitiawan · SJKC Chung Cheng | [SJKC Chung Cheng, Sitiawan 20231220 144610.jpg](https://commons.wikimedia.org/wiki/File:SJKC_Chung_Cheng%2C_Sitiawan_20231220_144610.jpg) | Wiki Farazi | CC0 |
+| 怡保 · 2017 文化游行 / Ipoh · Perarakan Budaya 2017 | [Dance at the 2017 Ipoh Cultural Parade.jpg](https://commons.wikimedia.org/wiki/File:Dance_at_the_2017_Ipoh_Cultural_Parade.jpg) | hams Nocete | CC BY-SA 2.0 |
 | 怡保 · 夜市 / Ipoh · pasar malam | [Landmark of Ipoh (5).jpg](https://commons.wikimedia.org/wiki/File:Landmark_of_Ipoh_(5).jpg) | Insankerdilmahubersuara1993 | CC BY-SA 4.0 |
 | 瓜拉古楼 · 炸鸡摊 / Kuala Kurau · gerai ayam goreng | [Gerai Ayam Goreng AGR.jpg](https://commons.wikimedia.org/wiki/File:Gerai_Ayam_Goreng_AGR.jpg) | Nur Amin Jamaludin | CC BY-SA 4.0 |
-| 红土坎 · 直落峇迪的黄昏 / Teluk Batik, Lumut · senja | [Teluk batik (5714103642).jpg](https://commons.wikimedia.org/wiki/File:Teluk_batik_(5714103642).jpg) | Firdaus Latif | CC BY-SA 2.0 |
+| 1976 · 邦咯岛的小贩摊 / 1976 · gerai penjaja, Pulau Pangkor | [058 Pangkor, July 1976 (51746732765).jpg](https://commons.wikimedia.org/wiki/File:058_Pangkor%2C_July_1976_(51746732765).jpg) | Wilford Peloquin | CC BY 2.0 |
 | 怡保火车站 / Stesen Kereta Api Ipoh | [Ipoh Train Station At Night.jpg](https://commons.wikimedia.org/wiki/File:Ipoh_Train_Station_At_Night.jpg) | Leonardo0511 | CC BY-SA 4.0 |
 
 ## UWIN TRAVEL 提供 / Foto UWIN TRAVEL
@@ -98,10 +98,13 @@ Semua gambar dalam video ini ialah foto sebenar: 19 daripada UWIN TRAVEL, 84 dar
 | 画面 / Tempat | 来源 / Sumber |
 |---|---|
 | 山里的溪流 / anak sungai di hutan | UWIN TRAVEL |
-| 瓜拉古楼 · 出海 / Kuala Kurau · ke laut | UWIN TRAVEL |
-| 清蒸鱼 / ikan kukus | UWIN TRAVEL |
-| 辣炒螃蟹 / ketam masak cili | UWIN TRAVEL |
+| 霹雳 · 河口渔排 / Perak · sangkar ikan di muara | UWIN TRAVEL |
+| 霹雳 · 坐船出海 / Perak · menaiki bot | UWIN TRAVEL |
+| 霹雳 · 渔船码头 / Perak · jeti nelayan | UWIN TRAVEL |
+| 霹雳 · 渔获上岸 / Perak · ikan baru naik ke darat | UWIN TRAVEL |
 | 瓦煲螃蟹 / ketam periuk tanah | UWIN TRAVEL |
+| 辣炒螃蟹 / ketam masak cili | UWIN TRAVEL |
+| 螃蟹炒米粉 / Bihun goreng ketam | UWIN TRAVEL |
 | 班台 · 玄天上帝庙 / Pantai Remis · Tokong Hian Thian Siang Tee | UWIN TRAVEL |
 | 班台 · 玄天上帝庙 · 夜 / Pantai Remis · Tokong Hian Thian Siang Tee · malam | UWIN TRAVEL |
 | 班台 · 游神夜 / Pantai Remis · malam perarakan | UWIN TRAVEL |
@@ -114,16 +117,20 @@ Semua gambar dalam video ini ialah foto sebenar: 19 daripada UWIN TRAVEL, 84 dar
 | 燕屋里的燕窝 / sarang di rumah burung walit | UWIN TRAVEL |
 | 手工挑燕窝 / membersihkan sarang burung | UWIN TRAVEL |
 | 挑净的燕窝 / sarang burung yang bersih | UWIN TRAVEL |
+| 霹雳 · 香蕉叶宴 / Perak · jamuan daun pisang | UWIN TRAVEL |
 | 香蕉叶饭 / nasi daun pisang | UWIN TRAVEL |
-| 瓜拉古楼 · 海鲜 / Kuala Kurau · makanan laut | UWIN TRAVEL |
+| 霹雳 · 香蕉叶宴 / Perak · jamuan daun pisang | UWIN TRAVEL |
+| 霹雳 · 海边烟花 / Perak · bunga api di pantai | UWIN TRAVEL |
 
 几点说明：
-- 十八丁“海豚”那一句，画面是十八丁河口的黄昏和瓜拉古楼出海，不是海豚照片（找不到可用的真实海豚照片）。
+- 十八丁“海豚”那一句，画面是印太驼海豚（俗称粉红海豚）的照片，不是在十八丁拍的。
+- “Remis 小贝壳”那一句，画面是同类的海边小贝壳（Donax），不是在班台拍的。
 - 实兆远“大伯公庙”那一句，画面是曼绒县巴丝班让的平仙寺大伯公庙（Ping Sien Si, Pasir Panjang）。
 - 班台“渔民的一天”那一句，画面是同在霹雳海岸的瓜拉古楼（Kuala Kurau）。
-- 打巴“瀑布”那一句，画面是打巴火车站和山里的溪流。
-- 玲珑谷那一句，画面是玲珑谷和玲珑小镇；没有找到可用的考古馆照片。
-- 曼绒发电站那一句，画面是红土坎港湾，不是发电站本身。
+- 打巴“瀑布”那一句，画面是打巴一带的 Lata Kinjang 瀑布。
+- 盐焗鸡的照片不是在霹雳拍的，只用来表示这道菜。
+- 曼绒发电站那一句找不到可用照片，已经从旁白里删掉。
+- 玲珑谷“霹雳人”那一句没有霹雳人本身的照片，画面是玲珑谷，用字卡标出“一万多年前的霹雳人”。
 - 燕窝工厂工作服上的商标已经模糊处理。
 
 地图：州界来自 Natural Earth（公有领域），霹雳河的走向按沿河城镇手绘，示意用。

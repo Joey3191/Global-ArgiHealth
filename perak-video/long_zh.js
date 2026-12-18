@@ -408,992 +408,1132 @@ const PLACES = [
 ];
 const SHOTS = [
 {
-"img": "photos_long/telok_night.jpg",
+"img": "vframes/telok_night/f0001.jpg",
 "s": 0.45,
 "e": 1.05,
 "xf": 0.001,
 "k0": {
-"z": 1.02,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.48,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Williamtklee",
 "lic": "CC BY-SA 4.0",
-"note": "安顺斜塔 · 夜"
+"note": "安顺斜塔 · 夜",
+"vid": "vframes/telok_night/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/xbelum.jpg",
+"img": "vframes/xbelum/f0001.jpg",
 "s": 1.05,
 "e": 1.65,
 "xf": 0.001,
 "k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.1400000000000001,
-"fx": 0.52,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Ckpixel",
 "lic": "CC BY-SA 4.0",
-"note": "皇家贝伦雨林"
+"note": "皇家贝伦雨林",
+"vid": "vframes/xbelum/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/kellie2.jpg",
+"img": "vframes/kellie2/f0001.jpg",
 "s": 1.65,
 "e": 2.25,
 "xf": 0.001,
 "k0": {
-"z": 1.06,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.1600000000000001,
-"fx": 0.48,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Artboyz",
 "lic": "CC BY-SA 4.0",
-"note": "凯利古堡"
+"note": "凯利古堡",
+"vid": "vframes/kellie2/",
+"nf": 134,
+"rate": 1.0
 },
 {
-"img": "photos_long/pangkor_dawn.jpg",
+"img": "vframes/pangkor_dawn/f0001.jpg",
 "s": 2.25,
 "e": 2.85,
 "xf": 0.001,
 "k0": {
-"z": 1.02,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.52,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "MithunAhamed",
 "lic": "CC BY-SA 4.0",
-"note": "邦咯岛 · 清晨的海"
+"note": "邦咯岛 · 清晨的海",
+"vid": "vframes/pangkor_dawn/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/xcave.jpg",
+"img": "photos16/xcave.jpg",
 "s": 2.85,
 "e": 3.45,
 "xf": 0.001,
 "k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.1400000000000001,
-"fx": 0.48,
+"z": 1.15,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Cerevisae",
 "lic": "CC BY-SA 4.0",
-"note": "怡保 · 极乐洞"
+"note": "怡保 · 极乐洞",
+"fill": true
 },
 {
-"img": "photos_long/charcoal_kiln.jpg",
+"img": "vframes/charcoal_kiln/f0001.jpg",
 "s": 3.45,
 "e": 4.05,
 "xf": 0.001,
 "k0": {
-"z": 1.06,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.1600000000000001,
-"fx": 0.52,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "udeyismail",
 "lic": "CC BY-SA 2.0",
-"note": "十八丁 · 炭窑里"
+"note": "十八丁 · 炭窑里",
+"vid": "vframes/charcoal_kiln/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/remis_road2.jpg",
+"img": "vframes/remis_road2/f0001.jpg",
 "s": 4.05,
 "e": 4.65,
 "xf": 0.001,
 "k0": {
-"z": 1.02,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.48,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Wiki Farazi",
 "lic": "CC0",
-"note": "班台"
+"note": "班台",
+"vid": "vframes/remis_road2/",
+"nf": 309,
+"rate": 1.0
 },
 {
-"img": "photos_long/xubudiah.jpg",
+"img": "photos16/xubudiah.jpg",
 "s": 4.65,
 "e": 5.25,
 "xf": 0.001,
 "k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.1400000000000001,
-"fx": 0.52,
+"z": 1.15,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Ranjith Mehenderkar",
 "lic": "CC BY-SA 4.0",
-"note": "江沙 · 乌布迪亚清真寺"
+"note": "江沙 · 乌布迪亚清真寺",
+"fill": true
 },
 {
-"img": "photos_long/taiping_lake.jpg",
+"img": "vframes/taiping_lake/f0001.jpg",
 "s": 5.25,
 "e": 5.85,
 "xf": 0.001,
 "k0": {
-"z": 1.06,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.1600000000000001,
-"fx": 0.48,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "hams Nocete",
 "lic": "CC BY-SA 2.0",
-"note": "太平湖"
+"note": "太平湖",
+"vid": "vframes/taiping_lake/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/sitiawan_sign.jpg",
+"img": "vframes/sitiawan_sign/f0001.jpg",
 "s": 5.85,
 "e": 6.45,
 "xf": 0.001,
 "k0": {
-"z": 1.02,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.52,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Wiki Farazi",
 "lic": "CC0",
-"note": "实兆远"
+"note": "实兆远",
+"vid": "vframes/sitiawan_sign/",
+"nf": 309,
+"rate": 1.0
 },
 {
-"img": "photos_long/lumut_ferry.jpg",
+"img": "vframes/lumut_ferry/f0001.jpg",
 "s": 6.45,
 "e": 7.05,
 "xf": 0.001,
 "k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.1400000000000001,
-"fx": 0.48,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Ahmad Saiful Bahri",
 "lic": "CC BY 3.0",
-"note": "红土坎 · 开往邦咯岛的渡轮"
+"note": "红土坎 · 开往邦咯岛的渡轮",
+"vid": "vframes/lumut_ferry/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/utar.jpg",
+"img": "vframes/utar/f0001.jpg",
 "s": 7.05,
 "e": 7.65,
 "xf": 0.001,
 "k0": {
-"z": 1.06,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.1600000000000001,
-"fx": 0.52,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Jason Thien",
 "lic": "CC BY 2.0",
-"note": "金宝 · 拉曼大学 UTAR"
+"note": "金宝 · 拉曼大学 UTAR",
+"vid": "vframes/utar/",
+"nf": 309,
+"rate": 1.0
 },
 {
-"img": "photos_long/xipoh_dawn.jpg",
+"img": "vframes/xipoh_dawn/f0001.jpg",
 "s": 7.65,
 "e": 11.49,
 "k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Su Siock Ching",
 "lic": "CC BY-SA 4.0",
-"note": "怡保"
+"note": "怡保",
+"vid": "vframes/xipoh_dawn/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/pangkor_dawn.jpg",
+"img": "vframes/pangkor_dawn/f0001.jpg",
 "s": 11.49,
 "e": 15.33,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "MithunAhamed",
 "lic": "CC BY-SA 4.0",
-"note": "邦咯岛 · 清晨的海"
+"note": "邦咯岛 · 清晨的海",
+"vid": "vframes/pangkor_dawn/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/xlimestone.jpg",
+"img": "photos16/xlimestone.jpg",
 "s": 15.33,
 "e": 19.42,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
-"fy": 0.5
-},
-"k1": {
-"z": 1.12,
-"fx": 0.475,
-"fy": 0.5
-},
-"by": "Aczoom20",
-"lic": "CC BY-SA 4.0",
-"note": "怡保 · 石灰岩山"
-},
-{
-"img": "photos_long/belum_wonder.jpg",
-"s": 19.42,
-"e": 27.57,
-"k0": {
-"z": 1.12,
-"fx": 0.475,
-"fy": 0.5
-},
-"k1": {
-"z": 1.12,
-"fx": 0.525,
-"fy": 0.5
-},
-"by": "Ckpixel",
-"lic": "CC BY-SA 4.0",
-"note": "皇家贝伦雨林"
-},
-{
-"img": "photos_long/xtinmine_1916.jpg",
-"s": 27.57,
-"e": 29.87,
-"k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.15,
+"fx": 0.5,
+"fy": 0.5
+},
+"by": "Aczoom20",
+"lic": "CC BY-SA 4.0",
+"note": "怡保 · 石灰岩山",
+"fill": true
+},
+{
+"img": "vframes/belum_wonder/f0001.jpg",
+"s": 19.42,
+"e": 27.57,
+"k0": {
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"k1": {
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"by": "Ckpixel",
+"lic": "CC BY-SA 4.0",
+"note": "皇家贝伦雨林",
+"vid": "vframes/belum_wonder/",
+"nf": 309,
+"rate": 1.0
+},
+{
+"img": "photos16/xtinmine_1916.jpg",
+"s": 27.57,
+"e": 29.87,
+"k0": {
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"k1": {
+"z": 1.15,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Internet Archive Book Images",
 "lic": "Public domain",
-"note": "1916 · 近打谷 Kramat Pulai 锡矿"
+"note": "1916 · 近打谷 Kramat Pulai 锡矿",
+"fill": true
 },
 {
-"img": "photos_long/kampar_1910.jpg",
+"img": "vframes/kampar_1910/f0001.jpg",
 "s": 29.87,
 "e": 32.17,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Kleingrothe, C.J.",
 "lic": "Public domain",
-"note": "约 1910 年 · 金宝的锡矿"
+"note": "约 1910 年 · 金宝的锡矿",
+"vid": "vframes/kampar_1910/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/xdredge.jpg",
+"img": "vframes/xdredge/f0001.jpg",
 "s": 32.17,
 "e": 38.23,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
-"fy": 0.5
-},
-"k1": {
-"z": 1.12,
-"fx": 0.475,
-"fy": 0.5
-},
-"by": "LokHK99",
-"lic": "CC BY-SA 4.0",
-"note": "近打锡矿博物馆的铁船"
-},
-{
-"img": "photos_long/kellie2.jpg",
-"s": 38.23,
-"e": 42.055,
-"k0": {
-"z": 1.12,
-"fx": 0.475,
-"fy": 0.5
-},
-"k1": {
-"z": 1.12,
-"fx": 0.525,
-"fy": 0.5
-},
-"by": "Artboyz",
-"lic": "CC BY-SA 4.0",
-"note": "凯利古堡"
-},
-{
-"img": "photos_long/kellie_in.jpg",
-"s": 42.055,
-"e": 45.88,
-"k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"by": "LokHK99",
+"lic": "CC BY-SA 4.0",
+"note": "近打锡矿博物馆的铁船",
+"vid": "vframes/xdredge/",
+"nf": 184,
+"rate": 0.8566
+},
+{
+"img": "vframes/kellie2/f0001.jpg",
+"s": 38.23,
+"e": 42.055,
+"k0": {
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"k1": {
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"by": "Artboyz",
+"lic": "CC BY-SA 4.0",
+"note": "凯利古堡",
+"vid": "vframes/kellie2/",
+"nf": 134,
+"rate": 0.9069
+},
+{
+"img": "vframes/kellie_in/f0001.jpg",
+"s": 42.055,
+"e": 45.88,
+"k0": {
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"k1": {
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Graystravels",
 "lic": "CC BY-SA 4.0",
-"note": "凯利古堡 · 里面"
+"note": "凯利古堡 · 里面",
+"vid": "vframes/kellie_in/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/xdredge.jpg",
+"img": "vframes/xdredge/f0001.jpg",
 "s": 45.88,
 "e": 47.848,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "LokHK99",
 "lic": "CC BY-SA 4.0",
-"note": "近打锡矿博物馆的铁船"
+"note": "近打锡矿博物馆的铁船",
+"vid": "vframes/xdredge/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/ipoh_townhall.jpg",
+"img": "vframes/ipoh_townhall/f0001.jpg",
 "s": 47.848,
 "e": 51.13,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Michael",
 "lic": "Public domain",
 "note": "怡保 · 旧市政厅",
-"xf": 0.35
+"xf": 0.35,
+"vid": "vframes/ipoh_townhall/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/xwhite_coffee_shop.jpg",
+"img": "photos16/xwhite_coffee_shop.jpg",
 "s": 51.13,
 "e": 54.168,
 "k0": {
-"z": 1.12,
-"fx": 0.475,
-"fy": 0.5
-},
-"k1": {
-"z": 1.12,
-"fx": 0.525,
-"fy": 0.5
-},
-"by": "CK Tan",
-"lic": "CC BY 3.0",
-"note": "怡保旧街场 · 白咖啡老店"
-},
-{
-"img": "photos_long/ipoh_chicken.jpg",
-"s": 54.168,
-"e": 55.58,
-"k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.15,
+"fx": 0.5,
+"fy": 0.5
+},
+"by": "CK Tan",
+"lic": "CC BY 3.0",
+"note": "怡保旧街场 · 白咖啡老店",
+"fill": true
+},
+{
+"img": "vframes/ipoh_chicken/f0001.jpg",
+"s": 54.168,
+"e": 55.58,
+"k0": {
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"k1": {
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "brown_colour",
 "lic": "CC BY 2.0",
 "note": "怡保 · 芽菜鸡",
-"xf": 0.35
+"xf": 0.35,
+"vid": "vframes/ipoh_chicken/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/ipoh_coffee.jpg",
+"img": "vframes/ipoh_coffee/f0001.jpg",
 "s": 55.58,
 "e": 58.87,
 "k0": {
-"z": 1.13,
-"fx": 0.5,
-"fy": 0.5
+"z": 1.73,
+"fx": 1.0,
+"fy": 0.0
 },
 "k1": {
-"z": 1.04,
-"fx": 0.5,
-"fy": 0.5
+"z": 1.73,
+"fx": 1.0,
+"fy": 0.0
 },
 "by": "Hhaithait",
 "lic": "CC BY-SA 3.0",
-"note": "怡保白咖啡"
+"note": "怡保白咖啡",
+"vid": "vframes/ipoh_coffee/",
+"nf": 63,
+"rate": 0.4784
 },
 {
-"img": "photos_long/xuncle_mural.jpg",
+"img": "photos16/xuncle_mural.jpg",
 "s": 58.87,
 "e": 64.26,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.15,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Natsudragon",
 "lic": "CC BY-SA 4.0",
-"note": "怡保旧街场 · 壁画"
+"note": "怡保旧街场 · 壁画",
+"fill": true
 },
 {
-"img": "photos_long/xcave.jpg",
+"img": "photos16/xcave.jpg",
 "s": 64.26,
 "e": 66.995,
 "k0": {
-"z": 1.12,
-"fx": 0.475,
-"fy": 0.5
-},
-"k1": {
-"z": 1.12,
-"fx": 0.525,
-"fy": 0.5
-},
-"by": "Cerevisae",
-"lic": "CC BY-SA 4.0",
-"note": "怡保 · 极乐洞"
-},
-{
-"img": "photos_long/xincense.jpg",
-"s": 66.995,
-"e": 69.73,
-"k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.15,
+"fx": 0.5,
+"fy": 0.5
+},
+"by": "Cerevisae",
+"lic": "CC BY-SA 4.0",
+"note": "怡保 · 极乐洞",
+"fill": true
+},
+{
+"img": "photos16/xincense.jpg",
+"s": 66.995,
+"e": 69.73,
+"k0": {
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"k1": {
+"z": 1.15,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "shankar s.",
 "lic": "CC BY 2.0",
-"note": "怡保 · 灵仙岩"
+"note": "怡保 · 灵仙岩",
+"fill": true
 },
 {
-"img": "photos_long/kampar_station.jpg",
+"img": "vframes/kampar_station/f0001.jpg",
 "s": 69.73,
 "e": 71.67,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Slleong",
 "lic": "CC0",
-"note": "金宝 · 旧火车站"
+"note": "金宝 · 旧火车站",
+"vid": "vframes/kampar_station/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/kampar_sky.jpg",
+"img": "vframes/kampar_sky/f0001.jpg",
 "s": 71.67,
 "e": 73.61,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Jason Thien",
 "lic": "CC BY 2.0",
-"note": "金宝"
+"note": "金宝",
+"vid": "vframes/kampar_sky/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/kampar_old.jpg",
+"img": "vframes/kampar_old/f0001.jpg",
 "s": 73.61,
 "e": 76.09,
 "k0": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Marufish",
 "lic": "CC BY-SA 2.0",
-"note": "金宝 · 老街店屋"
+"note": "金宝 · 老街店屋",
+"vid": "vframes/kampar_old/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/kampar_old2.jpg",
+"img": "vframes/kampar_old2/f0001.jpg",
 "s": 76.09,
 "e": 78.57,
 "k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Marufish",
 "lic": "CC BY-SA 2.0",
-"note": "金宝 · 老街"
+"note": "金宝 · 老街",
+"vid": "vframes/kampar_old2/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/utar.jpg",
+"img": "vframes/utar/f0001.jpg",
 "s": 78.57,
 "e": 84.01,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Jason Thien",
 "lic": "CC BY 2.0",
-"note": "金宝 · 拉曼大学 UTAR"
+"note": "金宝 · 拉曼大学 UTAR",
+"vid": "vframes/utar/",
+"nf": 309,
+"rate": 1.0
 },
 {
-"img": "photos_long/tapah_station.jpg",
+"img": "vframes/tapah_station/f0001.jpg",
 "s": 84.01,
 "e": 85.668,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Slleong",
 "lic": "CC0",
-"note": "打巴路 · 旧火车站"
+"note": "打巴路 · 旧火车站",
+"vid": "vframes/tapah_station/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/stream_own.jpg",
+"img": "vframes/stream_own/f0001.jpg",
 "s": 85.668,
 "e": 88.593,
 "k0": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
 "lic": "own photo",
 "note": "山里的溪流",
-"xf": 0.35
+"xf": 0.35,
+"vid": "vframes/stream_own/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/tapah_brook.jpg",
+"img": "vframes/tapah_brook/f0001.jpg",
 "s": 88.593,
 "e": 90.6,
 "k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Bernard DUPONT",
 "lic": "CC BY-SA 2.0",
 "note": "打巴山区 · 森林溪流",
-"xf": 0.35
+"xf": 0.35,
+"vid": "vframes/tapah_brook/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/kk_bridge.jpg",
+"img": "vframes/kk_bridge/f0001.jpg",
 "s": 90.6,
 "e": 92.175,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Oldmattsally",
 "lic": "CC BY-SA 4.0",
-"note": "江沙 · 霹雳河上的桥"
+"note": "江沙 · 霹雳河上的桥",
+"vid": "vframes/kk_bridge/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/istana.jpg",
+"img": "vframes/istana/f0001.jpg",
 "s": 92.175,
 "e": 93.75,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
-"fy": 0.5
-},
-"k1": {
-"z": 1.12,
-"fx": 0.475,
-"fy": 0.5
-},
-"by": "Gerd Fahrenhorst",
-"lic": "CC BY 4.0",
-"note": "江沙 · 依斯干达里亚王宫"
-},
-{
-"img": "photos_long/xubudiah.jpg",
-"s": 93.75,
-"e": 95.545,
-"k0": {
-"z": 1.12,
-"fx": 0.475,
-"fy": 0.5
-},
-"k1": {
-"z": 1.12,
-"fx": 0.525,
-"fy": 0.5
-},
-"by": "Ranjith Mehenderkar",
-"lic": "CC BY-SA 4.0",
-"note": "江沙 · 乌布迪亚清真寺"
-},
-{
-"img": "photos_long/xkk_evening.jpg",
-"s": 95.545,
-"e": 97.34,
-"k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"by": "Gerd Fahrenhorst",
+"lic": "CC BY 4.0",
+"note": "江沙 · 依斯干达里亚王宫",
+"vid": "vframes/istana/",
+"nf": 184,
+"rate": 1.0
+},
+{
+"img": "photos16/xubudiah.jpg",
+"s": 93.75,
+"e": 95.545,
+"k0": {
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"k1": {
+"z": 1.15,
+"fx": 0.5,
+"fy": 0.5
+},
+"by": "Ranjith Mehenderkar",
+"lic": "CC BY-SA 4.0",
+"note": "江沙 · 乌布迪亚清真寺",
+"fill": true
+},
+{
+"img": "photos16/xkk_evening.jpg",
+"s": 95.545,
+"e": 97.34,
+"k0": {
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"k1": {
+"z": 1.15,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Muqree",
 "lic": "CC BY-SA 4.0",
-"note": "江沙 · 黄昏"
+"note": "江沙 · 黄昏",
+"fill": true
 },
 {
-"img": "photos_long/labu_potter.jpg",
+"img": "vframes/labu_potter/f0001.jpg",
 "s": 97.34,
 "e": 99.915,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Mszf 92",
 "lic": "CC BY-SA 4.0",
-"note": "江沙 · 制作 Labu Sayong"
+"note": "江沙 · 制作 Labu Sayong",
+"vid": "vframes/labu_potter/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/labu_black.jpg",
+"img": "vframes/labu_black/f0001.jpg",
 "s": 99.915,
 "e": 102.49,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
-"fy": 0.5
-},
-"k1": {
-"z": 1.12,
-"fx": 0.475,
-"fy": 0.5
-},
-"by": "Wikismktm",
-"lic": "CC BY-SA 4.0",
-"note": "江沙 · Labu Sayong"
-},
-{
-"img": "photos_long/lenggong_valley.jpg",
-"s": 102.49,
-"e": 106.22,
-"k0": {
-"z": 1.12,
-"fx": 0.475,
-"fy": 0.5
-},
-"k1": {
-"z": 1.12,
-"fx": 0.525,
-"fy": 0.5
-},
-"by": "Wiki Farazi",
-"lic": "CC0",
-"note": "玲珑谷"
-},
-{
-"img": "photos_long/lenggong_town.jpg",
-"s": 106.22,
-"e": 109.95,
-"k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"by": "Wikismktm",
+"lic": "CC BY-SA 4.0",
+"note": "江沙 · Labu Sayong",
+"vid": "vframes/labu_black/",
+"nf": 184,
+"rate": 1.0
+},
+{
+"img": "vframes/lenggong_valley/f0001.jpg",
+"s": 102.49,
+"e": 106.22,
+"k0": {
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"k1": {
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"by": "Wiki Farazi",
+"lic": "CC0",
+"note": "玲珑谷",
+"vid": "vframes/lenggong_valley/",
+"nf": 184,
+"rate": 1.0
+},
+{
+"img": "vframes/lenggong_town/f0001.jpg",
+"s": 106.22,
+"e": 109.95,
+"k0": {
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"k1": {
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "*angys*",
 "lic": "CC BY-SA 4.0",
-"note": "玲珑 · 小镇"
+"note": "玲珑 · 小镇",
+"vid": "vframes/lenggong_town/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/xbelum.jpg",
+"img": "vframes/xbelum/f0001.jpg",
 "s": 109.95,
 "e": 112.13,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Ckpixel",
 "lic": "CC BY-SA 4.0",
-"note": "皇家贝伦雨林"
+"note": "皇家贝伦雨林",
+"vid": "vframes/xbelum/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/belum_river.jpg",
+"img": "vframes/belum_river/f0001.jpg",
 "s": 112.13,
 "e": 114.31,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
-"fy": 0.5
-},
-"k1": {
-"z": 1.12,
-"fx": 0.475,
-"fy": 0.5
-},
-"by": "Adznee Abas",
-"lic": "CC BY 2.0",
-"note": "皇家贝伦雨林 · 河"
-},
-{
-"img": "photos_long/xtaiping_mist.jpg",
-"s": 114.31,
-"e": 116.395,
-"k0": {
-"z": 1.12,
-"fx": 0.475,
-"fy": 0.5
-},
-"k1": {
-"z": 1.12,
-"fx": 0.525,
-"fy": 0.5
-},
-"by": "Photo Dharma",
-"lic": "CC BY 2.0",
-"note": "太平湖"
-},
-{
-"img": "photos_long/taiping_town.jpg",
-"s": 116.395,
-"e": 118.48,
-"k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"by": "Adznee Abas",
+"lic": "CC BY 2.0",
+"note": "皇家贝伦雨林 · 河",
+"vid": "vframes/belum_river/",
+"nf": 184,
+"rate": 1.0
+},
+{
+"img": "photos16/xtaiping_mist.jpg",
+"s": 114.31,
+"e": 116.395,
+"k0": {
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"k1": {
+"z": 1.15,
+"fx": 0.5,
+"fy": 0.5
+},
+"by": "Photo Dharma",
+"lic": "CC BY 2.0",
+"note": "太平湖",
+"fill": true
+},
+{
+"img": "vframes/taiping_town/f0001.jpg",
+"s": 116.395,
+"e": 118.48,
+"k0": {
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"k1": {
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Slleong",
 "lic": "CC0",
-"note": "太平 · 市区"
+"note": "太平 · 市区",
+"vid": "vframes/taiping_town/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/taiping_lake.jpg",
+"img": "vframes/taiping_lake/f0001.jpg",
 "s": 118.48,
 "e": 120.795,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "hams Nocete",
 "lic": "CC BY-SA 2.0",
-"note": "太平湖"
+"note": "太平湖",
+"vid": "vframes/taiping_lake/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/taiping_raintree.jpg",
+"img": "vframes/taiping_raintree/f0001.jpg",
 "s": 120.795,
 "e": 123.11,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
-"fy": 0.5
-},
-"k1": {
-"z": 1.12,
-"fx": 0.475,
-"fy": 0.5
-},
-"by": "Slleong",
-"lic": "CC0",
-"note": "太平湖 · 雨树"
-},
-{
-"img": "photos_long/taiping_oldstation.jpg",
-"s": 123.11,
-"e": 125.36,
-"k0": {
-"z": 1.12,
-"fx": 0.475,
-"fy": 0.5
-},
-"k1": {
-"z": 1.12,
-"fx": 0.525,
-"fy": 0.5
-},
-"by": "*angys*",
-"lic": "CC BY-SA 4.0",
-"note": "太平 · 旧火车站（1885）"
-},
-{
-"img": "photos_long/perak_museum.jpg",
-"s": 125.36,
-"e": 127.61,
-"k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"by": "Slleong",
+"lic": "CC0",
+"note": "太平湖 · 雨树",
+"vid": "vframes/taiping_raintree/",
+"nf": 184,
+"rate": 1.0
+},
+{
+"img": "vframes/taiping_oldstation/f0001.jpg",
+"s": 123.11,
+"e": 125.36,
+"k0": {
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"k1": {
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"by": "*angys*",
+"lic": "CC BY-SA 4.0",
+"note": "太平 · 旧火车站（1885）",
+"vid": "vframes/taiping_oldstation/",
+"nf": 184,
+"rate": 1.0
+},
+{
+"img": "vframes/perak_museum/f0001.jpg",
+"s": 125.36,
+"e": 127.61,
+"k0": {
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"k1": {
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Marufish",
 "lic": "CC BY-SA 2.0",
-"note": "太平 · 霹雳博物馆"
+"note": "太平 · 霹雳博物馆",
+"vid": "vframes/perak_museum/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/portweld_sign.jpg",
+"img": "vframes/portweld_sign/f0001.jpg",
 "s": 127.61,
 "e": 131.07,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Slleong",
 "lic": "CC0",
-"note": "十八丁 · 旧 Port Weld 火车站牌"
+"note": "十八丁 · 旧 Port Weld 火车站牌",
+"vid": "vframes/portweld_sign/",
+"nf": 184,
+"rate": 1.0
 },
 {
 "img": "vframes/v_kelong/f0001.jpg",
@@ -1417,59 +1557,68 @@ const SHOTS = [
 "rate": 1.0
 },
 {
-"img": "photos_long/sepetang_boats.jpg",
+"img": "vframes/sepetang_boats/f0001.jpg",
 "s": 133.276,
 "e": 136.73,
 "k0": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Slleong",
 "lic": "CC0",
 "note": "十八丁 · 渔船",
-"xf": 0.35
+"xf": 0.35,
+"vid": "vframes/sepetang_boats/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/charcoal_kiln.jpg",
+"img": "vframes/charcoal_kiln/f0001.jpg",
 "s": 136.73,
 "e": 139.225,
 "k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "udeyismail",
 "lic": "CC BY-SA 2.0",
-"note": "十八丁 · 炭窑里"
+"note": "十八丁 · 炭窑里",
+"vid": "vframes/charcoal_kiln/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/charcoal_smoke.jpg",
+"img": "vframes/charcoal_smoke/f0001.jpg",
 "s": 139.225,
 "e": 141.72,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "udeyismail",
 "lic": "CC BY-SA 2.0",
-"note": "十八丁 · 炭窑"
+"note": "十八丁 · 炭窑",
+"vid": "vframes/charcoal_smoke/",
+"nf": 184,
+"rate": 1.0
 },
 {
 "img": "vframes/v_boatride/f0001.jpg",
@@ -1493,42 +1642,47 @@ const SHOTS = [
 "rate": 1.0
 },
 {
-"img": "photos_long/dolphin.jpg",
+"img": "vframes/dolphin/f0001.jpg",
 "s": 143.373,
 "e": 146.33,
 "k0": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Chem7",
 "lic": "CC BY 2.0",
 "note": "海豚",
 "xf": 0.35,
-"maxup": 1.5
+"vid": "vframes/dolphin/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/remis_road.jpg",
+"img": "vframes/remis_road/f0001.jpg",
 "s": 146.33,
 "e": 149.26,
 "k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Wiki Farazi",
 "lic": "CC0",
-"note": "班台"
+"note": "班台",
+"vid": "vframes/remis_road/",
+"nf": 184,
+"rate": 1.0
 },
 {
 "img": "vframes/v_boats/f0001.jpg",
@@ -1553,40 +1707,46 @@ const SHOTS = [
 "rate": 1.0
 },
 {
-"img": "photos_long/remis_road2.jpg",
+"img": "vframes/remis_road2/f0001.jpg",
 "s": 151.1,
 "e": 157.18,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Wiki Farazi",
 "lic": "CC0",
-"note": "班台"
+"note": "班台",
+"vid": "vframes/remis_road2/",
+"nf": 309,
+"rate": 1.0
 },
 {
-"img": "photos_long/kurau_dawn.jpg",
+"img": "vframes/kurau_dawn/f0001.jpg",
 "s": 157.18,
 "e": 160.084,
 "k0": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Serpicozaure",
 "lic": "CC BY-SA 4.0",
-"note": "瓜拉古楼 · 清晨"
+"note": "瓜拉古楼 · 清晨",
+"vid": "vframes/kurau_dawn/",
+"nf": 184,
+"rate": 1.0
 },
 {
 "img": "vframes/v_fish/f0001.jpg",
@@ -1611,842 +1771,966 @@ const SHOTS = [
 "rate": 1.0
 },
 {
-"img": "photos_long/crab_own2.jpg",
+"img": "vframes/crab_own2/f0001.jpg",
 "s": 162.9,
 "e": 166.087,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
 "lic": "own photo",
-"note": "瓦煲螃蟹"
+"note": "瓦煲螃蟹",
+"vid": "vframes/crab_own2/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/crab_steamed.jpg",
+"img": "photos16/crab_steamed.jpg",
 "s": 166.087,
 "e": 166.532,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.15,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Lilblackdog29",
 "lic": "CC BY-SA 4.0",
 "note": "清蒸螃蟹",
-"xf": 0.35
+"xf": 0.35,
+"fill": true
 },
 {
-"img": "photos_long/crab_own1.jpg",
+"img": "vframes/crab_own1/f0001.jpg",
 "s": 166.532,
 "e": 166.977,
 "k0": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
 "lic": "own photo",
 "note": "辣炒螃蟹",
-"xf": 0.35
+"xf": 0.35,
+"vid": "vframes/crab_own1/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/crab_beehoon.jpg",
+"img": "vframes/crab_beehoon/f0001.jpg",
 "s": 166.977,
 "e": 170.47,
 "k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
 "lic": "own photo",
 "note": "螃蟹炒米粉",
-"xf": 0.35
+"xf": 0.35,
+"vid": "vframes/crab_beehoon/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/temple_sunset.jpg",
+"img": "vframes/temple_sunset/f0001.jpg",
 "s": 170.47,
 "e": 172.825,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
 "lic": "own photo",
-"note": "班台 · 玄天上帝庙"
+"note": "班台 · 玄天上帝庙",
+"vid": "vframes/temple_sunset/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/temple_night.jpg",
+"img": "vframes/temple_night/f0001.jpg",
 "s": 172.825,
 "e": 175.18,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
 "lic": "own photo",
-"note": "班台 · 玄天上帝庙 · 夜"
+"note": "班台 · 玄天上帝庙 · 夜",
+"vid": "vframes/temple_night/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/remis_road2.jpg",
+"img": "vframes/remis_road2/f0001.jpg",
 "s": 175.18,
 "e": 176.318,
 "k0": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Wiki Farazi",
 "lic": "CC0",
-"note": "班台"
+"note": "班台",
+"vid": "vframes/remis_road2/",
+"nf": 309,
+"rate": 1.0
 },
 {
-"img": "photos_long/remis_street.jpg",
+"img": "vframes/remis_street/f0001.jpg",
 "s": 176.318,
 "e": 177.207,
 "k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Wiki Farazi",
 "lic": "CC0",
 "note": "班台 · 大路",
-"xf": 0.35
+"xf": 0.35,
+"vid": "vframes/remis_street/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/remis_school.jpg",
+"img": "photos16/remis_school.jpg",
 "s": 177.207,
 "e": 178.49,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.15,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Wiki Farazi",
 "lic": "CC0",
 "note": "班台 · 铁民华小",
-"xf": 0.35
+"xf": 0.35,
+"fill": true
 },
 {
-"img": "photos_long/remis_hawker.jpg",
+"img": "vframes/remis_hawker/f0001.jpg",
 "s": 178.49,
 "e": 179.774,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "*angys*",
 "lic": "CC BY-SA 4.0",
 "note": "班台 · 小贩中心",
-"xf": 0.35
+"xf": 0.35,
+"vid": "vframes/remis_hawker/",
+"nf": 83,
+"rate": 1.0
 },
 {
-"img": "photos_long/temple_festival.jpg",
+"img": "vframes/temple_festival/f0001.jpg",
 "s": 179.774,
 "e": 182.36,
 "k0": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
 "lic": "own photo",
 "note": "班台 · 游神夜",
-"xf": 0.35
+"xf": 0.35,
+"vid": "vframes/temple_festival/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/segari_beach.jpg",
+"img": "vframes/segari_beach/f0001.jpg",
 "s": 182.36,
 "e": 185.58,
 "k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Wiki Farazi",
 "lic": "CC0",
-"note": "实加里 · 巴西班让海滩"
+"note": "实加里 · 巴西班让海滩",
+"vid": "vframes/segari_beach/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/turtle_big.jpg",
+"img": "photos16/turtle_big.jpg",
 "s": 185.58,
 "e": 188.8,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.15,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
 "lic": "own photo",
-"note": "实加里 · 海龟保育中心"
+"note": "实加里 · 海龟保育中心",
+"fill": true
 },
 {
-"img": "photos_long/pkpp_sign.jpg",
+"img": "vframes/pkpp_sign/f0001.jpg",
 "s": 188.8,
 "e": 190.99,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Wiki Farazi",
 "lic": "CC0",
-"note": "实加里 · 海龟保育及资讯中心"
+"note": "实加里 · 海龟保育及资讯中心",
+"vid": "vframes/pkpp_sign/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/turtle_tank.jpg",
+"img": "photos16/turtle_tank.jpg",
 "s": 190.99,
 "e": 193.18,
 "k0": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.15,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
 "lic": "own photo",
-"note": "实加里 · 保育池里的小海龟"
+"note": "实加里 · 保育池里的小海龟",
+"fill": true
 },
 {
-"img": "photos_long/turtle_kids.jpg",
+"img": "vframes/turtle_kids/f0001.jpg",
 "s": 193.18,
 "e": 195.37,
 "k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
 "lic": "own photo",
-"note": "实加里 · 海龟保育中心"
+"note": "实加里 · 海龟保育中心",
+"vid": "vframes/turtle_kids/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/sitiawan_sign.jpg",
+"img": "vframes/sitiawan_sign/f0001.jpg",
 "s": 195.37,
 "e": 205.9,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Wiki Farazi",
 "lic": "CC0",
-"note": "实兆远"
+"note": "实兆远",
+"vid": "vframes/sitiawan_sign/",
+"nf": 309,
+"rate": 0.8856
 },
 {
-"img": "photos_long/sitiawan_1938.jpg",
+"img": "vframes/sitiawan_1938/f0001.jpg",
 "s": 205.9,
 "e": 211.72,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Ongseokkim01",
 "lic": "CC BY-SA 3.0",
-"note": "实兆远 · 1938"
+"note": "实兆远 · 1938",
+"vid": "vframes/sitiawan_1938/",
+"nf": 309,
+"rate": 1.0
 },
 {
-"img": "photos_long/sitiawan_street.jpg",
+"img": "photos16/sitiawan_street.jpg",
 "s": 211.72,
 "e": 215.595,
 "k0": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.15,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Wiki Farazi",
 "lic": "CC0",
-"note": "实兆远"
+"note": "实兆远",
+"fill": true
 },
 {
-"img": "photos_long/redwine_own.jpg",
+"img": "vframes/redwine_own/f0001.jpg",
 "s": 215.595,
 "e": 219.47,
 "k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
 "lic": "own photo",
-"note": "红酒面线"
+"note": "红酒面线",
+"vid": "vframes/redwine_own/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/tpk_temple.jpg",
+"img": "vframes/tpk_temple/f0001.jpg",
 "s": 219.47,
 "e": 221.25,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Photo Dharma",
 "lic": "CC BY 2.0",
-"note": "曼绒 · 巴丝班让 平仙寺大伯公庙"
+"note": "曼绒 · 巴丝班让 平仙寺大伯公庙",
+"vid": "vframes/tpk_temple/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/tpk_statues.jpg",
+"img": "photos16/tpk_statues.jpg",
 "s": 221.25,
 "e": 223.03,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.15,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Photo Dharma",
 "lic": "CC BY 2.0",
-"note": "曼绒 · 巴丝班让 平仙寺的大伯公"
+"note": "曼绒 · 巴丝班让 平仙寺的大伯公",
+"fill": true
 },
 {
-"img": "photos_long/navy_base.jpg",
+"img": "vframes/navy_base/f0001.jpg",
 "s": 223.03,
 "e": 225.48,
 "k0": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Hiroki.loh.st",
 "lic": "CC BY-SA 4.0",
-"note": "红土坎 · 海军基地的清晨"
+"note": "红土坎 · 海军基地的清晨",
+"vid": "vframes/navy_base/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/navy_kasturi.jpg",
+"img": "vframes/navy_kasturi/f0001.jpg",
 "s": 225.48,
 "e": 227.93,
 "k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Hiroki.loh.st",
 "lic": "CC BY-SA 4.0",
-"note": "红土坎海军基地 · 军舰"
+"note": "红土坎海军基地 · 军舰",
+"vid": "vframes/navy_kasturi/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/navy_openday.jpg",
+"img": "vframes/navy_openday/f0001.jpg",
 "s": 227.93,
 "e": 230.38,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Hiroki.loh.st",
 "lic": "CC BY-SA 4.0",
-"note": "红土坎海军基地 · 开放日"
+"note": "红土坎海军基地 · 开放日",
+"vid": "vframes/navy_openday/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/lumut_ferry.jpg",
+"img": "vframes/lumut_ferry/f0001.jpg",
 "s": 230.38,
 "e": 231.823,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Ahmad Saiful Bahri",
 "lic": "CC BY 3.0",
-"note": "红土坎 · 开往邦咯岛的渡轮"
+"note": "红土坎 · 开往邦咯岛的渡轮",
+"vid": "vframes/lumut_ferry/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/lumut_jetty.jpg",
+"img": "vframes/lumut_jetty/f0001.jpg",
 "s": 231.823,
 "e": 233.267,
 "k0": {
-"z": 1.12,
-"fx": 0.475,
-"fy": 0.5
-},
-"k1": {
-"z": 1.12,
-"fx": 0.525,
-"fy": 0.5
-},
-"by": "---=XEON=---",
-"lic": "CC BY 3.0",
-"note": "红土坎 · 渡轮码头"
-},
-{
-"img": "photos_long/marina.jpg",
-"s": 233.267,
-"e": 234.71,
-"k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"by": "---=XEON=---",
+"lic": "CC BY 3.0",
+"note": "红土坎 · 渡轮码头",
+"vid": "vframes/lumut_jetty/",
+"nf": 184,
+"rate": 1.0
+},
+{
+"img": "vframes/marina/f0001.jpg",
+"s": 233.267,
+"e": 234.71,
+"k0": {
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"k1": {
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
 "lic": "own photo",
-"note": "Marina Island · 游艇码头"
+"note": "Marina Island · 游艇码头",
+"vid": "vframes/marina/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/pangkor_aerial.jpg",
+"img": "vframes/pangkor_aerial/f0001.jpg",
 "s": 234.71,
 "e": 241.07,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Cmglee",
 "lic": "CC BY-SA 4.0",
-"note": "邦咯岛与红土坎 · 航拍"
+"note": "邦咯岛与红土坎 · 航拍",
+"vid": "vframes/pangkor_aerial/",
+"nf": 309,
+"rate": 1.0
 },
 {
-"img": "photos_long/pk_drying2.jpg",
+"img": "vframes/pk_drying2/f0001.jpg",
 "s": 241.07,
 "e": 243.715,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Arne Müseler",
 "lic": "CC BY-SA 3.0 de",
-"note": "邦咯岛 · 晒鱼干"
+"note": "邦咯岛 · 晒鱼干",
+"vid": "vframes/pk_drying2/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/pk_drying.jpg",
+"img": "vframes/pk_drying/f0001.jpg",
 "s": 243.715,
 "e": 246.36,
 "k0": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Arne Müseler",
 "lic": "CC BY-SA 3.0 de",
-"note": "邦咯岛 · 处理鱼货"
+"note": "邦咯岛 · 处理鱼货",
+"vid": "vframes/pk_drying/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/flk1.jpg",
+"img": "vframes/flk1/f0001.jpg",
 "s": 246.36,
 "e": 248.005,
 "k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Arne Müseler",
 "lic": "CC BY-SA 3.0 de",
-"note": "邦咯岛 · 福临宫"
+"note": "邦咯岛 · 福临宫",
+"vid": "vframes/flk1/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/flk4.jpg",
+"img": "vframes/flk4/f0001.jpg",
 "s": 248.005,
 "e": 249.65,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Arne Müseler",
 "lic": "CC BY-SA 3.0 de",
-"note": "邦咯岛 · 福临宫"
+"note": "邦咯岛 · 福临宫",
+"vid": "vframes/flk4/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/pangkor_boats.jpg",
+"img": "vframes/pangkor_boats/f0001.jpg",
 "s": 249.65,
 "e": 252.4,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Michael",
 "lic": "Public domain",
-"note": "邦咯岛 · 渔船"
+"note": "邦咯岛 · 渔船",
+"vid": "vframes/pangkor_boats/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/xpangkor_sunset.jpg",
+"img": "vframes/xpangkor_sunset/f0001.jpg",
 "s": 252.4,
 "e": 255.15,
 "k0": {
-"z": 1.12,
-"fx": 0.475,
-"fy": 0.5
-},
-"k1": {
-"z": 1.12,
-"fx": 0.525,
-"fy": 0.5
-},
-"by": "ogwen",
-"lic": "CC BY-SA 3.0",
-"note": "邦咯岛 · 日落"
-},
-{
-"img": "photos_long/telok_tower.jpg",
-"s": 255.15,
-"e": 261.7,
-"k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"by": "ogwen",
+"lic": "CC BY-SA 3.0",
+"note": "邦咯岛 · 日落",
+"vid": "vframes/xpangkor_sunset/",
+"nf": 184,
+"rate": 1.0
+},
+{
+"img": "vframes/telok_tower/f0001.jpg",
+"s": 255.15,
+"e": 261.7,
+"k0": {
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"k1": {
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Williamtklee",
 "lic": "CC BY-SA 4.0",
-"note": "安顺斜塔"
+"note": "安顺斜塔",
+"vid": "vframes/telok_tower/",
+"nf": 309,
+"rate": 1.0
 },
 {
-"img": "photos_long/coffee_cup.jpg",
+"img": "vframes/coffee_cup/f0001.jpg",
 "s": 261.7,
 "e": 265.831,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Sharon Hahn Darlin",
 "lic": "CC BY 2.0",
-"note": "怡保 · 白咖啡"
+"note": "怡保 · 白咖啡",
+"vid": "vframes/coffee_cup/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/salt_chicken.jpg",
+"img": "vframes/salt_chicken/f0001.jpg",
 "s": 265.831,
 "e": 266.755,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Franchin at English Wikipedia",
 "lic": "CC BY 2.5",
 "note": "盐焗鸡",
-"xf": 0.35
+"xf": 0.35,
+"vid": "vframes/salt_chicken/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/pomelo.jpg",
+"img": "vframes/pomelo/f0001.jpg",
 "s": 266.755,
 "e": 267.75,
 "k0": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "AyyanD",
 "lic": "CC BY-SA 4.0",
 "note": "霹雳 · 柚子摊",
-"xf": 0.35
+"xf": 0.35,
+"vid": "vframes/pomelo/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/durian_pile.jpg",
+"img": "vframes/durian_pile/f0001.jpg",
 "s": 267.75,
 "e": 272.961,
 "k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "kallerna",
 "lic": "CC BY-SA 4.0",
-"note": "猫山王榴梿"
+"note": "猫山王榴梿",
+"vid": "vframes/durian_pile/",
+"nf": 184,
+"rate": 0.9718
 },
 {
-"img": "photos_long/durian_mk_own.jpg",
+"img": "vframes/durian_mk_own/f0001.jpg",
 "s": 272.961,
 "e": 275.23,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
 "lic": "own photo",
 "note": "猫山王榴梿",
-"xf": 0.35
+"xf": 0.35,
+"vid": "vframes/durian_mk_own/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/nest_raw.jpg",
+"img": "photos16/nest_raw.jpg",
 "s": 275.23,
 "e": 277.997,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.15,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
 "lic": "own photo",
-"note": "燕屋里的燕窝"
+"note": "燕屋里的燕窝",
+"fill": true
 },
 {
-"img": "photos_long/nest_cleaning.jpg",
+"img": "vframes/nest_cleaning/f0001.jpg",
 "s": 277.997,
 "e": 280.763,
 "k0": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
 "lic": "own photo",
-"note": "手工挑燕窝"
+"note": "手工挑燕窝",
+"vid": "vframes/nest_cleaning/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/nest_clean.jpg",
+"img": "vframes/nest_clean/f0001.jpg",
 "s": 280.763,
 "e": 283.53,
 "k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
 "lic": "own photo",
-"note": "挑净的燕窝"
+"note": "挑净的燕窝",
+"vid": "vframes/nest_clean/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/xkids_1976.jpg",
+"img": "vframes/xkids_1976/f0001.jpg",
 "s": 283.53,
 "e": 288.27,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Wilford Peloquin",
 "lic": "CC BY 2.0",
-"note": "1976 · 邦咯岛"
+"note": "1976 · 邦咯岛",
+"vid": "vframes/xkids_1976/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/pk_shop.jpg",
+"img": "vframes/pk_shop/f0001.jpg",
 "s": 288.27,
 "e": 292.36,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Arne Müseler",
 "lic": "CC BY-SA 3.0 de",
-"note": "邦咯岛 · 海产干货店"
+"note": "邦咯岛 · 海产干货店",
+"vid": "vframes/pk_shop/",
+"nf": 184,
+"rate": 1.0
 },
 {
 "img": "vframes/v_feast1/f0001.jpg",
@@ -2470,97 +2754,108 @@ const SHOTS = [
 "rate": 1.0
 },
 {
-"img": "photos_long/sjkc_chungcheng.jpg",
+"img": "vframes/sjkc_chungcheng/f0001.jpg",
 "s": 293.86,
 "e": 294.566,
 "k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Wiki Farazi",
 "lic": "CC0",
-"note": "实兆远 · 中正华小"
+"note": "实兆远 · 中正华小",
+"vid": "vframes/sjkc_chungcheng/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/xubudiah.jpg",
+"img": "photos16/xubudiah.jpg",
 "s": 294.566,
 "e": 295.251,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.15,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Ranjith Mehenderkar",
 "lic": "CC BY-SA 4.0",
 "note": "江沙 · 乌布迪亚清真寺",
-"xf": 0.35
+"xf": 0.35,
+"fill": true
 },
 {
-"img": "photos_long/bananaleaf.jpg",
+"img": "vframes/bananaleaf/f0001.jpg",
 "s": 295.251,
 "e": 296.278,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
 "lic": "own photo",
 "note": "香蕉叶饭",
-"xf": 0.35
+"xf": 0.35,
+"vid": "vframes/bananaleaf/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/xparade.jpg",
+"img": "photos16/xparade.jpg",
 "s": 296.278,
 "e": 298.6,
 "k0": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.15,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "hams Nocete",
 "lic": "CC BY-SA 2.0",
 "note": "怡保 · 2017 文化游行",
-"xf": 0.35
+"xf": 0.35,
+"fill": true
 },
 {
-"img": "photos_long/xnight_market.jpg",
+"img": "vframes/xnight_market/f0001.jpg",
 "s": 298.6,
 "e": 300.441,
 "k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Insankerdilmahubersuara1993",
 "lic": "CC BY-SA 4.0",
-"note": "怡保 · 夜市"
+"note": "怡保 · 夜市",
+"vid": "vframes/xnight_market/",
+"nf": 184,
+"rate": 1.0
 },
 {
 "img": "vframes/v_feast2/f0001.jpg",
@@ -2585,114 +2880,126 @@ const SHOTS = [
 "rate": 1.0
 },
 {
-"img": "photos_long/kurau_stall.jpg",
+"img": "vframes/kurau_stall/f0001.jpg",
 "s": 302.72,
 "e": 306.21,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
-"fy": 0.5
-},
-"k1": {
-"z": 1.12,
-"fx": 0.475,
-"fy": 0.5
-},
-"by": "Nur Amin Jamaludin",
-"lic": "CC BY-SA 4.0",
-"note": "瓜拉古楼 · 炸鸡摊"
-},
-{
-"img": "photos_long/xlimestone.jpg",
-"s": 306.21,
-"e": 308.053,
-"k0": {
-"z": 1.12,
-"fx": 0.475,
-"fy": 0.5
-},
-"k1": {
-"z": 1.12,
-"fx": 0.525,
-"fy": 0.5
-},
-"by": "Aczoom20",
-"lic": "CC BY-SA 4.0",
-"note": "怡保 · 石灰岩山"
-},
-{
-"img": "photos_long/pangkor_aerial.jpg",
-"s": 308.053,
-"e": 309.645,
-"k0": {
-"z": 1.04,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.13,
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"by": "Nur Amin Jamaludin",
+"lic": "CC BY-SA 4.0",
+"note": "瓜拉古楼 · 炸鸡摊",
+"vid": "vframes/kurau_stall/",
+"nf": 184,
+"rate": 1.0
+},
+{
+"img": "photos16/xlimestone.jpg",
+"s": 306.21,
+"e": 308.053,
+"k0": {
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"k1": {
+"z": 1.15,
+"fx": 0.5,
+"fy": 0.5
+},
+"by": "Aczoom20",
+"lic": "CC BY-SA 4.0",
+"note": "怡保 · 石灰岩山",
+"fill": true
+},
+{
+"img": "vframes/pangkor_aerial/f0001.jpg",
+"s": 308.053,
+"e": 309.645,
+"k0": {
+"z": 1.03,
+"fx": 0.5,
+"fy": 0.5
+},
+"k1": {
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Cmglee",
 "lic": "CC BY-SA 4.0",
 "note": "邦咯岛与红土坎 · 航拍",
-"xf": 0.35
+"xf": 0.35,
+"vid": "vframes/pangkor_aerial/",
+"nf": 309,
+"rate": 1.0
 },
 {
-"img": "photos_long/xhawker_1976.jpg",
+"img": "photos16/xhawker_1976.jpg",
 "s": 309.645,
 "e": 311.68,
 "k0": {
-"z": 1.13,
+"z": 1.03,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.04,
+"z": 1.15,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Wilford Peloquin",
 "lic": "CC BY 2.0",
 "note": "1976 · 邦咯岛的小贩摊",
-"xf": 0.35
+"xf": 0.35,
+"fill": true
 },
 {
-"img": "photos_long/xipoh_dawn.jpg",
+"img": "vframes/xipoh_dawn/f0001.jpg",
 "s": 311.68,
 "e": 315.61,
 "k0": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Su Siock Ching",
 "lic": "CC BY-SA 4.0",
-"note": "怡保"
+"note": "怡保",
+"vid": "vframes/xipoh_dawn/",
+"nf": 184,
+"rate": 1.0
 },
 {
-"img": "photos_long/xstation_night.jpg",
+"img": "photos16/xstation_night.jpg",
 "s": 315.61,
 "e": 316.805,
 "k0": {
-"z": 1.12,
-"fx": 0.475,
+"z": 1.03,
+"fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.12,
-"fx": 0.525,
+"z": 1.15,
+"fx": 0.5,
 "fy": 0.5
 },
 "by": "Leonardo0511",
 "lic": "CC BY-SA 4.0",
-"note": "怡保火车站"
+"note": "怡保火车站",
+"fill": true
 },
 {
 "img": "vframes/v_fireworks/f0001.jpg",

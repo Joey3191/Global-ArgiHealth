@@ -3,13 +3,13 @@
 # 每张照片的原图链接 / pautan setiap foto: CREDITS_LONG.md
 
 【贴文用 · 照片来源】
-片中照片均为真实照片：部分由 UWIN TRAVEL 提供，其余来自 Wikimedia Commons，画面经裁切、调色、缓慢推拉并加上文字。Wikimedia Commons 摄影：
+片中画面都来自真实的照片和视频：UWIN TRAVEL 自己拍的视频和照片，以及 Wikimedia Commons 的照片。大部分照片用 AI 图生视频（image-to-video）做成了几秒的动态镜头，并经裁切、调色、加上文字。Wikimedia Commons 摄影：
 
-CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）：Adznee Abas、Jason Thien、Photo Dharma、shankar s.、Sharon Hahn Darlin、WIL、Wilford Peloquin
+CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）：Adznee Abas、brown_colour、Chem7、Jason Thien、Photo Dharma、shankar s.、Sharon Hahn Darlin、Wilford Peloquin
 CC BY 3.0（https://creativecommons.org/licenses/by/3.0/）：Ahmad Saiful Bahri、CK Tan、---=XEON=---
 CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）：Gerd Fahrenhorst
-CC BY-SA 2.0（https://creativecommons.org/licenses/by-sa/2.0/）：Firdaus Latif、hams Nocete、Marufish、udeyismail
-CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/）：Hhaithait、Namanegara、ogwen、Ongseokkim01
+CC BY-SA 2.0（https://creativecommons.org/licenses/by-sa/2.0/）：Bernard DUPONT、hams Nocete、Marufish、udeyismail
+CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/）：Hhaithait、ogwen、Ongseokkim01
 CC BY-SA 3.0 DE（https://creativecommons.org/licenses/by-sa/3.0/de/）：Arne Müseler
 CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）：Aczoom20、*angys*、Artboyz、AyyanD、Cerevisae、Ckpixel、Cmglee、Graystravels、Hiroki.loh.st、Insankerdilmahubersuara1993、kallerna、Leonardo0511、Lilblackdog29、LokHK99、MithunAhamed、Mszf 92、Muqree、Natsudragon、Nur Amin Jamaludin、Oldmattsally、Ranjith Mehenderkar、Serpicozaure、Su Siock Ching、Wikismktm、Williamtklee
 CC0：Slleong、Wiki Farazi
@@ -17,13 +17,13 @@ Public domain：Internet Archive Book Images、Kleingrothe, C.J.、Michael
 
 
 【Untuk kapsyen · Sumber gambar】
-Semua gambar ialah foto sebenar: sebahagian daripada UWIN TRAVEL, selebihnya dari Wikimedia Commons (dipotong, diwarnakan, dizum perlahan dan ditambah teks). Jurugambar Wikimedia Commons:
+Semua visual berasaskan foto dan video sebenar: video dan foto UWIN TRAVEL sendiri, serta foto dari Wikimedia Commons. Kebanyakan foto dijadikan klip bergerak beberapa saat dengan AI (image-to-video), dan dipotong, diwarnakan serta ditambah teks. Jurugambar Wikimedia Commons:
 
-CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/): Adznee Abas, Jason Thien, Photo Dharma, shankar s., Sharon Hahn Darlin, WIL, Wilford Peloquin
+CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/): Adznee Abas, brown_colour, Chem7, Jason Thien, Photo Dharma, shankar s., Sharon Hahn Darlin, Wilford Peloquin
 CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/): Ahmad Saiful Bahri, CK Tan, ---=XEON=---
 CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): Gerd Fahrenhorst
-CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/): Firdaus Latif, hams Nocete, Marufish, udeyismail
-CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/): Hhaithait, Namanegara, ogwen, Ongseokkim01
+CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/): Bernard DUPONT, hams Nocete, Marufish, udeyismail
+CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/): Hhaithait, ogwen, Ongseokkim01
 CC BY-SA 3.0 DE (https://creativecommons.org/licenses/by-sa/3.0/de/): Arne Müseler
 CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/): Aczoom20, *angys*, Artboyz, AyyanD, Cerevisae, Ckpixel, Cmglee, Graystravels, Hiroki.loh.st, Insankerdilmahubersuara1993, kallerna, Leonardo0511, Lilblackdog29, LokHK99, MithunAhamed, Mszf 92, Muqree, Natsudragon, Nur Amin Jamaludin, Oldmattsally, Ranjith Mehenderkar, Serpicozaure, Su Siock Ching, Wikismktm, Williamtklee
 CC0: Slleong, Wiki Farazi

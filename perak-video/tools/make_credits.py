@@ -16,8 +16,8 @@ seen, used = set(), []
 for k in order:
     if k not in seen:
         seen.add(k); used.append(PH[k])
-commons = [p for p in used if p['lic'] != 'own photo']
-own = [p for p in used if p['lic'] == 'own photo']
+commons = [p for p in used if not p['lic'].startswith('own')]
+own = [p for p in used if p['lic'].startswith('own')]  # UWIN TRAVEL's own photos and video clips
 
 LIC_URL = {
     'CC BY 2.0': 'https://creativecommons.org/licenses/by/2.0/',
@@ -50,13 +50,13 @@ cap = f"""# 片中 Wikimedia Commons 照片的摄影师 · 发视频时贴在文
 # 每张照片的原图链接 / pautan setiap foto: CREDITS_LONG.md
 
 【贴文用 · 照片来源】
-片中照片均为真实照片：部分由 UWIN TRAVEL 提供，其余来自 Wikimedia Commons，画面经裁切、调色、缓慢推拉并加上文字。Wikimedia Commons 摄影：
+片中画面都来自真实的照片和视频：UWIN TRAVEL 自己拍的视频和照片，以及 Wikimedia Commons 的照片。大部分照片用 AI 图生视频（image-to-video）做成了几秒的动态镜头，并经裁切、调色、加上文字。Wikimedia Commons 摄影：
 
 {caption_block(True)}
 
 
 【Untuk kapsyen · Sumber gambar】
-Semua gambar ialah foto sebenar: sebahagian daripada UWIN TRAVEL, selebihnya dari Wikimedia Commons (dipotong, diwarnakan, dizum perlahan dan ditambah teks). Jurugambar Wikimedia Commons:
+Semua visual berasaskan foto dan video sebenar: video dan foto UWIN TRAVEL sendiri, serta foto dari Wikimedia Commons. Kebanyakan foto dijadikan klip bergerak beberapa saat dengan AI (image-to-video), dan dipotong, diwarnakan serta ditambah teks. Jurugambar Wikimedia Commons:
 
 {caption_block(False)}
 """
@@ -66,9 +66,9 @@ rows = '\n'.join(f"| {p['note_zh']} / {p['note_ms']} | [{p['title']}]({url(p['ti
 own_rows = '\n'.join(f"| {p['note_zh']} / {p['note_ms']} | UWIN TRAVEL |" for p in own)
 md = f"""# 霹雳长片 · 照片与资料来源 / Sumber gambar
 
-`uwin-perak-long-zh.mp4`（华语）和 `uwin-perak-long-ms.mp4`（马来语）里的照片全部是真实照片：{len(own)} 张由 UWIN TRAVEL 提供，{len(commons)} 张来自 Wikimedia Commons，按各自的授权使用。片中画面只标地点（老照片加年份），不写摄影师名字。CC BY / CC BY-SA 授权要求署名：发视频时，把 `PHOTO_CREDITS_CAPTION.txt` 里的名单贴在文字说明里。
+`uwin-perak-long-zh.mp4`（华语）和 `uwin-perak-long-ms.mp4`（马来语）里的画面全部来自真实的照片和视频：{len(own)} 段视频或照片由 UWIN TRAVEL 提供，{len(commons)} 张照片来自 Wikimedia Commons，按各自的授权使用。大部分照片用 AI 图生视频（image-to-video）做成了几秒的动态镜头。片中画面只标地点（老照片加年份），不写摄影师名字。CC BY / CC BY-SA 授权要求署名：发视频时，把 `PHOTO_CREDITS_CAPTION.txt` 里的名单贴在文字说明里。
 
-Semua gambar dalam video ini ialah foto sebenar: {len(own)} daripada UWIN TRAVEL, {len(commons)} dari Wikimedia Commons, digunakan mengikut lesen masing-masing. Nama jurugambar tidak dipaparkan dalam video; tampal senarai dalam `PHOTO_CREDITS_CAPTION.txt` pada kapsyen semasa memuat naik.
+Semua visual dalam video ini berasaskan foto dan video sebenar: {len(own)} daripada UWIN TRAVEL, {len(commons)} foto dari Wikimedia Commons, digunakan mengikut lesen masing-masing. Kebanyakan foto dijadikan klip bergerak beberapa saat dengan AI (image-to-video). Nama jurugambar tidak dipaparkan dalam video; tampal senarai dalam `PHOTO_CREDITS_CAPTION.txt` pada kapsyen semasa memuat naik.
 
 ## Wikimedia Commons
 

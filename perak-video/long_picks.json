@@ -535,7 +535,12 @@
    "title": "IpohWhiteCoffee..jpg",
    "note_zh": "怡保白咖啡",
    "note_ms": "Kopi putih Ipoh",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/b/bc/IpohWhiteCoffee..jpg"
+   "src": "https://upload.wikimedia.org/wikipedia/commons/b/bc/IpohWhiteCoffee..jpg",
+   "vcrop": [
+    1.35,
+    1.0,
+    0.0
+   ]
   },
   {
    "key": "ipoh_townhall",

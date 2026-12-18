@@ -53,6 +53,10 @@ function drawShot(g, sh, u) {
   const e = easeIO(u) * .35 + u * .65;
   const z = lerp(sh.k0.z, sh.k1.z, e), drift = (lerp(sh.k0.fx, sh.k1.fx, e) - (sh.k0.fx + sh.k1.fx) / 2) * 800;
   g.imageSmoothingQuality = 'high';
+  if (sh.vid || sh.fill) { // moving footage (and 16:9 photo crops) fill the whole width: fill the whole width, the bars trim top and bottom; the clip carries its own camera move
+    const s = Math.max(W / iw, VH / ih) * (1 + (z - 1.03) * .5), dw = iw * s, dh = ih * s;
+    g.drawImage(im, lerp(0, W - dw, lerp(sh.k0.fx, sh.k1.fx, e)), lerp(BAR, BAR + VH - dh, sh.fy ?? lerp(sh.k0.fy, sh.k1.fy, e)), dw, dh); return;
+  }
   const bg = BLUR.get(im);
   if (bg) { const bs = Math.max(W / bg.width, H / bg.height) * 1.08; g.drawImage(bg, W / 2 - bg.width * bs / 2, H / 2 - bg.height * bs / 2, bg.width * bs, bg.height * bs); }
   const s = Math.min(Math.min(VH / ih, W / iw) * Math.min(1, .92 + (z - 1) * .55), sh.maxup || 1e9); // small pictures are not blown up past maxup
@@ -359,7 +363,7 @@ async function prepVideo(t) {
     if (t < sh.s - xf / 2 || t >= sh.e + xf / 2) continue;
     const fi = Math.max(1, Math.min(sh.nf, 1 + Math.floor((t - (sh.s - xf / 2)) * FPS * sh.rate + 1e-6)));
     const src = sh.vid + 'f' + String(fi).padStart(4, '0') + '.jpg'; sh.cur = src; need.add(src);
-    if (!VCACHE.has(src)) { const im = await loadImg(src); await im.decode().catch(() => {}); VCACHE.set(src, graded(im)); }
+    if (!VCACHE.has(src)) { const im = await loadImg(src); await im.decode().catch(() => {}); VCACHE.set(src, graded(im, true)); }
   }
   for (const [k, c] of [...VCACHE]) if (!need.has(k)) { BLUR.delete(c); VCACHE.delete(k); }
 }
@@ -399,9 +403,9 @@ async function renderFrame(t) {
 
 // one film grade over every photograph, so phone pictures, old prints and archive scans read as one film
 const GRADE = 'contrast(1.06) saturate(.9) sepia(.08) brightness(.98)';
-function graded(im) {
+function graded(im, noBlur) {
   const c = mk(im.width, im.height), g = c.getContext('2d'); g.filter = GRADE; g.drawImage(im, 0, 0);
-  {          // the blurred backdrop behind every photograph (shown whole)
+  if (!noBlur) {          // the blurred backdrop behind every photograph (shown whole)
     const b = mk(320, 320 * im.height / im.width), bg = b.getContext('2d');
     bg.filter = 'blur(10px) brightness(.42) saturate(.85)'; bg.drawImage(c, -16, -16, b.width + 32, b.height + 32); BLUR.set(c, b);
   }

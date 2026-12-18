@@ -197,6 +197,21 @@ TOTAL = END_CARD_OUT
 LEAD = .35
 vs = {k: (HOOK_END if i == 0 else Ls[k] - LEAD) for i, k in enumerate(keep)}
 
+def moving(sh, key, p, s0, s1):
+    # every shot is horizontal and full width: footage from vframes/<key>/ (real speed, slowed only if the clip is short);
+    # a photo with no clip fills the frame from its 16:9 crop in photos16/ with a slow push-in
+    span = s1 - s0 + sh.get('xf', XF)
+    if p.get('video') or key in VIDX:
+        nf = VIDX[key]
+        sh.update(img=f'vframes/{key}/f0001.jpg', vid=f'vframes/{key}/', nf=nf, rate=round(min(1.0, nf / 30 / span), 4),
+                  k0=dict(z=1.03, fx=.5, fy=.5), k1=dict(z=1.03, fx=.5, fy=.5))
+        if p.get('vcrop'):  # [zoom, fx, fy]: frame out part of the clip (a brand on a cup)
+            vz, vfx, vfy = p['vcrop']; kk = dict(z=round(1.03 + (vz - 1) * 2, 3), fx=vfx, fy=vfy); sh.update(k0=kk, k1=dict(kk))
+        if p.get('amb'): AMB.append((key, s0 - sh.get('xf', XF) / 2, span, p['amb']))
+    elif os.path.exists(os.path.join(HERE, 'photos16', key + '.jpg')):
+        sh.update(img=f'photos16/{key}.jpg', fill=True, k0=dict(z=1.03, fx=.5, fy=.5), k1=dict(z=1.15, fx=.5, fy=.5))
+    sh.pop('maxup', None) if sh.get('vid') or sh.get('fill') else None
+
 shots = []
 for i, h in enumerate(HOOK):
     p = LIB[h['key']]
@@ -206,6 +221,7 @@ for i, h in enumerate(HOOK):
     shots.append(dict(img='photos_long/' + h['key'] + '.jpg', s=round(s0, 3), e=round(s0 + BEATL, 3), xf=.001,
                       k0=dict(z=z0, fx=fx, fy=fy), k1=dict(z=z0 + .1, fx=fx + (.02 if i % 2 else -.02), fy=fy),
                       by=p['by'], lic=p['lic'], note=p['note_' + LANG]))
+    moving(shots[-1], h['key'], p, s0, s0 + BEATL)
 hooks = [dict(s=round(HOOK_T0 + i * BEATL, 3), e=round(HOOK_T0 + (i + 1) * BEATL, 3), label=h[LANG]) for i, h in enumerate(HOOK)]
 for i, k in enumerate(keep):
     a = vs[k]
@@ -238,11 +254,7 @@ for i, k in enumerate(keep):
                   k0=dict(z=z0, fx=fx + dx / 2, fy=fy), k1=dict(z=z1, fx=fx - dx / 2, fy=fy),
                   by=p['by'], lic=p['lic'], note=p['note_' + LANG], **({'xf': .35} if isinstance(it, dict) else {}))
         if p.get('maxup'): sh['maxup'] = p['maxup']
-        if p.get('video'):  # moving footage: frames from vframes/<key>/, played at real speed (slowed only if the clip is short)
-            nf = VIDX[key]; span = s1 - s0 + sh.get('xf', XF)
-            sh.update(img=f'vframes/{key}/f0001.jpg', vid=f'vframes/{key}/', nf=nf, rate=round(min(1.0, nf / 30 / span), 4),
-                      k0=dict(z=1.03, fx=.5, fy=.5), k1=dict(z=1.03, fx=.5, fy=.5))
-            if p.get('amb'): AMB.append((key, s0 - sh.get('xf', XF) / 2, span, p['amb']))
+        moving(sh, key, p, s0, s1)
         shots.append(sh)
 
 places = []
