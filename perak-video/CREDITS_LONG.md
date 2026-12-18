@@ -1,8 +1,8 @@
 # 霹雳长片 · 照片与资料来源 / Sumber gambar
 
-`uwin-perak-long-zh.mp4`（华语）和 `uwin-perak-long-ms.mp4`（马来语）里的照片全部是真实照片：14 张由 UWIN TRAVEL 提供，84 张来自 Wikimedia Commons，按各自的授权使用。片中画面只标地点（老照片加年份），不写摄影师名字。CC BY / CC BY-SA 授权要求署名：发视频时，把 `PHOTO_CREDITS_CAPTION.txt` 里的名单贴在文字说明里。
+`uwin-perak-long-zh.mp4`（华语）和 `uwin-perak-long-ms.mp4`（马来语）里的照片全部是真实照片：14 张由 UWIN TRAVEL 提供，86 张来自 Wikimedia Commons，按各自的授权使用。片中画面只标地点（老照片加年份），不写摄影师名字。CC BY / CC BY-SA 授权要求署名：发视频时，把 `PHOTO_CREDITS_CAPTION.txt` 里的名单贴在文字说明里。
 
-Semua gambar dalam video ini ialah foto sebenar: 14 daripada UWIN TRAVEL, 84 dari Wikimedia Commons, digunakan mengikut lesen masing-masing. Nama jurugambar tidak dipaparkan dalam video; tampal senarai dalam `PHOTO_CREDITS_CAPTION.txt` pada kapsyen semasa memuat naik.
+Semua gambar dalam video ini ialah foto sebenar: 14 daripada UWIN TRAVEL, 86 dari Wikimedia Commons, digunakan mengikut lesen masing-masing. Nama jurugambar tidak dipaparkan dalam video; tampal senarai dalam `PHOTO_CREDITS_CAPTION.txt` pada kapsyen semasa memuat naik.
 
 ## Wikimedia Commons
 
@@ -56,9 +56,11 @@ Semua gambar dalam video ini ialah foto sebenar: 14 daripada UWIN TRAVEL, 84 dar
 | 十八丁 · 炭窑 / Kuala Sepetang · kilang arang | [Charcoal factory, Kuala Sepetang (6134069135).jpg](https://commons.wikimedia.org/wiki/File:Charcoal_factory%2C_Kuala_Sepetang_(6134069135).jpg) | udeyismail | CC BY-SA 2.0 |
 | 十八丁 · 河口黄昏 / Kuala Sepetang · senja di muara | [Kuala Sepetang Sunset.jpg](https://commons.wikimedia.org/wiki/File:Kuala_Sepetang_Sunset.jpg) | WIL | CC BY 2.0 |
 | 班台 / Pantai Remis | [Jalan Changkat Jering-Seri Manjung-Kampung Koh (Malaysia Federal Highway 60), Pantai Remis 20231222 141340.jpg](https://commons.wikimedia.org/wiki/File:Jalan_Changkat_Jering-Seri_Manjung-Kampung_Koh_(Malaysia_Federal_Highway_60)%2C_Pantai_Remis_20231222_141340.jpg) | Wiki Farazi | CC0 |
+| 班台 · 老街口 / Pantai Remis · pekan lama | [Perhentian Teksi Pantai Remis, Pantai Remis 20231222 143256.jpg](https://commons.wikimedia.org/wiki/File:Perhentian_Teksi_Pantai_Remis%2C_Pantai_Remis_20231222_143256.jpg) | Wiki Farazi | CC0 |
 | 瓜拉古楼 · 清晨 / Kuala Kurau · waktu subuh | [Sungai Kurau in Kuala Kurau at dawn.jpg](https://commons.wikimedia.org/wiki/File:Sungai_Kurau_in_Kuala_Kurau_at_dawn.jpg) | Serpicozaure | CC BY-SA 4.0 |
 | 瓜拉古楼 · 渔船 / Kuala Kurau · bot nelayan | [Suasana aktiviti di Kuala Kurau..jpg](https://commons.wikimedia.org/wiki/File:Suasana_aktiviti_di_Kuala_Kurau..jpg) | Namanegara | CC BY-SA 3.0 |
-| 班台 · 老街口 / Pantai Remis · pekan lama | [Perhentian Teksi Pantai Remis, Pantai Remis 20231222 143256.jpg](https://commons.wikimedia.org/wiki/File:Perhentian_Teksi_Pantai_Remis%2C_Pantai_Remis_20231222_143256.jpg) | Wiki Farazi | CC0 |
+| 清蒸螃蟹 / ketam kukus | [Steamed crabs.jpg](https://commons.wikimedia.org/wiki/File:Steamed_crabs.jpg) | Lilblackdog29 | CC BY-SA 4.0 |
+| 辣炒螃蟹 / ketam masak cili | [Chilli crab-01.jpg](https://commons.wikimedia.org/wiki/File:Chilli_crab-01.jpg) | Dekcuf | CC BY-SA 2.0 |
 | 班台 · 大路 / Pantai Remis · jalan utama | [Jalan Changkat Jering-Seri Manjung-Kampung Koh (Malaysia Federal Highway 60), Pantai Remis 20231222 141353.jpg](https://commons.wikimedia.org/wiki/File:Jalan_Changkat_Jering-Seri_Manjung-Kampung_Koh_(Malaysia_Federal_Highway_60)%2C_Pantai_Remis_20231222_141353.jpg) | Wiki Farazi | CC0 |
 | 班台 · 铁民华小 / Pantai Remis · SJKC Tit Bin | [SJKC Tit Bin, Pantai Remis 20231222 144654.jpg](https://commons.wikimedia.org/wiki/File:SJKC_Tit_Bin%2C_Pantai_Remis_20231222_144654.jpg) | Wiki Farazi | CC0 |
 | 班台 · 小贩中心 / Pantai Remis · tapak penjaja | [Tapak Penjaja Pantai Remis (230318).jpg](https://commons.wikimedia.org/wiki/File:Tapak_Penjaja_Pantai_Remis_(230318).jpg) | *angys* | CC BY-SA 4.0 |

@@ -58,7 +58,7 @@ Rumah kayu nelayan berdiri di atas air, dan hutan bakau menjaga pantai ini lebih
 
 [softly] Hari nelayan bermula sebelum subuh; ikan yang baru naik masih berbau air laut.
 
-[happy] Pagi-pagi, semangkuk kari mi Pantai Remis dengan isi ikan — begitulah hari bermula.
+[happy] Datang ke Pantai Remis, mesti cuba ketam — dikukus, digoreng pedas, atau bihun ketam, semuanya segar dari laut.
 
 [warmly] Yang paling terkenal di pekan ini ialah Tokong Hian Thian Siang Tee, yang menjaga pekan kecil ini.
 

@@ -43,17 +43,29 @@ function buildPost() {
 }
 
 // One photograph with a slow move: k0 -> k1, each {z, fx, fy}.
+// A photograph as wide as the picture area (between the black bars) fills it, with a gentle move.
+// A narrower one is shown whole, never cut: centred on a blurred, darkened copy of itself.
+const BLUR = new Map();
 function drawShot(g, sh, u) {
   const im = IMG[sh.img]; if (!im) return;
-  const iw = im.width, ih = im.height;
+  const iw = im.width, ih = im.height, VH = H - 2 * BAR;
   const e = easeIO(u) * .35 + u * .65;
   const z = lerp(sh.k0.z, sh.k1.z, e), fx = lerp(sh.k0.fx, sh.k1.fx, e), fy = lerp(sh.k0.fy, sh.k1.fy, e);
-  const s = Math.max(W / iw, H / ih) * z;
-  const dw = iw * s, dh = ih * s;
-  let dx = W / 2 - fx * dw, dy = H / 2 - fy * dh;
-  dx = Math.min(0, Math.max(W - dw, dx)); dy = Math.min(0, Math.max(H - dh, dy));
   g.imageSmoothingQuality = 'high';
-  g.drawImage(im, dx, dy, dw, dh);
+  if (iw / ih >= 1.74) {                       // wide: fill the picture area, lose at most a sliver
+    const s = Math.max(W / iw, VH / ih) * (1 + (z - 1) * .6);
+    const dw = iw * s, dh = ih * s;
+    let dx = W / 2 - fx * dw, dy = BAR + VH / 2 - fy * dh;
+    dx = Math.min(0, Math.max(W - dw, dx)); dy = Math.min(BAR, Math.max(BAR + VH - dh, dy));
+    g.drawImage(im, dx, dy, dw, dh);
+    return;
+  }
+  const bg = BLUR.get(im);                     // narrow: the whole photograph, nothing cut
+  if (bg) { const bs = Math.max(W / bg.width, H / bg.height) * 1.08; g.drawImage(bg, W / 2 - bg.width * bs / 2, H / 2 - bg.height * bs / 2, bg.width * bs, bg.height * bs); }
+  const s = Math.min(VH / ih, W / iw) * (1 + (z - 1) * .3);
+  const dw = iw * s, dh = ih * s;
+  const dx = W / 2 - dw / 2 + (fx - .5) * 40, dy = BAR + VH / 2 - dh / 2;
+  g.save(); g.shadowColor = 'rgba(0,0,0,.55)'; g.shadowBlur = 40; g.drawImage(im, dx, dy, dw, dh); g.restore();
 }
 
 // subtitles in the bottom bar; a line too wide for one row is split in two
@@ -378,7 +390,14 @@ function renderFrame(t) {
 
 // one film grade over every photograph, so phone pictures, old prints and archive scans read as one film
 const GRADE = 'contrast(1.06) saturate(.9) sepia(.08) brightness(.98)';
-function graded(im) { const c = mk(im.width, im.height), g = c.getContext('2d'); g.filter = GRADE; g.drawImage(im, 0, 0); return c; }
+function graded(im) {
+  const c = mk(im.width, im.height), g = c.getContext('2d'); g.filter = GRADE; g.drawImage(im, 0, 0);
+  if (im.width / im.height < 1.74) {          // the blurred backdrop for a photograph shown whole
+    const b = mk(320, 320 * im.height / im.width), bg = b.getContext('2d');
+    bg.filter = 'blur(10px) brightness(.42) saturate(.85)'; bg.drawImage(c, -16, -16, b.width + 32, b.height + 32); BLUR.set(c, b);
+  }
+  return c;
+}
 
 function loadImg(src) { return new Promise((res, rej) => { const im = new Image(); im.onload = () => res(im); im.onerror = () => rej(new Error('image ' + src)); im.src = src; }); }
 

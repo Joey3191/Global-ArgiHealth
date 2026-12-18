@@ -885,6 +885,24 @@
    "title": "(supplied by UWIN TRAVEL)",
    "note_zh": "山里的溪流",
    "note_ms": "anak sungai di hutan"
+  },
+  {
+   "key": "crab_steamed",
+   "by": "Lilblackdog29",
+   "lic": "CC BY-SA 4.0",
+   "title": "Steamed crabs.jpg",
+   "note_zh": "清蒸螃蟹",
+   "note_ms": "ketam kukus",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Steamed_crabs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+   "key": "crab_chilli",
+   "by": "Dekcuf",
+   "lic": "CC BY-SA 2.0",
+   "title": "Chilli crab-01.jpg",
+   "note_zh": "辣炒螃蟹",
+   "note_ms": "ketam masak cili",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Chilli_crab-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   }
  ],
  "lines": {
@@ -989,7 +1007,7 @@
   ],
   "27": [
    "remis_road",
-   "crab_beehoon"
+   "remis_oldtown"
   ],
   "28": [
    "remis_road2"
@@ -999,7 +1017,9 @@
    "kurau_boat"
   ],
   "30": [
-   "remis_oldtown"
+   "crab_steamed",
+   "crab_chilli",
+   "crab_beehoon"
   ],
   "31": [
    "remis_street"
