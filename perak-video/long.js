@@ -53,7 +53,7 @@ function drawShot(g, sh, u) {
   const e = easeIO(u) * .35 + u * .65;
   const z = lerp(sh.k0.z, sh.k1.z, e), drift = (lerp(sh.k0.fx, sh.k1.fx, e) - (sh.k0.fx + sh.k1.fx) / 2) * 800;
   g.imageSmoothingQuality = 'high';
-  if (sh.vid || sh.fill) { // moving footage (and 16:9 photo crops) fill the whole width: fill the whole width, the bars trim top and bottom; the clip carries its own camera move
+  if ((sh.vid || sh.fill) && !sh.fit) { // moving footage (and 16:9 photo crops) fill the whole width: fill the whole width, the bars trim top and bottom; the clip carries its own camera move
     const s = Math.max(W / iw, VH / ih) * (1 + (z - 1.03) * .5), dw = iw * s, dh = ih * s;
     g.drawImage(im, lerp(0, W - dw, lerp(sh.k0.fx, sh.k1.fx, e)), lerp(BAR, BAR + VH - dh, sh.fy ?? lerp(sh.k0.fy, sh.k1.fy, e)), dw, dh); return;
   }
@@ -161,8 +161,11 @@ function overlayEnd(g, t) {
   const a = sstep(t0 - .5, t0 + 1.5, t); // holds to the last frame
   if (a <= 0) return;
   const tg = TMP.getContext('2d'); tg.clearRect(0, 0, W, H); tg.drawImage(main, 0, 0);
-  g.save(); g.globalAlpha = a; g.filter = `blur(${10 * a}px)`; g.drawImage(TMP, 0, 0); g.restore();
-  g.fillStyle = `rgba(14,10,8,${.58 * a})`; g.fillRect(0, 0, W, H);
+  // the fireworks stay sharp and bright behind the card: only a soft shade behind the words, and a light one overall
+  g.fillStyle = `rgba(14,10,8,${.22 * a})`; g.fillRect(0, 0, W, H);
+  const sh_ = g.createRadialGradient(W / 2, 560, 80, W / 2, 560, 760);
+  sh_.addColorStop(0, `rgba(10,7,5,${.62 * a})`); sh_.addColorStop(.55, `rgba(10,7,5,${.35 * a})`); sh_.addColorStop(1, 'rgba(10,7,5,0)');
+  g.fillStyle = sh_; g.fillRect(0, 0, W, H);
   const k = clamp((t - t0) / 2.2);
   g.save(); g.globalAlpha = a; g.font = ZH ? '900 210px "Noto Serif SC"' : '600 190px "Cormorant Garamond"'; g.textAlign = 'center'; g.letterSpacing = ZH ? '40px' : '30px';
   const sw = ((t - t0) / 3) % 1;
@@ -363,7 +366,7 @@ async function prepVideo(t) {
     if (t < sh.s - xf / 2 || t >= sh.e + xf / 2) continue;
     const fi = Math.max(1, Math.min(sh.nf, 1 + Math.floor((t - (sh.s - xf / 2)) * FPS * sh.rate + 1e-6)));
     const src = sh.vid + 'f' + String(fi).padStart(4, '0') + '.jpg'; sh.cur = src; need.add(src);
-    if (!VCACHE.has(src)) { const im = await loadImg(src); await im.decode().catch(() => {}); VCACHE.set(src, graded(im, true)); }
+    if (!VCACHE.has(src)) { const im = await loadImg(src); await im.decode().catch(() => {}); VCACHE.set(src, graded(im, !sh.fit)); }
   }
   for (const [k, c] of [...VCACHE]) if (!need.has(k)) { BLUR.delete(c); VCACHE.delete(k); }
 }

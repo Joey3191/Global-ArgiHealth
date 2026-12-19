@@ -21,3 +21,7 @@ def unpack(item):
 with ThreadPoolExecutor(4) as ex: idx = dict(ex.map(unpack, sorted(clips.items())))
 json.dump(idx, open(os.path.join(HERE, 'vframes', 'index.json'), 'w'))
 print(len(idx), 'clips,', sum(idx.values()), 'frames')
+# a brand printed on the coffee cup is blurred in its frames (harmless to repeat: blurred frames no longer match)
+import subprocess, sys
+for k in ('ipoh_coffee',):
+    if k in idx: subprocess.run([sys.executable, os.path.join(HERE, 'tools', 'blur_logo.py'), os.path.join(HERE, 'vframes', k)], check=True)

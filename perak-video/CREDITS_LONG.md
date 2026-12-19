@@ -1,8 +1,8 @@
 # 霹雳长片 · 照片与资料来源 / Sumber gambar
 
-`uwin-perak-long-zh.mp4`（华语）和 `uwin-perak-long-ms.mp4`（马来语）里的画面全部来自真实的照片和视频：24 段视频或照片由 UWIN TRAVEL 提供，84 张照片来自 Wikimedia Commons，按各自的授权使用。大部分照片用 AI 图生视频（image-to-video）做成了几秒的动态镜头。片中画面只标地点（老照片加年份），不写摄影师名字。CC BY / CC BY-SA 授权要求署名：发视频时，把 `PHOTO_CREDITS_CAPTION.txt` 里的名单贴在文字说明里。
+`uwin-perak-long-zh.mp4`（华语）和 `uwin-perak-long-ms.mp4`（马来语）里的画面全部来自真实的照片和视频：24 段视频或照片由 UWIN TRAVEL 提供，83 张照片来自 Wikimedia Commons，按各自的授权使用。大部分照片用 AI 图生视频（image-to-video）做成了几秒的动态镜头。片中画面只标地点（老照片加年份），不写摄影师名字。CC BY / CC BY-SA 授权要求署名：发视频时，把 `PHOTO_CREDITS_CAPTION.txt` 里的名单贴在文字说明里。
 
-Semua visual dalam video ini berasaskan foto dan video sebenar: 24 daripada UWIN TRAVEL, 84 foto dari Wikimedia Commons, digunakan mengikut lesen masing-masing. Kebanyakan foto dijadikan klip bergerak beberapa saat dengan AI (image-to-video). Nama jurugambar tidak dipaparkan dalam video; tampal senarai dalam `PHOTO_CREDITS_CAPTION.txt` pada kapsyen semasa memuat naik.
+Semua visual dalam video ini berasaskan foto dan video sebenar: 24 daripada UWIN TRAVEL, 83 foto dari Wikimedia Commons, digunakan mengikut lesen masing-masing. Kebanyakan foto dijadikan klip bergerak beberapa saat dengan AI (image-to-video). Nama jurugambar tidak dipaparkan dalam video; tampal senarai dalam `PHOTO_CREDITS_CAPTION.txt` pada kapsyen semasa memuat naik.
 
 ## Wikimedia Commons
 
@@ -85,11 +85,10 @@ Semua visual dalam video ini berasaskan foto dan video sebenar: 24 daripada UWIN
 | 霹雳 · 柚子摊 / Perak · gerai limau bali | [Pomelos for sale, Tapah.jpg](https://commons.wikimedia.org/wiki/File:Pomelos_for_sale%2C_Tapah.jpg) | AyyanD | CC BY-SA 4.0 |
 | 猫山王榴梿 / Durian Musang King | [Durians Chinatown Singapore.jpg](https://commons.wikimedia.org/wiki/File:Durians_Chinatown_Singapore.jpg) | kallerna | CC BY-SA 4.0 |
 | 1976 · 邦咯岛 / 1976 · Pulau Pangkor | [052 Pangkor, July 1976 (51745846366).jpg](https://commons.wikimedia.org/wiki/File:052_Pangkor%2C_July_1976_(51745846366).jpg) | Wilford Peloquin | CC BY 2.0 |
-| 邦咯岛 · 海产干货店 / Pulau Pangkor · kedai ikan kering | [Trockenfisch pulau pangkor malaysia 7.jpg](https://commons.wikimedia.org/wiki/File:Trockenfisch_pulau_pangkor_malaysia_7.jpg) | Arne Müseler | CC BY-SA 3.0 DE |
+| 瓜拉古楼 · 炸鸡摊 / Kuala Kurau · gerai ayam goreng | [Gerai Ayam Goreng AGR.jpg](https://commons.wikimedia.org/wiki/File:Gerai_Ayam_Goreng_AGR.jpg) | Nur Amin Jamaludin | CC BY-SA 4.0 |
 | 实兆远 · 中正华小 / Sitiawan · SJKC Chung Cheng | [SJKC Chung Cheng, Sitiawan 20231220 144610.jpg](https://commons.wikimedia.org/wiki/File:SJKC_Chung_Cheng%2C_Sitiawan_20231220_144610.jpg) | Wiki Farazi | CC0 |
 | 怡保 · 2017 文化游行 / Ipoh · Perarakan Budaya 2017 | [Dance at the 2017 Ipoh Cultural Parade.jpg](https://commons.wikimedia.org/wiki/File:Dance_at_the_2017_Ipoh_Cultural_Parade.jpg) | hams Nocete | CC BY-SA 2.0 |
 | 怡保 · 夜市 / Ipoh · pasar malam | [Landmark of Ipoh (5).jpg](https://commons.wikimedia.org/wiki/File:Landmark_of_Ipoh_(5).jpg) | Insankerdilmahubersuara1993 | CC BY-SA 4.0 |
-| 瓜拉古楼 · 炸鸡摊 / Kuala Kurau · gerai ayam goreng | [Gerai Ayam Goreng AGR.jpg](https://commons.wikimedia.org/wiki/File:Gerai_Ayam_Goreng_AGR.jpg) | Nur Amin Jamaludin | CC BY-SA 4.0 |
 | 1976 · 邦咯岛的小贩摊 / 1976 · gerai penjaja, Pulau Pangkor | [058 Pangkor, July 1976 (51746732765).jpg](https://commons.wikimedia.org/wiki/File:058_Pangkor%2C_July_1976_(51746732765).jpg) | Wilford Peloquin | CC BY 2.0 |
 | 怡保火车站 / Stesen Kereta Api Ipoh | [Ipoh Train Station At Night.jpg](https://commons.wikimedia.org/wiki/File:Ipoh_Train_Station_At_Night.jpg) | Leonardo0511 | CC BY-SA 4.0 |
 

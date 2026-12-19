@@ -560,24 +560,23 @@ const SHOTS = [
 "rate": 1.0
 },
 {
-"img": "photos16/xubudiah.jpg",
+"img": "photos_long/xubudiah.jpg",
 "s": 4.65,
 "e": 5.25,
 "xf": 0.001,
 "k0": {
-"z": 1.03,
+"z": 1.04,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.15,
-"fx": 0.5,
+"z": 1.1400000000000001,
+"fx": 0.52,
 "fy": 0.5
 },
 "by": "Ranjith Mehenderkar",
 "lic": "CC BY-SA 4.0",
-"note": "江沙 · 乌布迪亚清真寺",
-"fill": true
+"note": "江沙 · 乌布迪亚清真寺"
 },
 {
 "img": "vframes/taiping_lake/f0001.jpg",
@@ -919,12 +918,12 @@ const SHOTS = [
 "s": 54.168,
 "e": 55.58,
 "k0": {
-"z": 1.03,
+"z": 1.05,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.03,
+"z": 1.09,
 "fx": 0.5,
 "fy": 0.5
 },
@@ -933,48 +932,49 @@ const SHOTS = [
 "note": "怡保 · 芽菜鸡",
 "xf": 0.35,
 "vid": "vframes/ipoh_chicken/",
-"nf": 184,
-"rate": 1.0
+"nf": 110,
+"rate": 1.0,
+"fit": true
 },
 {
 "img": "vframes/ipoh_coffee/f0001.jpg",
 "s": 55.58,
 "e": 58.87,
 "k0": {
-"z": 1.73,
-"fx": 1.0,
-"fy": 0.0
+"z": 1.05,
+"fx": 0.5,
+"fy": 0.5
 },
 "k1": {
-"z": 1.73,
-"fx": 1.0,
-"fy": 0.0
+"z": 1.09,
+"fx": 0.5,
+"fy": 0.5
 },
 "by": "Hhaithait",
 "lic": "CC BY-SA 3.0",
 "note": "怡保白咖啡",
 "vid": "vframes/ipoh_coffee/",
-"nf": 63,
-"rate": 0.4784
+"nf": 92,
+"rate": 0.6986,
+"fit": true
 },
 {
-"img": "photos16/xuncle_mural.jpg",
+"img": "photos_long/xuncle_mural.jpg",
 "s": 58.87,
 "e": 64.26,
 "k0": {
-"z": 1.03,
-"fx": 0.5,
+"z": 1.12,
+"fx": 0.525,
 "fy": 0.5
 },
 "k1": {
-"z": 1.15,
-"fx": 0.5,
+"z": 1.12,
+"fx": 0.475,
 "fy": 0.5
 },
 "by": "Natsudragon",
 "lic": "CC BY-SA 4.0",
-"note": "怡保旧街场 · 壁画",
-"fill": true
+"note": "怡保旧街场 · 壁画"
 },
 {
 "img": "photos16/xcave.jpg",
@@ -1227,23 +1227,22 @@ const SHOTS = [
 "rate": 1.0
 },
 {
-"img": "photos16/xubudiah.jpg",
+"img": "photos_long/xubudiah.jpg",
 "s": 93.75,
 "e": 95.545,
 "k0": {
-"z": 1.03,
-"fx": 0.5,
+"z": 1.12,
+"fx": 0.475,
 "fy": 0.5
 },
 "k1": {
-"z": 1.15,
-"fx": 0.5,
+"z": 1.12,
+"fx": 0.525,
 "fy": 0.5
 },
 "by": "Ranjith Mehenderkar",
 "lic": "CC BY-SA 4.0",
-"note": "江沙 · 乌布迪亚清真寺",
-"fill": true
+"note": "江沙 · 乌布迪亚清真寺"
 },
 {
 "img": "photos16/xkk_evening.jpg",
@@ -1269,12 +1268,12 @@ const SHOTS = [
 "s": 97.34,
 "e": 99.915,
 "k0": {
-"z": 1.03,
+"z": 1.05,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.03,
+"z": 1.09,
 "fx": 0.5,
 "fy": 0.5
 },
@@ -1282,8 +1281,9 @@ const SHOTS = [
 "lic": "CC BY-SA 4.0",
 "note": "江沙 · 制作 Labu Sayong",
 "vid": "vframes/labu_potter/",
-"nf": 184,
-"rate": 1.0
+"nf": 55,
+"rate": 0.4989,
+"fit": true
 },
 {
 "img": "vframes/labu_black/f0001.jpg",
@@ -1625,12 +1625,12 @@ const SHOTS = [
 "s": 141.72,
 "e": 143.373,
 "k0": {
-"z": 1.03,
+"z": 1.05,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.03,
+"z": 1.09,
 "fx": 0.5,
 "fy": 0.5
 },
@@ -1639,7 +1639,8 @@ const SHOTS = [
 "note": "霹雳 · 坐船出海",
 "vid": "vframes/v_boatride/",
 "nf": 150,
-"rate": 1.0
+"rate": 1.0,
+"fit": true
 },
 {
 "img": "vframes/dolphin/f0001.jpg",
@@ -1660,8 +1661,8 @@ const SHOTS = [
 "note": "海豚",
 "xf": 0.35,
 "vid": "vframes/dolphin/",
-"nf": 184,
-"rate": 1.0
+"nf": 73,
+"rate": 0.7358
 },
 {
 "img": "vframes/remis_road/f0001.jpg",
@@ -1775,12 +1776,12 @@ const SHOTS = [
 "s": 162.9,
 "e": 166.087,
 "k0": {
-"z": 1.03,
+"z": 1.05,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.03,
+"z": 1.09,
 "fx": 0.5,
 "fy": 0.5
 },
@@ -1788,40 +1789,40 @@ const SHOTS = [
 "lic": "own photo",
 "note": "瓦煲螃蟹",
 "vid": "vframes/crab_own2/",
-"nf": 184,
-"rate": 1.0
+"nf": 82,
+"rate": 0.6376,
+"fit": true
 },
 {
-"img": "photos16/crab_steamed.jpg",
+"img": "photos_long/crab_steamed.jpg",
 "s": 166.087,
 "e": 166.532,
 "k0": {
-"z": 1.03,
-"fx": 0.5,
+"z": 1.12,
+"fx": 0.525,
 "fy": 0.5
 },
 "k1": {
-"z": 1.15,
-"fx": 0.5,
+"z": 1.12,
+"fx": 0.475,
 "fy": 0.5
 },
 "by": "Lilblackdog29",
 "lic": "CC BY-SA 4.0",
 "note": "清蒸螃蟹",
-"xf": 0.35,
-"fill": true
+"xf": 0.35
 },
 {
 "img": "vframes/crab_own1/f0001.jpg",
 "s": 166.532,
 "e": 166.977,
 "k0": {
-"z": 1.03,
+"z": 1.05,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.03,
+"z": 1.09,
 "fx": 0.5,
 "fy": 0.5
 },
@@ -1830,8 +1831,9 @@ const SHOTS = [
 "note": "辣炒螃蟹",
 "xf": 0.35,
 "vid": "vframes/crab_own1/",
-"nf": 184,
-"rate": 1.0
+"nf": 73,
+"rate": 1.0,
+"fit": true
 },
 {
 "img": "vframes/crab_beehoon/f0001.jpg",
@@ -2089,12 +2091,12 @@ const SHOTS = [
 "s": 193.18,
 "e": 195.37,
 "k0": {
-"z": 1.03,
+"z": 1.05,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.03,
+"z": 1.09,
 "fx": 0.5,
 "fy": 0.5
 },
@@ -2102,8 +2104,9 @@ const SHOTS = [
 "lic": "own photo",
 "note": "实加里 · 海龟保育中心",
 "vid": "vframes/turtle_kids/",
-"nf": 184,
-"rate": 1.0
+"nf": 92,
+"rate": 0.9321,
+"fit": true
 },
 {
 "img": "vframes/sitiawan_sign/f0001.jpg",
@@ -2171,12 +2174,12 @@ const SHOTS = [
 "s": 215.595,
 "e": 219.47,
 "k0": {
-"z": 1.03,
+"z": 1.05,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.03,
+"z": 1.09,
 "fx": 0.5,
 "fy": 0.5
 },
@@ -2184,8 +2187,9 @@ const SHOTS = [
 "lic": "own photo",
 "note": "红酒面线",
 "vid": "vframes/redwine_own/",
-"nf": 184,
-"rate": 1.0
+"nf": 73,
+"rate": 0.4891,
+"fit": true
 },
 {
 "img": "vframes/tpk_temple/f0001.jpg",
@@ -2209,23 +2213,22 @@ const SHOTS = [
 "rate": 1.0
 },
 {
-"img": "photos16/tpk_statues.jpg",
+"img": "photos_long/tpk_statues.jpg",
 "s": 221.25,
 "e": 223.03,
 "k0": {
-"z": 1.03,
-"fx": 0.5,
+"z": 1.12,
+"fx": 0.525,
 "fy": 0.5
 },
 "k1": {
-"z": 1.15,
-"fx": 0.5,
+"z": 1.12,
+"fx": 0.475,
 "fy": 0.5
 },
 "by": "Photo Dharma",
 "lic": "CC BY 2.0",
-"note": "曼绒 · 巴丝班让 平仙寺的大伯公",
-"fill": true
+"note": "曼绒 · 巴丝班让 平仙寺的大伯公"
 },
 {
 "img": "vframes/navy_base/f0001.jpg",
@@ -2400,12 +2403,12 @@ const SHOTS = [
 "s": 243.715,
 "e": 246.36,
 "k0": {
-"z": 1.03,
+"z": 1.05,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.03,
+"z": 1.09,
 "fx": 0.5,
 "fy": 0.5
 },
@@ -2413,8 +2416,9 @@ const SHOTS = [
 "lic": "CC BY-SA 3.0 de",
 "note": "邦咯岛 · 处理鱼货",
 "vid": "vframes/pk_drying/",
-"nf": 184,
-"rate": 1.0
+"nf": 55,
+"rate": 0.4895,
+"fit": true
 },
 {
 "img": "vframes/flk1/f0001.jpg",
@@ -2442,12 +2446,12 @@ const SHOTS = [
 "s": 248.005,
 "e": 249.65,
 "k0": {
-"z": 1.03,
+"z": 1.05,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.03,
+"z": 1.09,
 "fx": 0.5,
 "fy": 0.5
 },
@@ -2455,8 +2459,9 @@ const SHOTS = [
 "lic": "CC BY-SA 3.0 de",
 "note": "邦咯岛 · 福临宫",
 "vid": "vframes/flk4/",
-"nf": 184,
-"rate": 1.0
+"nf": 64,
+"rate": 0.7772,
+"fit": true
 },
 {
 "img": "vframes/pangkor_boats/f0001.jpg",
@@ -2547,12 +2552,12 @@ const SHOTS = [
 "s": 265.831,
 "e": 266.755,
 "k0": {
-"z": 1.03,
+"z": 1.05,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.03,
+"z": 1.09,
 "fx": 0.5,
 "fy": 0.5
 },
@@ -2561,8 +2566,9 @@ const SHOTS = [
 "note": "盐焗鸡",
 "xf": 0.35,
 "vid": "vframes/salt_chicken/",
-"nf": 184,
-"rate": 1.0
+"nf": 82,
+"rate": 1.0,
+"fit": true
 },
 {
 "img": "vframes/pomelo/f0001.jpg",
@@ -2612,12 +2618,12 @@ const SHOTS = [
 "s": 272.961,
 "e": 275.23,
 "k0": {
-"z": 1.03,
+"z": 1.05,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.03,
+"z": 1.09,
 "fx": 0.5,
 "fy": 0.5
 },
@@ -2626,8 +2632,9 @@ const SHOTS = [
 "note": "猫山王榴梿",
 "xf": 0.35,
 "vid": "vframes/durian_mk_own/",
-"nf": 184,
-"rate": 1.0
+"nf": 110,
+"rate": 1.0,
+"fit": true
 },
 {
 "img": "photos16/nest_raw.jpg",
@@ -2712,7 +2719,7 @@ const SHOTS = [
 "rate": 1.0
 },
 {
-"img": "vframes/pk_shop/f0001.jpg",
+"img": "vframes/kurau_stall/f0001.jpg",
 "s": 288.27,
 "e": 292.36,
 "k0": {
@@ -2725,10 +2732,10 @@ const SHOTS = [
 "fx": 0.5,
 "fy": 0.5
 },
-"by": "Arne Müseler",
-"lic": "CC BY-SA 3.0 de",
-"note": "邦咯岛 · 海产干货店",
-"vid": "vframes/pk_shop/",
+"by": "Nur Amin Jamaludin",
+"lic": "CC BY-SA 4.0",
+"note": "瓜拉古楼 · 炸鸡摊",
+"vid": "vframes/kurau_stall/",
 "nf": 184,
 "rate": 1.0
 },
@@ -2737,12 +2744,12 @@ const SHOTS = [
 "s": 292.36,
 "e": 293.86,
 "k0": {
-"z": 1.03,
+"z": 1.05,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.03,
+"z": 1.09,
 "fx": 0.5,
 "fy": 0.5
 },
@@ -2751,7 +2758,8 @@ const SHOTS = [
 "note": "霹雳 · 香蕉叶宴",
 "vid": "vframes/v_feast1/",
 "nf": 96,
-"rate": 1.0
+"rate": 1.0,
+"fit": true
 },
 {
 "img": "vframes/sjkc_chungcheng/f0001.jpg",
@@ -2775,24 +2783,23 @@ const SHOTS = [
 "rate": 1.0
 },
 {
-"img": "photos16/xubudiah.jpg",
+"img": "photos_long/xubudiah.jpg",
 "s": 294.566,
 "e": 295.251,
 "k0": {
-"z": 1.03,
+"z": 1.13,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.15,
+"z": 1.04,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Ranjith Mehenderkar",
 "lic": "CC BY-SA 4.0",
 "note": "江沙 · 乌布迪亚清真寺",
-"xf": 0.35,
-"fill": true
+"xf": 0.35
 },
 {
 "img": "vframes/bananaleaf/f0001.jpg",
@@ -2839,7 +2846,7 @@ const SHOTS = [
 {
 "img": "vframes/xnight_market/f0001.jpg",
 "s": 298.6,
-"e": 300.441,
+"e": 302.72,
 "k0": {
 "z": 1.03,
 "fx": 0.5,
@@ -2859,46 +2866,25 @@ const SHOTS = [
 },
 {
 "img": "vframes/v_feast2/f0001.jpg",
-"s": 300.441,
-"e": 302.72,
+"s": 302.72,
+"e": 306.21,
 "k0": {
-"z": 1.03,
+"z": 1.05,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.03,
+"z": 1.09,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
 "lic": "own video",
 "note": "霹雳 · 香蕉叶宴",
-"xf": 0.35,
 "vid": "vframes/v_feast2/",
 "nf": 120,
-"rate": 1.0
-},
-{
-"img": "vframes/kurau_stall/f0001.jpg",
-"s": 302.72,
-"e": 306.21,
-"k0": {
-"z": 1.03,
-"fx": 0.5,
-"fy": 0.5
-},
-"k1": {
-"z": 1.03,
-"fx": 0.5,
-"fy": 0.5
-},
-"by": "Nur Amin Jamaludin",
-"lic": "CC BY-SA 4.0",
-"note": "瓜拉古楼 · 炸鸡摊",
-"vid": "vframes/kurau_stall/",
-"nf": 184,
-"rate": 1.0
+"rate": 0.8715,
+"fit": true
 },
 {
 "img": "photos16/xlimestone.jpg",
@@ -3020,8 +3006,9 @@ const SHOTS = [
 "note": "霹雳 · 海边烟花",
 "xf": 0.35,
 "vid": "vframes/v_fireworks/",
-"nf": 300,
-"rate": 0.6736
+"nf": 481,
+"rate": 1.0,
+"fy": 0.1
 }
 ];
 const CUES = {"title": [15.53, 20.17], "dm": {"q": 292.71, "rows": 294.21, "end": 298.4}, "end": 319.3, "brand": [7.7, 10.4], "map": {"s": 19.92, "e": 27.02, "words": [{"key": "north", "label": "雨林", "t": 21.258}, {"key": "west", "label": "大海", "t": 22.449}, {"key": "centre", "label": "石灰岩山", "t": 23.64}, {"key": "river", "label": "霹雳河", "t": 25.426}]}};
@@ -3128,6 +3115,12 @@ const CALLS = [
 "e": 283.43,
 "big": "燕窝",
 "small": "一根一根，手工挑净"
+},
+{
+"s": 288.87,
+"e": 292.81,
+"big": "人情味",
+"small": "霹雳 · 人情味很浓的地方"
 },
 {
 "s": 312.28,

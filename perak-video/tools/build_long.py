@@ -203,11 +203,17 @@ def moving(sh, key, p, s0, s1):
     span = s1 - s0 + sh.get('xf', XF)
     if p.get('video') or key in VIDX:
         nf = VIDX[key]
+        if p.get('vuse'): nf = max(12, int(nf * p['vuse']))  # only the start of a clip that zooms in too far later
         sh.update(img=f'vframes/{key}/f0001.jpg', vid=f'vframes/{key}/', nf=nf, rate=round(min(1.0, nf / 30 / span), 4),
                   k0=dict(z=1.03, fx=.5, fy=.5), k1=dict(z=1.03, fx=.5, fy=.5))
+        if p.get('fit'):  # shown whole: the frame sits inside the picture area on a blurred copy of itself
+            sh.update(fit=True, k0=dict(z=1.05, fx=.5, fy=.5), k1=dict(z=1.09, fx=.5, fy=.5))
+        if p.get('vfy') is not None: sh['fy'] = p['vfy']
         if p.get('vcrop'):  # [zoom, fx, fy]: frame out part of the clip (a brand on a cup)
             vz, vfx, vfy = p['vcrop']; kk = dict(z=round(1.03 + (vz - 1) * 2, 3), fx=vfx, fy=vfy); sh.update(k0=kk, k1=dict(kk))
         if p.get('amb'): AMB.append((key, s0 - sh.get('xf', XF) / 2, span, p['amb']))
+    elif p.get('fit'):
+        pass  # the whole original photograph, as for any photo (no 16:9 crop that would cut the subject)
     elif os.path.exists(os.path.join(HERE, 'photos16', key + '.jpg')):
         sh.update(img=f'photos16/{key}.jpg', fill=True, k0=dict(z=1.03, fx=.5, fy=.5), k1=dict(z=1.15, fx=.5, fy=.5))
     sh.pop('maxup', None) if sh.get('vid') or sh.get('fill') else None

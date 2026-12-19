@@ -46,7 +46,8 @@
    "lic": "CC BY-SA 4.0",
    "title": "Old Uncle with White Coffee.jpg",
    "note_zh": "怡保旧街场 · 壁画",
-   "note_ms": "Pekan Lama Ipoh · mural"
+   "note_ms": "Pekan Lama Ipoh · mural",
+   "fit": true
   },
   {
    "key": "xcave",
@@ -78,7 +79,8 @@
    "lic": "CC BY-SA 4.0",
    "title": "Ubudiah Mosque, Kuala Kangsar, Perak.jpg",
    "note_zh": "江沙 · 乌布迪亚清真寺",
-   "note_ms": "Kuala Kangsar · Masjid Ubudiah"
+   "note_ms": "Kuala Kangsar · Masjid Ubudiah",
+   "fit": true
   },
   {
    "key": "xkk_evening",
@@ -179,7 +181,9 @@
    "title": "Trockenfisch pulau pangkor malaysia 3.jpg",
    "note_zh": "邦咯岛 · 处理鱼货",
    "note_ms": "Pulau Pangkor · memproses ikan",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Trockenfisch_pulau_pangkor_malaysia_3.jpg"
+   "src": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Trockenfisch_pulau_pangkor_malaysia_3.jpg",
+   "fit": true,
+   "vuse": 0.3
   },
   {
    "key": "pk_drying2",
@@ -215,7 +219,9 @@
    "title": "Foo Lin Kong Temple 4.jpg",
    "note_zh": "邦咯岛 · 福临宫",
    "note_ms": "Pulau Pangkor · Kuil Foo Lin Kong",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Foo_Lin_Kong_Temple_4.jpg"
+   "src": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Foo_Lin_Kong_Temple_4.jpg",
+   "fit": true,
+   "vuse": 0.35
   },
   {
    "key": "lumut_jetty",
@@ -398,7 +404,9 @@
    "title": "Labu sayong.JPG",
    "note_zh": "江沙 · 制作 Labu Sayong",
    "note_ms": "Kuala Kangsar · membuat labu sayong",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/5/52/Labu_sayong.JPG"
+   "src": "https://upload.wikimedia.org/wikipedia/commons/5/52/Labu_sayong.JPG",
+   "fit": true,
+   "vuse": 0.3
   },
   {
    "key": "labu_black",
@@ -517,7 +525,8 @@
    "note_zh": "曼绒 · 巴丝班让 平仙寺的大伯公",
    "note_ms": "Manjung · Ping Sien Si, Pasir Panjang",
    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Ping_Sien_Si_-_003_Kuan_Yin_%2C_Tua_Pek_Kong_%2815638336189%29.jpg",
-   "fy16": 0.38
+   "fy16": 0.38,
+   "fit": true
   },
   {
    "key": "tpk_temple",
@@ -536,11 +545,8 @@
    "note_zh": "怡保白咖啡",
    "note_ms": "Kopi putih Ipoh",
    "src": "https://upload.wikimedia.org/wikipedia/commons/b/bc/IpohWhiteCoffee..jpg",
-   "vcrop": [
-    1.35,
-    1.0,
-    0.0
-   ]
+   "fit": true,
+   "vuse": 0.5
   },
   {
    "key": "ipoh_townhall",
@@ -792,7 +798,9 @@
    "lic": "own photo",
    "title": "(supplied by UWIN TRAVEL)",
    "note_zh": "猫山王榴梿",
-   "note_ms": "Durian Musang King"
+   "note_ms": "Durian Musang King",
+   "fit": true,
+   "vuse": 0.6
   },
   {
    "key": "turtle_big",
@@ -816,7 +824,9 @@
    "lic": "own photo",
    "title": "(supplied by UWIN TRAVEL)",
    "note_zh": "实加里 · 海龟保育中心",
-   "note_ms": "Segari · Pusat Penyu"
+   "note_ms": "Segari · Pusat Penyu",
+   "fit": true,
+   "vuse": 0.5
   },
   {
    "key": "crab_beehoon",
@@ -832,7 +842,9 @@
    "lic": "own photo",
    "title": "(supplied by UWIN TRAVEL)",
    "note_zh": "红酒面线",
-   "note_ms": "Mi suah wain merah"
+   "note_ms": "Mi suah wain merah",
+   "fit": true,
+   "vuse": 0.4
   },
   {
    "key": "kurau_seafood",
@@ -906,7 +918,8 @@
    "title": "Steamed crabs.jpg",
    "note_zh": "清蒸螃蟹",
    "note_ms": "ketam kukus",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Steamed_crabs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   "src": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Steamed_crabs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "fit": true
   },
   {
    "key": "crab_chilli",
@@ -955,7 +968,9 @@
    "lic": "own photo",
    "title": "(supplied by UWIN TRAVEL)",
    "note_zh": "辣炒螃蟹",
-   "note_ms": "ketam masak cili"
+   "note_ms": "ketam masak cili",
+   "fit": true,
+   "vuse": 0.4
   },
   {
    "key": "crab_own2",
@@ -963,7 +978,9 @@
    "lic": "own photo",
    "title": "(supplied by UWIN TRAVEL)",
    "note_zh": "瓦煲螃蟹",
-   "note_ms": "ketam periuk tanah"
+   "note_ms": "ketam periuk tanah",
+   "fit": true,
+   "vuse": 0.45
   },
   {
    "key": "salt_chicken",
@@ -972,7 +989,9 @@
    "title": "Saltchicken.jpg",
    "note_zh": "盐焗鸡",
    "note_ms": "ayam garam",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/4/43/Saltchicken.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   "src": "https://upload.wikimedia.org/wikipedia/commons/4/43/Saltchicken.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "fit": true,
+   "vuse": 0.45
   },
   {
    "key": "ipoh_chicken",
@@ -981,7 +1000,9 @@
    "title": "Ipoh Chicken.jpg",
    "note_zh": "怡保 · 芽菜鸡",
    "note_ms": "Ipoh · ayam tauge",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/4/48/Ipoh_Chicken.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   "src": "https://upload.wikimedia.org/wikipedia/commons/4/48/Ipoh_Chicken.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "fit": true,
+   "vuse": 0.6
   },
   {
    "key": "claypot_ipoh",
@@ -1009,7 +1030,8 @@
    "note_zh": "海豚",
    "note_ms": "ikan lumba-lumba",
    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Sousa_chinensis_head.jpg",
-   "maxup": 1.5
+   "maxup": 1.5,
+   "vuse": 0.4
   },
   {
    "key": "remis_shell",
@@ -1057,7 +1079,8 @@
    "note_zh": "霹雳 · 坐船出海",
    "note_ms": "Perak · menaiki bot",
    "video": true,
-   "amb": 0
+   "amb": 0,
+   "fit": true
   },
   {
    "key": "v_fish",
@@ -1077,7 +1100,8 @@
    "note_zh": "霹雳 · 香蕉叶宴",
    "note_ms": "Perak · jamuan daun pisang",
    "video": true,
-   "amb": 0
+   "amb": 0,
+   "fit": true
   },
   {
    "key": "v_feast2",
@@ -1087,7 +1111,8 @@
    "note_zh": "霹雳 · 香蕉叶宴",
    "note_ms": "Perak · jamuan daun pisang",
    "video": true,
-   "amb": 0
+   "amb": 0,
+   "fit": true
   },
   {
    "key": "v_fireworks",
@@ -1097,7 +1122,8 @@
    "note_zh": "霹雳 · 海边烟花",
    "note_ms": "Perak · bunga api di pantai",
    "video": true,
-   "amb": 1.0
+   "amb": 1.0,
+   "vfy": 0.1
   }
  ],
  "lines": {
@@ -1375,7 +1401,7 @@
    "xkids_1976"
   ],
   "51": [
-   "pk_shop"
+   "kurau_stall"
   ],
   "52": [
    "v_feast1"
@@ -1419,15 +1445,10 @@
    ]
   },
   "54": [
-   "xnight_market",
-   {
-    "key": "v_feast2",
-    "zh": "一桌一桌",
-    "ms": "setiap meja"
-   }
+   "xnight_market"
   ],
   "55": [
-   "kurau_stall"
+   "v_feast2"
   ],
   "56": [
    "xlimestone",

@@ -196,6 +196,7 @@ CALLOUTS = {
     46: ('100+', '年 · 斜而不倒', '100+', 'tahun · senget tapi teguh'),
     48: ('猫山王', '榴梿之王', 'Musang King', 'raja durian'),
     49: ('燕窝', '一根一根，手工挑净', 'Sarang burung walit', 'dibersihkan dengan tangan'),
+    51: ('人情味', '霹雳 · 人情味很浓的地方', 'Kemesraan', 'Perak · penuh budi dan mesra'),
     57: ('杨紫琼的家乡', '霹雳 · 怡保', 'Michelle Yeoh', 'kampung halamannya · Ipoh, Perak'),
 }
 

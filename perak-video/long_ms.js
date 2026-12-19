@@ -560,24 +560,23 @@ const SHOTS = [
 "rate": 1.0
 },
 {
-"img": "photos16/xubudiah.jpg",
+"img": "photos_long/xubudiah.jpg",
 "s": 4.65,
 "e": 5.25,
 "xf": 0.001,
 "k0": {
-"z": 1.03,
+"z": 1.04,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.15,
-"fx": 0.5,
+"z": 1.1400000000000001,
+"fx": 0.52,
 "fy": 0.5
 },
 "by": "Ranjith Mehenderkar",
 "lic": "CC BY-SA 4.0",
-"note": "Kuala Kangsar · Masjid Ubudiah",
-"fill": true
+"note": "Kuala Kangsar · Masjid Ubudiah"
 },
 {
 "img": "vframes/taiping_lake/f0001.jpg",
@@ -919,12 +918,12 @@ const SHOTS = [
 "s": 53.899,
 "e": 55.38,
 "k0": {
-"z": 1.03,
+"z": 1.05,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.03,
+"z": 1.09,
 "fx": 0.5,
 "fy": 0.5
 },
@@ -933,48 +932,49 @@ const SHOTS = [
 "note": "Ipoh · ayam tauge",
 "xf": 0.35,
 "vid": "vframes/ipoh_chicken/",
-"nf": 184,
-"rate": 1.0
+"nf": 110,
+"rate": 1.0,
+"fit": true
 },
 {
 "img": "vframes/ipoh_coffee/f0001.jpg",
 "s": 55.38,
 "e": 59.63,
 "k0": {
-"z": 1.73,
-"fx": 1.0,
-"fy": 0.0
+"z": 1.05,
+"fx": 0.5,
+"fy": 0.5
 },
 "k1": {
-"z": 1.73,
-"fx": 1.0,
-"fy": 0.0
+"z": 1.09,
+"fx": 0.5,
+"fy": 0.5
 },
 "by": "Hhaithait",
 "lic": "CC BY-SA 3.0",
 "note": "Kopi putih Ipoh",
 "vid": "vframes/ipoh_coffee/",
-"nf": 63,
-"rate": 0.3925
+"nf": 92,
+"rate": 0.5732,
+"fit": true
 },
 {
-"img": "photos16/xuncle_mural.jpg",
+"img": "photos_long/xuncle_mural.jpg",
 "s": 59.63,
 "e": 65.83,
 "k0": {
-"z": 1.03,
-"fx": 0.5,
+"z": 1.12,
+"fx": 0.525,
 "fy": 0.5
 },
 "k1": {
-"z": 1.15,
-"fx": 0.5,
+"z": 1.12,
+"fx": 0.475,
 "fy": 0.5
 },
 "by": "Natsudragon",
 "lic": "CC BY-SA 4.0",
-"note": "Pekan Lama Ipoh · mural",
-"fill": true
+"note": "Pekan Lama Ipoh · mural"
 },
 {
 "img": "photos16/xcave.jpg",
@@ -1227,23 +1227,22 @@ const SHOTS = [
 "rate": 1.0
 },
 {
-"img": "photos16/xubudiah.jpg",
+"img": "photos_long/xubudiah.jpg",
 "s": 100.08,
 "e": 101.72,
 "k0": {
-"z": 1.03,
-"fx": 0.5,
+"z": 1.12,
+"fx": 0.475,
 "fy": 0.5
 },
 "k1": {
-"z": 1.15,
-"fx": 0.5,
+"z": 1.12,
+"fx": 0.525,
 "fy": 0.5
 },
 "by": "Ranjith Mehenderkar",
 "lic": "CC BY-SA 4.0",
-"note": "Kuala Kangsar · Masjid Ubudiah",
-"fill": true
+"note": "Kuala Kangsar · Masjid Ubudiah"
 },
 {
 "img": "photos16/xkk_evening.jpg",
@@ -1269,12 +1268,12 @@ const SHOTS = [
 "s": 103.36,
 "e": 106.025,
 "k0": {
-"z": 1.03,
+"z": 1.05,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.03,
+"z": 1.09,
 "fx": 0.5,
 "fy": 0.5
 },
@@ -1282,8 +1281,9 @@ const SHOTS = [
 "lic": "CC BY-SA 4.0",
 "note": "Kuala Kangsar · membuat labu sayong",
 "vid": "vframes/labu_potter/",
-"nf": 184,
-"rate": 1.0
+"nf": 55,
+"rate": 0.4869,
+"fit": true
 },
 {
 "img": "vframes/labu_black/f0001.jpg",
@@ -1625,12 +1625,12 @@ const SHOTS = [
 "s": 152.07,
 "e": 154.21,
 "k0": {
-"z": 1.03,
+"z": 1.05,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.03,
+"z": 1.09,
 "fx": 0.5,
 "fy": 0.5
 },
@@ -1639,7 +1639,8 @@ const SHOTS = [
 "note": "Perak · menaiki bot",
 "vid": "vframes/v_boatride/",
 "nf": 150,
-"rate": 1.0
+"rate": 1.0,
+"fit": true
 },
 {
 "img": "vframes/dolphin/f0001.jpg",
@@ -1660,8 +1661,8 @@ const SHOTS = [
 "note": "ikan lumba-lumba",
 "xf": 0.35,
 "vid": "vframes/dolphin/",
-"nf": 184,
-"rate": 1.0
+"nf": 73,
+"rate": 0.8721
 },
 {
 "img": "vframes/remis_road/f0001.jpg",
@@ -1775,12 +1776,12 @@ const SHOTS = [
 "s": 174.58,
 "e": 177.888,
 "k0": {
-"z": 1.03,
+"z": 1.05,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.03,
+"z": 1.09,
 "fx": 0.5,
 "fy": 0.5
 },
@@ -1788,40 +1789,40 @@ const SHOTS = [
 "lic": "own photo",
 "note": "ketam periuk tanah",
 "vid": "vframes/crab_own2/",
-"nf": 184,
-"rate": 1.0
+"nf": 82,
+"rate": 0.6201,
+"fit": true
 },
 {
-"img": "photos16/crab_steamed.jpg",
+"img": "photos_long/crab_steamed.jpg",
 "s": 177.888,
 "e": 178.657,
 "k0": {
-"z": 1.03,
-"fx": 0.5,
+"z": 1.12,
+"fx": 0.525,
 "fy": 0.5
 },
 "k1": {
-"z": 1.15,
-"fx": 0.5,
+"z": 1.12,
+"fx": 0.475,
 "fy": 0.5
 },
 "by": "Lilblackdog29",
 "lic": "CC BY-SA 4.0",
 "note": "ketam kukus",
-"xf": 0.35,
-"fill": true
+"xf": 0.35
 },
 {
 "img": "vframes/crab_own1/f0001.jpg",
 "s": 178.657,
 "e": 180.213,
 "k0": {
-"z": 1.03,
+"z": 1.05,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.03,
+"z": 1.09,
 "fx": 0.5,
 "fy": 0.5
 },
@@ -1830,8 +1831,9 @@ const SHOTS = [
 "note": "ketam masak cili",
 "xf": 0.35,
 "vid": "vframes/crab_own1/",
-"nf": 184,
-"rate": 1.0
+"nf": 73,
+"rate": 1.0,
+"fit": true
 },
 {
 "img": "vframes/crab_beehoon/f0001.jpg",
@@ -2089,12 +2091,12 @@ const SHOTS = [
 "s": 208.767,
 "e": 211.03,
 "k0": {
-"z": 1.03,
+"z": 1.05,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.03,
+"z": 1.09,
 "fx": 0.5,
 "fy": 0.5
 },
@@ -2102,8 +2104,9 @@ const SHOTS = [
 "lic": "own photo",
 "note": "Segari · Pusat Penyu",
 "vid": "vframes/turtle_kids/",
-"nf": 184,
-"rate": 1.0
+"nf": 92,
+"rate": 0.9118,
+"fit": true
 },
 {
 "img": "vframes/sitiawan_sign/f0001.jpg",
@@ -2171,12 +2174,12 @@ const SHOTS = [
 "s": 234.64,
 "e": 239.21,
 "k0": {
-"z": 1.03,
+"z": 1.05,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.03,
+"z": 1.09,
 "fx": 0.5,
 "fy": 0.5
 },
@@ -2184,8 +2187,9 @@ const SHOTS = [
 "lic": "own photo",
 "note": "Mi suah wain merah",
 "vid": "vframes/redwine_own/",
-"nf": 184,
-"rate": 1.0
+"nf": 73,
+"rate": 0.4292,
+"fit": true
 },
 {
 "img": "vframes/tpk_temple/f0001.jpg",
@@ -2209,23 +2213,22 @@ const SHOTS = [
 "rate": 1.0
 },
 {
-"img": "photos16/tpk_statues.jpg",
+"img": "photos_long/tpk_statues.jpg",
 "s": 241.29,
 "e": 243.37,
 "k0": {
-"z": 1.03,
-"fx": 0.5,
+"z": 1.12,
+"fx": 0.525,
 "fy": 0.5
 },
 "k1": {
-"z": 1.15,
-"fx": 0.5,
+"z": 1.12,
+"fx": 0.475,
 "fy": 0.5
 },
 "by": "Photo Dharma",
 "lic": "CC BY 2.0",
-"note": "Manjung · Ping Sien Si, Pasir Panjang",
-"fill": true
+"note": "Manjung · Ping Sien Si, Pasir Panjang"
 },
 {
 "img": "vframes/navy_base/f0001.jpg",
@@ -2400,12 +2403,12 @@ const SHOTS = [
 "s": 266.625,
 "e": 269.49,
 "k0": {
-"z": 1.03,
+"z": 1.05,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.03,
+"z": 1.09,
 "fx": 0.5,
 "fy": 0.5
 },
@@ -2413,8 +2416,9 @@ const SHOTS = [
 "lic": "CC BY-SA 3.0 de",
 "note": "Pulau Pangkor · memproses ikan",
 "vid": "vframes/pk_drying/",
-"nf": 184,
-"rate": 1.0
+"nf": 55,
+"rate": 0.4624,
+"fit": true
 },
 {
 "img": "vframes/flk1/f0001.jpg",
@@ -2442,12 +2446,12 @@ const SHOTS = [
 "s": 271.67,
 "e": 273.85,
 "k0": {
-"z": 1.03,
+"z": 1.05,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.03,
+"z": 1.09,
 "fx": 0.5,
 "fy": 0.5
 },
@@ -2455,8 +2459,9 @@ const SHOTS = [
 "lic": "CC BY-SA 3.0 de",
 "note": "Pulau Pangkor · Kuil Foo Lin Kong",
 "vid": "vframes/flk4/",
-"nf": 184,
-"rate": 1.0
+"nf": 64,
+"rate": 0.6504,
+"fit": true
 },
 {
 "img": "vframes/pangkor_boats/f0001.jpg",
@@ -2547,12 +2552,12 @@ const SHOTS = [
 "s": 290.123,
 "e": 291.075,
 "k0": {
-"z": 1.03,
+"z": 1.05,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.03,
+"z": 1.09,
 "fx": 0.5,
 "fy": 0.5
 },
@@ -2561,8 +2566,9 @@ const SHOTS = [
 "note": "ayam garam",
 "xf": 0.35,
 "vid": "vframes/salt_chicken/",
-"nf": 184,
-"rate": 1.0
+"nf": 82,
+"rate": 1.0,
+"fit": true
 },
 {
 "img": "vframes/pomelo/f0001.jpg",
@@ -2612,12 +2618,12 @@ const SHOTS = [
 "s": 297.345,
 "e": 300.14,
 "k0": {
-"z": 1.03,
+"z": 1.05,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.03,
+"z": 1.09,
 "fx": 0.5,
 "fy": 0.5
 },
@@ -2626,8 +2632,9 @@ const SHOTS = [
 "note": "Durian Musang King",
 "xf": 0.35,
 "vid": "vframes/durian_mk_own/",
-"nf": 184,
-"rate": 1.0
+"nf": 110,
+"rate": 1.0,
+"fit": true
 },
 {
 "img": "photos16/nest_raw.jpg",
@@ -2712,7 +2719,7 @@ const SHOTS = [
 "rate": 0.8863
 },
 {
-"img": "vframes/pk_shop/f0001.jpg",
+"img": "vframes/kurau_stall/f0001.jpg",
 "s": 317.15,
 "e": 321.57,
 "k0": {
@@ -2725,10 +2732,10 @@ const SHOTS = [
 "fx": 0.5,
 "fy": 0.5
 },
-"by": "Arne Müseler",
-"lic": "CC BY-SA 3.0 de",
-"note": "Pulau Pangkor · kedai ikan kering",
-"vid": "vframes/pk_shop/",
+"by": "Nur Amin Jamaludin",
+"lic": "CC BY-SA 4.0",
+"note": "Kuala Kurau · gerai ayam goreng",
+"vid": "vframes/kurau_stall/",
 "nf": 184,
 "rate": 1.0
 },
@@ -2737,12 +2744,12 @@ const SHOTS = [
 "s": 321.57,
 "e": 322.96,
 "k0": {
-"z": 1.03,
+"z": 1.05,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.03,
+"z": 1.09,
 "fx": 0.5,
 "fy": 0.5
 },
@@ -2751,26 +2758,26 @@ const SHOTS = [
 "note": "Perak · jamuan daun pisang",
 "vid": "vframes/v_feast1/",
 "nf": 96,
-"rate": 1.0
+"rate": 1.0,
+"fit": true
 },
 {
-"img": "photos16/xubudiah.jpg",
+"img": "photos_long/xubudiah.jpg",
 "s": 322.96,
 "e": 324.779,
 "k0": {
-"z": 1.03,
+"z": 1.04,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.15,
+"z": 1.13,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "Ranjith Mehenderkar",
 "lic": "CC BY-SA 4.0",
-"note": "Kuala Kangsar · Masjid Ubudiah",
-"fill": true
+"note": "Kuala Kangsar · Masjid Ubudiah"
 },
 {
 "img": "vframes/sjkc_chungcheng/f0001.jpg",
@@ -2839,7 +2846,7 @@ const SHOTS = [
 {
 "img": "vframes/xnight_market/f0001.jpg",
 "s": 328.18,
-"e": 330.547,
+"e": 332.8,
 "k0": {
 "z": 1.03,
 "fx": 0.5,
@@ -2859,46 +2866,25 @@ const SHOTS = [
 },
 {
 "img": "vframes/v_feast2/f0001.jpg",
-"s": 330.547,
-"e": 332.8,
+"s": 332.8,
+"e": 335.7,
 "k0": {
-"z": 1.03,
+"z": 1.05,
 "fx": 0.5,
 "fy": 0.5
 },
 "k1": {
-"z": 1.03,
+"z": 1.09,
 "fx": 0.5,
 "fy": 0.5
 },
 "by": "UWIN TRAVEL",
 "lic": "own video",
 "note": "Perak · jamuan daun pisang",
-"xf": 0.35,
 "vid": "vframes/v_feast2/",
 "nf": 120,
-"rate": 1.0
-},
-{
-"img": "vframes/kurau_stall/f0001.jpg",
-"s": 332.8,
-"e": 335.7,
-"k0": {
-"z": 1.03,
-"fx": 0.5,
-"fy": 0.5
-},
-"k1": {
-"z": 1.03,
-"fx": 0.5,
-"fy": 0.5
-},
-"by": "Nur Amin Jamaludin",
-"lic": "CC BY-SA 4.0",
-"note": "Kuala Kurau · gerai ayam goreng",
-"vid": "vframes/kurau_stall/",
-"nf": 184,
-"rate": 1.0
+"rate": 1.0,
+"fit": true
 },
 {
 "img": "photos16/xlimestone.jpg",
@@ -3020,8 +3006,9 @@ const SHOTS = [
 "note": "Perak · bunga api di pantai",
 "xf": 0.35,
 "vid": "vframes/v_fireworks/",
-"nf": 300,
-"rate": 0.651
+"nf": 481,
+"rate": 1.0,
+"fy": 0.1
 }
 ];
 const CUES = {"title": [15.36, 19.32], "dm": {"q": 321.92, "rows": 323.31, "end": 327.98}, "end": 348.96, "brand": [7.7, 10.4], "map": {"s": 19.07, "e": 26.61, "words": [{"key": "north", "label": "Hutan hujan", "t": 19.639}, {"key": "west", "label": "Laut", "t": 21.276}, {"key": "centre", "label": "Bukit batu kapur", "t": 22.724}, {"key": "river", "label": "Sungai Perak", "t": 24.173}]}};
@@ -3128,6 +3115,12 @@ const CALLS = [
 "e": 311.23,
 "big": "Sarang burung walit",
 "small": "dibersihkan dengan tangan"
+},
+{
+"s": 317.75,
+"e": 322.02,
+"big": "Kemesraan",
+"small": "Perak · penuh budi dan mesra"
 },
 {
 "s": 340.74,
